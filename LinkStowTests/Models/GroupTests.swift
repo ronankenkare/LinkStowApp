@@ -700,7 +700,7 @@ final class GroupTests: XCTestCase {
     func testTC_GVIEW_01_IconRendering() throws {
         let group = createTestGroup(name: "Icon Group", icon: "star.fill", type: .icon)
         let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
-        XCTAssertEqual(try image.name(), "star.fill")
+        XCTAssertEqual(try image.actualImage().name(), "star.fill")
         XCTAssertEqual(try image.fixedWidth(), 16)
         XCTAssertEqual(try image.fixedHeight(), 16)
     }
@@ -718,7 +718,7 @@ final class GroupTests: XCTestCase {
     func testTC_GVIEW_03_FallbackRendering() throws {
         let group = createTestGroup(name: "Favicon Group", type: .favicon)
         let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
-        XCTAssertEqual(try image.name(), "link")
+        XCTAssertEqual(try image.actualImage().name(), "link")
     }
 
     @MainActor
@@ -786,7 +786,7 @@ final class GroupTests: XCTestCase {
     func testTC_GEDGE_01_InvalidSFSymbolNameFallsBack() throws {
         let group = createTestGroup(name: "Invalid", icon: "invalid.symbol.name.that.does.not.exist", type: .icon)
         let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
-        XCTAssertEqual(try image.name(), "link")
+        XCTAssertEqual(try image.actualImage().name(), "link")
     }
 
     @MainActor

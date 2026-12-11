@@ -3390,7 +3390,7 @@
           "symbol": "GroupTests",
           "startLine": 7,
           "endLine": 822,
-          "contentHash": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
+          "contentHash": "03ffc497d53cee9ebcfad7ebed2d08e720475c3f49d9a939adf87220b40f4c72"
         },
         "createdAt": "2026-10-28T17:53:19.416Z",
         "modifiedAt": "2026-10-28T17:53:19.416Z"
@@ -10122,7 +10122,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Running tests and trace verification describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
+          "targetFingerprint": "03ffc497d53cee9ebcfad7ebed2d08e720475c3f49d9a939adf87220b40f4c72"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -14579,7 +14579,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURED TEST SOURCE: Unit-test source belongs to the target named by the test plan; this is not test execution evidence.",
-          "targetFingerprint": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
+          "targetFingerprint": "03ffc497d53cee9ebcfad7ebed2d08e720475c3f49d9a939adf87220b40f4c72"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
