@@ -3389,8 +3389,8 @@
           "path": "LinkStowTests/Models/GroupTests.swift",
           "symbol": "GroupTests",
           "startLine": 7,
-          "endLine": 823,
-          "contentHash": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
+          "endLine": 822,
+          "contentHash": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
         },
         "createdAt": "2026-10-28T17:53:19.416Z",
         "modifiedAt": "2026-10-28T17:53:19.416Z"
@@ -8417,7 +8417,7 @@
           "symbol": "LinkStow target build settings",
           "startLine": 449,
           "endLine": 706,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:31:17.451Z",
         "modifiedAt": "2026-10-28T18:31:17.451Z"
@@ -9476,7 +9476,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Requirements / build settings describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10122,7 +10122,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Running tests and trace verification describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
+          "targetFingerprint": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -11467,7 +11467,7 @@
           "symbol": "build:complete",
           "startLine": 1,
           "endLine": 706,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:26.877Z",
         "modifiedAt": "2026-10-28T18:50:26.877Z"
@@ -11483,7 +11483,7 @@
           "symbol": "build:Debug:plist-input",
           "startLine": 460,
           "endLine": 460,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:27.113Z",
         "modifiedAt": "2026-10-28T18:50:27.113Z"
@@ -11499,7 +11499,7 @@
           "symbol": "build:Debug:generated-plist",
           "startLine": 459,
           "endLine": 459,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:27.344Z",
         "modifiedAt": "2026-10-28T18:50:27.344Z"
@@ -11515,7 +11515,7 @@
           "symbol": "build:Debug:face-id-purpose",
           "startLine": 464,
           "endLine": 464,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:27.589Z",
         "modifiedAt": "2026-10-28T18:50:27.589Z"
@@ -11531,7 +11531,7 @@
           "symbol": "build:Debug:generated-launch-screen",
           "startLine": 467,
           "endLine": 467,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:27.861Z",
         "modifiedAt": "2026-10-28T18:50:27.861Z"
@@ -11547,7 +11547,7 @@
           "symbol": "build:Debug:signing-input",
           "startLine": 453,
           "endLine": 453,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:28.265Z",
         "modifiedAt": "2026-10-28T18:50:28.265Z"
@@ -11563,7 +11563,7 @@
           "symbol": "build:Debug:app-icon",
           "startLine": 450,
           "endLine": 450,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:28.499Z",
         "modifiedAt": "2026-10-28T18:50:28.499Z"
@@ -11579,7 +11579,7 @@
           "symbol": "build:Debug:accent-color",
           "startLine": 451,
           "endLine": 451,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:28.914Z",
         "modifiedAt": "2026-10-28T18:50:28.914Z"
@@ -11595,7 +11595,7 @@
           "symbol": "build:Release:plist-input",
           "startLine": 503,
           "endLine": 503,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:29.326Z",
         "modifiedAt": "2026-10-28T18:50:29.326Z"
@@ -11611,7 +11611,7 @@
           "symbol": "build:Release:generated-plist",
           "startLine": 502,
           "endLine": 502,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:29.573Z",
         "modifiedAt": "2026-10-28T18:50:29.573Z"
@@ -11627,7 +11627,7 @@
           "symbol": "build:Release:face-id-purpose",
           "startLine": 507,
           "endLine": 507,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:29.964Z",
         "modifiedAt": "2026-10-28T18:50:29.964Z"
@@ -11643,7 +11643,7 @@
           "symbol": "build:Release:generated-launch-screen",
           "startLine": 510,
           "endLine": 510,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:30.361Z",
         "modifiedAt": "2026-10-28T18:50:30.361Z"
@@ -11659,7 +11659,7 @@
           "symbol": "build:Release:signing-input",
           "startLine": 496,
           "endLine": 496,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:30.596Z",
         "modifiedAt": "2026-10-28T18:50:30.596Z"
@@ -11675,7 +11675,7 @@
           "symbol": "build:Release:app-icon",
           "startLine": 493,
           "endLine": 493,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:30.921Z",
         "modifiedAt": "2026-10-28T18:50:30.921Z"
@@ -11691,7 +11691,7 @@
           "symbol": "build:Release:accent-color",
           "startLine": 494,
           "endLine": 494,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:31.152Z",
         "modifiedAt": "2026-10-28T18:50:31.152Z"
@@ -11707,7 +11707,7 @@
           "symbol": "LinkStow synchronized source/resource folder",
           "startLine": 58,
           "endLine": 63,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:31.570Z",
         "modifiedAt": "2026-10-28T18:50:31.570Z"
@@ -11803,7 +11803,7 @@
           "symbol": "config:package-pin",
           "startLine": 1,
           "endLine": 24,
-          "contentHash": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
+          "contentHash": "0f1f3927ff379927ad1e2e59b3c15d461e951cd1fba4cf85d989618a244bab99"
         },
         "createdAt": "2026-10-28T18:50:33.572Z",
         "modifiedAt": "2026-10-28T18:50:33.572Z"
@@ -11819,7 +11819,7 @@
           "symbol": "SwiftSoup package declaration",
           "startLine": 664,
           "endLine": 681,
-          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "contentHash": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:33.964Z",
         "modifiedAt": "2026-10-28T18:50:33.964Z"
@@ -12505,7 +12505,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12522,7 +12522,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12539,7 +12539,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12556,7 +12556,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12573,7 +12573,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12590,7 +12590,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12607,7 +12607,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12624,7 +12624,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12641,7 +12641,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12658,7 +12658,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12675,7 +12675,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12692,7 +12692,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12709,7 +12709,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12726,7 +12726,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12743,7 +12743,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12760,7 +12760,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12794,7 +12794,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTED CONFIGURATION INPUT: Empty base plist selected by INFOPLIST_FILE; generated keys come from project settings, not this empty dictionary.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12811,7 +12811,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTED SIGNING INPUT: Empty entitlements file selected by CODE_SIGN_ENTITLEMENTS; declares no extra capabilities.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12896,7 +12896,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "PLATFORM CONFIGURATION EVIDENCE: Hidden-link UI uses LocalAuthentication; this setting supplies the Face ID purpose text in this build configuration.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12913,7 +12913,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "ASSOCIATED PLATFORM PURPOSE: OS Face ID presentation uses this declared purpose; not a direct Swift method call or entitlement grant.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12964,7 +12964,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "NOT SELECTED AT LAUNCH: Effective Debug settings and declared Release settings select generated launch-screen metadata and contain no UILaunchStoryboardName.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13049,7 +13049,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "PLATFORM CONFIGURATION EVIDENCE: Hidden-link UI uses LocalAuthentication; this setting supplies the Face ID purpose text in this build configuration.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13066,7 +13066,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "ASSOCIATED PLATFORM PURPOSE: OS Face ID presentation uses this declared purpose; not a direct Swift method call or entitlement grant.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13117,7 +13117,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "NOT SELECTED AT LAUNCH: Effective Debug settings and declared Release settings select generated launch-screen metadata and contain no UILaunchStoryboardName.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13168,7 +13168,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION CONTEXT: Build/resource evidence for the application boundary. The storyboard is explicitly not selected as the launch screen.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13185,7 +13185,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION CONTEXT: Build/resource evidence for the application boundary. The storyboard is explicitly not selected as the launch screen.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13219,7 +13219,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "RESOURCE IN SOURCE FOLDER: Present in the synchronized app source/resource folder; inclusion does not establish startup selection.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13236,7 +13236,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: configured-empty. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13253,7 +13253,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13287,7 +13287,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13321,7 +13321,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13355,7 +13355,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13389,7 +13389,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13423,7 +13423,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13457,7 +13457,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13491,7 +13491,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13508,7 +13508,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: documentation-only. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13525,7 +13525,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13559,7 +13559,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13576,7 +13576,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: dormant. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13593,7 +13593,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13627,7 +13627,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13661,7 +13661,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13695,7 +13695,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13712,7 +13712,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14511,7 +14511,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTS BUILD TARGET: Build/launch actions select the LinkStow target defined by this project.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14528,7 +14528,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTS TEST TARGETS: Names LinkStowTests and LinkStowUITests; the UI target has isolated capture and editing tests. The shared scheme enables the UI Testable.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14579,7 +14579,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURED TEST SOURCE: Unit-test source belongs to the target named by the test plan; this is not test execution evidence.",
-          "targetFingerprint": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
+          "targetFingerprint": "87984aa7d5c5b02e68380abcb9dc9c92c03fd276ac13520517c57e0920084497"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14715,7 +14715,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "LOCKS DEPENDENCY: Pins the SwiftSoup package used by the project; the lockfile is not a cache or log.",
-          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
+          "targetFingerprint": "8940c7caf5f42f76f5abc483f2aec5549cca8164ac6788a1ce329b646ff66505"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14732,7 +14732,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "RESOLVED DEPENDENCY: Project declares SwiftSoup; the resolved lock records its checked-in version and revision.",
-          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
+          "targetFingerprint": "0f1f3927ff379927ad1e2e59b3c15d461e951cd1fba4cf85d989618a244bab99"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14749,7 +14749,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "IMPORTS PINNED PACKAGE: LinkMetadataService imports SwiftSoup; the resolved package supplies its HTML parser.",
-          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
+          "targetFingerprint": "0f1f3927ff379927ad1e2e59b3c15d461e951cd1fba4cf85d989618a244bab99"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14766,7 +14766,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "EXTERNAL DEPENDENCY EVIDENCE: Metadata retrieval uses the pinned SwiftSoup library.",
-          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
+          "targetFingerprint": "0f1f3927ff379927ad1e2e59b3c15d461e951cd1fba4cf85d989618a244bab99"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",

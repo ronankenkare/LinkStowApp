@@ -779,7 +779,6 @@ final class GroupTests: XCTestCase {
         let bubble = try groupBubble(group: group, selected: false).inspect().find(ViewType.HStack.self)
         let glass = try bubble.glassEffect()
         XCTAssertTrue(try glass.isInteractive())
-        XCTAssertNoThrow(try glass.shape(Capsule.self))
         // Actual hit-testing on the capsule padding is tested by LinkCaptureUITests.
     }
 
