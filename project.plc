@@ -42,7 +42,7 @@
           "symbol": "RootView",
           "startLine": 6,
           "endLine": 35,
-          "contentHash": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "contentHash": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T17:46:33.477Z",
         "modifiedAt": "2026-10-28T18:09:14.121Z"
@@ -73,8 +73,8 @@
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView",
           "startLine": 43,
-          "endLine": 841,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "endLine": 852,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T17:46:33.980Z",
         "modifiedAt": "2026-10-28T17:46:33.980Z"
@@ -105,8 +105,8 @@
           "path": "LinkStow/View/LinkEditorView.swift",
           "symbol": "LinkEditorView",
           "startLine": 10,
-          "endLine": 647,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "endLine": 648,
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T17:46:34.472Z",
         "modifiedAt": "2026-10-28T18:10:51.902Z"
@@ -2829,7 +2829,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -2897,7 +2897,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -2965,7 +2965,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -3437,8 +3437,8 @@
           "path": "LinkStowTests/Models/UserDefaultsTests.swift",
           "symbol": "UserDefaultsTests",
           "startLine": 4,
-          "endLine": 566,
-          "contentHash": "aa17a2b04a64e12e57d1e3d6b7631e8d8a542427ea7c35bd785fa6f907140073"
+          "endLine": 557,
+          "contentHash": "95514a4fd904dcbc8060c48ce133f8f1e0861943c6743ac17c85fff228b1a83a"
         },
         "createdAt": "2026-10-28T17:53:20.312Z",
         "modifiedAt": "2026-10-28T17:53:20.312Z"
@@ -3453,8 +3453,8 @@
           "path": "LinkStowTests/Services/QRCodeGeneratorTests.swift",
           "symbol": "QRCodeGeneratorTests",
           "startLine": 6,
-          "endLine": 541,
-          "contentHash": "5771659041dbddf3e33bedf4b0d58a58790ff08c0fa6ca1929b88fbc4cbf0c65"
+          "endLine": 513,
+          "contentHash": "2e452e8b093702ab8bae5f4e0151d7804c2de3ea2580afb51abc2043f2bb3392"
         },
         "createdAt": "2026-10-28T17:53:20.621Z",
         "modifiedAt": "2026-10-28T17:53:20.621Z"
@@ -4538,9 +4538,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.finishLookup calls MainController.fetchLinkMetadata",
-          "startLine": 332,
-          "endLine": 332,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 342,
+          "endLine": 342,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"
@@ -4602,9 +4602,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.addButtonPressed calls MainController.createLink",
-          "startLine": 346,
-          "endLine": 351,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 357,
+          "endLine": 362,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:05.558Z",
         "modifiedAt": "2026-10-28T18:09:05.558Z"
@@ -4668,7 +4668,7 @@
           "symbol": "LinkEditorView.body calls LinkEditorViewModel.save",
           "startLine": 60,
           "endLine": 60,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:09:06.139Z",
         "modifiedAt": "2026-10-28T18:09:06.139Z"
@@ -4700,7 +4700,7 @@
           "symbol": "LinkEditorView.body calls LinkEditorViewModel.initialize",
           "startLine": 67,
           "endLine": 67,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:09:06.430Z",
         "modifiedAt": "2026-10-28T18:09:06.430Z"
@@ -4732,7 +4732,7 @@
           "symbol": "LinkEditorView.body calls LinkEditorViewModel.reset",
           "startLine": 52,
           "endLine": 52,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:09:06.732Z",
         "modifiedAt": "2026-10-28T18:09:06.732Z"
@@ -4938,9 +4938,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.filterHiddenView calls authenticateUser",
-          "startLine": 505,
-          "endLine": 505,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 516,
+          "endLine": 516,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:08.761Z",
         "modifiedAt": "2026-10-28T18:09:08.761Z"
@@ -4970,9 +4970,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.handleDeleteConfirmation calls MainController.deleteLink",
-          "startLine": 825,
-          "endLine": 825,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 836,
+          "endLine": 836,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:09.051Z",
         "modifiedAt": "2026-10-28T18:09:09.051Z"
@@ -5242,9 +5242,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls MainController.openLink",
-          "startLine": 667,
-          "endLine": 667,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 678,
+          "endLine": 678,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:11.513Z",
         "modifiedAt": "2026-10-28T18:09:11.513Z"
@@ -5274,9 +5274,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkEditorView",
-          "startLine": 728,
-          "endLine": 732,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 739,
+          "endLine": 743,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:11.801Z",
         "modifiedAt": "2026-10-28T18:09:11.801Z"
@@ -5290,9 +5290,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls QRCodeView",
-          "startLine": 738,
-          "endLine": 738,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 749,
+          "endLine": 749,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:12.091Z",
         "modifiedAt": "2026-10-28T18:09:12.091Z"
@@ -5322,9 +5322,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls ShareSheet",
-          "startLine": 742,
-          "endLine": 742,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 753,
+          "endLine": 753,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:12.387Z",
         "modifiedAt": "2026-10-28T18:09:12.387Z"
@@ -5338,9 +5338,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkModel.viewSymbol",
-          "startLine": 670,
-          "endLine": 670,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 681,
+          "endLine": 681,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:12.532Z",
         "modifiedAt": "2026-10-28T18:09:12.532Z"
@@ -5370,9 +5370,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.filteredLinks calls LinkModel.checkLinkInGroup",
-          "startLine": 769,
-          "endLine": 769,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 780,
+          "endLine": 780,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:12.818Z",
         "modifiedAt": "2026-10-28T18:09:12.818Z"
@@ -5404,7 +5404,7 @@
           "symbol": "LinkEditorView.body calls GroupEditorView",
           "startLine": 73,
           "endLine": 73,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:09:13.109Z",
         "modifiedAt": "2026-10-28T18:09:13.109Z"
@@ -5420,7 +5420,7 @@
           "symbol": "RootView.makeController calls MainController.init",
           "startLine": 33,
           "endLine": 33,
-          "contentHash": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "contentHash": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:09:13.397Z",
         "modifiedAt": "2026-10-28T18:09:13.397Z"
@@ -5452,7 +5452,7 @@
           "symbol": "RootView.body calls MainView.init",
           "startLine": 17,
           "endLine": 17,
-          "contentHash": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "contentHash": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:09:13.693Z",
         "modifiedAt": "2026-10-28T18:09:13.693Z"
@@ -5466,9 +5466,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.init",
-          "startLine": 93,
-          "endLine": 96,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 94,
+          "endLine": 97,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:13.834Z",
         "modifiedAt": "2026-10-28T18:09:13.834Z"
@@ -5498,9 +5498,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.controlArea calls LinkEditorView",
-          "startLine": 188,
-          "endLine": 192,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 186,
+          "endLine": 190,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:14.267Z",
         "modifiedAt": "2026-10-28T18:09:14.267Z"
@@ -5706,9 +5706,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkEditorView (type declaration)",
-          "startLine": 728,
-          "endLine": 732,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 739,
+          "endLine": 743,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:53.214Z",
         "modifiedAt": "2026-10-28T18:10:53.214Z"
@@ -5724,7 +5724,7 @@
           "symbol": "LinkEditorView (type declaration)",
           "startLine": 10,
           "endLine": 77,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:53.425Z",
         "modifiedAt": "2026-10-28T18:10:53.425Z"
@@ -5738,9 +5738,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls QRCodeView (type declaration)",
-          "startLine": 738,
-          "endLine": 738,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 749,
+          "endLine": 749,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:53.799Z",
         "modifiedAt": "2026-10-28T18:10:53.799Z"
@@ -5770,9 +5770,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls ShareSheet (type declaration)",
-          "startLine": 742,
-          "endLine": 742,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 753,
+          "endLine": 753,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:54.367Z",
         "modifiedAt": "2026-10-28T18:10:54.367Z"
@@ -5788,7 +5788,7 @@
           "symbol": "LinkEditorView.body calls GroupEditorView (type declaration)",
           "startLine": 73,
           "endLine": 73,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:54.740Z",
         "modifiedAt": "2026-10-28T18:10:54.740Z"
@@ -5836,7 +5836,7 @@
           "symbol": "RootView (type declaration)",
           "startLine": 6,
           "endLine": 35,
-          "contentHash": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "contentHash": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:10:55.680Z",
         "modifiedAt": "2026-10-28T18:10:55.680Z"
@@ -5850,9 +5850,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.controlArea calls LinkEditorView (type declaration)",
-          "startLine": 188,
-          "endLine": 192,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 186,
+          "endLine": 190,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.033Z",
         "modifiedAt": "2026-10-28T18:10:56.033Z"
@@ -5866,7 +5866,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -5934,7 +5934,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6002,7 +6002,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6036,7 +6036,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6070,7 +6070,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6291,7 +6291,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6325,7 +6325,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6580,7 +6580,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6614,7 +6614,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6648,7 +6648,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6682,7 +6682,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6716,7 +6716,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6733,7 +6733,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise definition source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6954,7 +6954,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6971,7 +6971,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise definition source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6988,7 +6988,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7022,7 +7022,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7039,7 +7039,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7090,7 +7090,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise definition source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7107,7 +7107,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7566,7 +7566,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: MainView.linkListArea invokes LinkEditorView (type declaration) via LinkEditorView. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7685,7 +7685,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: RootView.body invokes MainView.init via MainView. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7702,7 +7702,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: LinkStowApp.body invokes RootView (type declaration) via RootView. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7719,7 +7719,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: MainView.controlArea invokes LinkEditorView (type declaration) via LinkEditorView. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7906,7 +7906,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Sequence message maps to the exact call site for LinkEditorView.body -> LinkEditorViewModel.save.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:10:58.315Z",
         "modifiedAt": "2026-10-28T18:10:58.315Z",
@@ -8229,7 +8229,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "LinkEditorView Save action dismisses the sheet immediately after viewModel.save at line 61. The component anchor includes both statements.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:14:09.667Z",
         "modifiedAt": "2026-10-28T18:14:09.667Z",
@@ -8280,7 +8280,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8297,7 +8297,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8331,7 +8331,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8348,7 +8348,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8382,7 +8382,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8898,7 +8898,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Overview describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -8949,7 +8949,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Smart link saving describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9102,7 +9102,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Library filtering describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9136,7 +9136,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Hidden links describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9255,7 +9255,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Reminder fields describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9357,7 +9357,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Custom symbols describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9442,7 +9442,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Appearance settings describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9578,7 +9578,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9612,7 +9612,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9646,7 +9646,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9867,7 +9867,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9935,7 +9935,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10173,7 +10173,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Running tests and trace verification describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "aa17a2b04a64e12e57d1e3d6b7631e8d8a542427ea7c35bd785fa6f907140073"
+          "targetFingerprint": "95514a4fd904dcbc8060c48ce133f8f1e0861943c6743ac17c85fff228b1a83a"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10190,7 +10190,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Running tests and trace verification describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "5771659041dbddf3e33bedf4b0d58a58790ff08c0fa6ca1929b88fbc4cbf0c65"
+          "targetFingerprint": "2e452e8b093702ab8bae5f4e0151d7804c2de3ea2580afb51abc2043f2bb3392"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10258,7 +10258,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 01 Stakeholder needs describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10343,7 +10343,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 02 System requirements describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10462,7 +10462,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 04 Component architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "866e134c9abfa9be8f2baad78ca16739778882a2176b9b13ba1f13fa1999a8af"
+          "targetFingerprint": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10547,7 +10547,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 05 Subsystems to code describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10564,7 +10564,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 05 Subsystems to code describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10734,7 +10734,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 08 Main state machine describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10819,7 +10819,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 09 Hidden-link security describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11913,9 +11913,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: DefaultAppColor",
-          "startLine": 186,
-          "endLine": 186,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 184,
+          "endLine": 184,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:35.979Z",
         "modifiedAt": "2026-10-28T18:50:35.979Z"
@@ -11977,9 +11977,9 @@
         "properties": {
           "path": "LinkStow/View/LinkEditorView.swift",
           "symbol": "Named asset reference: GroupBackground",
-          "startLine": 529,
-          "endLine": 529,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "startLine": 530,
+          "endLine": 530,
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:36.979Z",
         "modifiedAt": "2026-10-28T18:50:36.979Z"
@@ -11993,9 +11993,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: GroupBackground",
-          "startLine": 581,
-          "endLine": 581,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 592,
+          "endLine": 592,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:37.371Z",
         "modifiedAt": "2026-10-28T18:50:37.371Z"
@@ -12025,9 +12025,9 @@
         "properties": {
           "path": "LinkStow/View/LinkEditorView.swift",
           "symbol": "Named asset reference: GroupBackgroundSelected",
-          "startLine": 529,
-          "endLine": 529,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "startLine": 530,
+          "endLine": 530,
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:38.184Z",
         "modifiedAt": "2026-10-28T18:50:38.184Z"
@@ -12041,9 +12041,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: GroupBackgroundSelected",
-          "startLine": 79,
-          "endLine": 79,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 80,
+          "endLine": 80,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:38.459Z",
         "modifiedAt": "2026-10-28T18:50:38.459Z"
@@ -12089,9 +12089,9 @@
         "properties": {
           "path": "LinkStow/View/LinkEditorView.swift",
           "symbol": "Named asset reference: GroupForeground",
-          "startLine": 528,
-          "endLine": 528,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "startLine": 529,
+          "endLine": 529,
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:39.403Z",
         "modifiedAt": "2026-10-28T18:50:39.403Z"
@@ -12105,9 +12105,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: GroupForeground",
-          "startLine": 580,
-          "endLine": 580,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 591,
+          "endLine": 591,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:39.638Z",
         "modifiedAt": "2026-10-28T18:50:39.638Z"
@@ -12233,9 +12233,9 @@
         "properties": {
           "path": "LinkStow/View/LinkEditorView.swift",
           "symbol": "Named asset reference: AddButton",
-          "startLine": 574,
-          "endLine": 574,
-          "contentHash": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "startLine": 575,
+          "endLine": 575,
+          "contentHash": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:42.108Z",
         "modifiedAt": "2026-10-28T18:50:42.108Z"
@@ -12249,9 +12249,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: AddButton",
-          "startLine": 266,
-          "endLine": 266,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 264,
+          "endLine": 264,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:42.340Z",
         "modifiedAt": "2026-10-28T18:50:42.340Z"
@@ -12297,9 +12297,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: FilterButton",
-          "startLine": 267,
-          "endLine": 267,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 265,
+          "endLine": 265,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:43.281Z",
         "modifiedAt": "2026-10-28T18:50:43.281Z"
@@ -12329,9 +12329,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: LinkNotFoundButton",
-          "startLine": 265,
-          "endLine": 265,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 263,
+          "endLine": 263,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:43.869Z",
         "modifiedAt": "2026-10-28T18:50:43.869Z"
@@ -12361,9 +12361,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: PasteButton",
-          "startLine": 263,
-          "endLine": 263,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 261,
+          "endLine": 261,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:44.364Z",
         "modifiedAt": "2026-10-28T18:50:44.364Z"
@@ -12393,9 +12393,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: SearchButton",
-          "startLine": 264,
-          "endLine": 264,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 262,
+          "endLine": 262,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:44.899Z",
         "modifiedAt": "2026-10-28T18:50:44.899Z"
@@ -12441,9 +12441,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: linkStow_icon",
-          "startLine": 201,
-          "endLine": 201,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "startLine": 199,
+          "endLine": 199,
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:45.794Z",
         "modifiedAt": "2026-10-28T18:50:45.794Z"
@@ -13763,7 +13763,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13865,7 +13865,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13899,7 +13899,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13933,7 +13933,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13967,7 +13967,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14035,7 +14035,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14069,7 +14069,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14171,7 +14171,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b"
+          "targetFingerprint": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14205,7 +14205,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14239,7 +14239,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14273,7 +14273,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14307,7 +14307,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14341,7 +14341,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14375,7 +14375,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14630,7 +14630,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURED TEST SOURCE: Unit-test source belongs to the target named by the test plan; this is not test execution evidence.",
-          "targetFingerprint": "aa17a2b04a64e12e57d1e3d6b7631e8d8a542427ea7c35bd785fa6f907140073"
+          "targetFingerprint": "95514a4fd904dcbc8060c48ce133f8f1e0861943c6743ac17c85fff228b1a83a"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14647,7 +14647,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURED TEST SOURCE: Unit-test source belongs to the target named by the test plan; this is not test execution evidence.",
-          "targetFingerprint": "5771659041dbddf3e33bedf4b0d58a58790ff08c0fa6ca1929b88fbc4cbf0c65"
+          "targetFingerprint": "2e452e8b093702ab8bae5f4e0151d7804c2de3ea2580afb51abc2043f2bb3392"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14853,7 +14853,7 @@
           "symbol": "MainView.beginLookup calls LinkMetadataService.normalizedURL",
           "startLine": 321,
           "endLine": 321,
-          "contentHash": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"
@@ -14900,7 +14900,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Precise source anchor within this file.",
-          "targetFingerprint": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f"
+          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
         },
         "createdAt": "2026-10-28T17:47:03.819Z",
         "modifiedAt": "2026-10-28T17:47:03.819Z",
@@ -14985,8 +14985,8 @@
           "path": "LinkStowUITests/LinkCaptureUITests.swift",
           "symbol": "LinkCaptureUITests",
           "startLine": 4,
-          "endLine": 108,
-          "contentHash": "3cbe4b48bb8b0adca8438e80332d1bab84ec0ff5a430012877114eb6616005e9"
+          "endLine": 111,
+          "contentHash": "3effc5e11e0d74a314cf8052f97c834d87ec92aef33550ea7fde5c4acd951143"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"

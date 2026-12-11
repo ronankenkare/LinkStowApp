@@ -339,6 +339,7 @@ private extension LinkEditorView {
                     Image(systemName: "xmark.circle.fill")
                         .foregroundColor(.gray)
                 }
+                .buttonStyle(.plain)
                 .accessibilityLabel("Clear title")
                 .accessibilityIdentifier("link-editor-clear-title")
             }

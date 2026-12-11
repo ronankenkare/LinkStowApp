@@ -65,6 +65,7 @@ struct MainView: View {
         let url: URL
     }
     @State private var lookupRequest: LookupRequest?
+    @State private var lookupTask: Task<Void, Never>?
     @State private var captureError: String?
     @State private var mainState: MainButtonState = .pasteLink
 
@@ -125,10 +126,7 @@ struct MainView: View {
                 }
             }
             .ignoresSafeArea(edges: .vertical)
-            .task(id: lookupRequest?.id) { [request = lookupRequest] in
-                guard let request else { return }
-                await finishLookup(request)
-            }
+            .onDisappear { cancelLookup() }
             .toolbar {
                 // Preferences Button
                 ToolbarItem(placement: .topBarTrailing) {
@@ -306,7 +304,9 @@ private extension MainView {
     }
 
     private func updateCaptureInput(_ input: String) {
-        lookupRequest = nil
+        // UIKit may re-emit the current value when ending text entry.
+        guard input != mainTextField else { return }
+        cancelLookup()
         mainTextField = input
         captureError = nil
         linkTitle = ""
@@ -323,8 +323,18 @@ private extension MainView {
             return
         }
         captureError = nil
+        let request = LookupRequest(url: url)
+        lookupRequest = request
+        lookupTask = Task { @MainActor in
+            await finishLookup(request)
+        }
         captureFieldFocused = false
-        lookupRequest = LookupRequest(url: url)
+    }
+
+    private func cancelLookup() {
+        lookupTask?.cancel()
+        lookupTask = nil
+        lookupRequest = nil
     }
 
     @MainActor
@@ -333,6 +343,7 @@ private extension MainView {
         // Also check identity: a non-cooperative loader or repeated identical
         // text must not let an old result replace the current request.
         guard !Task.isCancelled, lookupRequest?.id == request.id else { return }
+        lookupTask = nil
         lookupRequest = nil
         mainTextField = request.url.absoluteString
         linkTitle = preview?.title ?? request.url.host ?? request.url.absoluteString
@@ -364,7 +375,7 @@ private extension MainView {
         if !filterLink {
             changeMainState(to: .pasteLink)
         }
-        lookupRequest = nil
+        cancelLookup()
         captureError = nil
         mainTextField = ""
         linkTitle = ""

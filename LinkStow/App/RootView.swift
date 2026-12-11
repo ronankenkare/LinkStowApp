@@ -23,7 +23,7 @@ struct RootView: View {
         if AppModelContainer.isUITesting {
             let metadata = LinkMetadataService { url in
                 if url.host == "slow.example.com" {
-                    try await Task.sleep(for: .seconds(30))
+                    try await Task.sleep(for: .seconds(60))
                 }
                 throw URLError(.notConnectedToInternet)
             }

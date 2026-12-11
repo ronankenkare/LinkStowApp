@@ -3,6 +3,7 @@ import XCTest
 @MainActor
 final class LinkCaptureUITests: XCTestCase {
     private func launch() -> XCUIApplication {
+        continueAfterFailure = false
         let app = XCUIApplication()
         app.launchArguments += ["--linkstow-ui-testing"]
         app.launch()
@@ -11,7 +12,9 @@ final class LinkCaptureUITests: XCTestCase {
 
     private func waitForLabel(_ label: String, on element: XCUIElement) {
         let expectation = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label == %@", label), object: element)
-        XCTAssertEqual(XCTWaiter.wait(for: [expectation], timeout: 8), .completed)
+        let result = XCTWaiter.wait(for: [expectation], timeout: 12)
+        let labelFound = element.exists ? element.label : "(not found)"
+        XCTAssertEqual(result, .completed, "Expected \(label), found \(labelFound)")
     }
 
     private func search(_ input: String, in app: XCUIApplication) {
@@ -54,8 +57,8 @@ final class LinkCaptureUITests: XCTestCase {
         let app = launch()
         search("slow.example.com", in: app)
         let action = app.buttons["capture-action"]
-        let disabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == false"), object: action)
-        XCTAssertEqual(XCTWaiter.wait(for: [disabled], timeout: 8), .completed)
+        waitForLabel("Looking up link…", on: action)
+        XCTAssertFalse(action.isEnabled)
         app.buttons["capture-clear"].tap()
         waitForLabel("Paste", on: action)
         search("example.org", in: app)

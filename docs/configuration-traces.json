@@ -288,9 +288,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: DefaultAppColor",
       "status": "active",
-      "start_line": 186,
-      "end_line": 186,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 184,
+      "end_line": 184,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-f71dc74c-75a7-4921-8e36-9565bae360dd"
     },
     {
@@ -328,9 +328,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 529,
-      "end_line": 529,
-      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
+      "start_line": 530,
+      "end_line": 530,
+      "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
       "id": "code-artifact-9548b834-4171-411c-8a07-45820ed5dfa4"
     },
     {
@@ -338,9 +338,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 581,
-      "end_line": 581,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 592,
+      "end_line": 592,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-c16ef2a6-b41d-412f-89c6-88235c462409"
     },
     {
@@ -358,9 +358,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupBackgroundSelected",
       "status": "active",
-      "start_line": 529,
-      "end_line": 529,
-      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
+      "start_line": 530,
+      "end_line": 530,
+      "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
       "id": "code-artifact-0ec5c94f-c870-4415-9807-46dfca3097ce"
     },
     {
@@ -368,9 +368,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupBackgroundSelected",
       "status": "active",
-      "start_line": 79,
-      "end_line": 79,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 80,
+      "end_line": 80,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-449a786a-05f1-4582-a512-6975b6f3cc48"
     },
     {
@@ -398,9 +398,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 528,
-      "end_line": 528,
-      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
+      "start_line": 529,
+      "end_line": 529,
+      "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
       "id": "code-artifact-1ffd95cf-7fb9-4b12-90b2-af61897f826a"
     },
     {
@@ -408,9 +408,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 580,
-      "end_line": 580,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 591,
+      "end_line": 591,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-9ea90681-5b5d-4b45-8678-c4b084f9bdc0"
     },
     {
@@ -488,9 +488,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: AddButton",
       "status": "active",
-      "start_line": 574,
-      "end_line": 574,
-      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
+      "start_line": 575,
+      "end_line": 575,
+      "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
       "id": "code-artifact-8eba646d-48d5-4866-9697-fb50961158d1"
     },
     {
@@ -498,9 +498,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: AddButton",
       "status": "active",
-      "start_line": 266,
-      "end_line": 266,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 264,
+      "end_line": 264,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-a0879845-ab6f-4ace-a498-01eef1cc06bd"
     },
     {
@@ -528,9 +528,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: FilterButton",
       "status": "dormant",
-      "start_line": 267,
-      "end_line": 267,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 265,
+      "end_line": 265,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-513aa28e-02cc-4f8b-99f2-d111c34f039e"
     },
     {
@@ -548,9 +548,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: LinkNotFoundButton",
       "status": "active",
-      "start_line": 265,
-      "end_line": 265,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 263,
+      "end_line": 263,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-b42a0d62-7a58-494a-a8e3-35e5aa66dc72"
     },
     {
@@ -568,9 +568,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: PasteButton",
       "status": "active",
-      "start_line": 263,
-      "end_line": 263,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 261,
+      "end_line": 261,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-cecb78ef-b8de-45ce-87ee-87c96439fb9e"
     },
     {
@@ -588,9 +588,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: SearchButton",
       "status": "active",
-      "start_line": 264,
-      "end_line": 264,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 262,
+      "end_line": 262,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-bc7c5dcc-82b6-43e1-bcd5-29bbd827e32c"
     },
     {
@@ -618,9 +618,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: linkStow_icon",
       "status": "active",
-      "start_line": 201,
-      "end_line": 201,
-      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
+      "start_line": 199,
+      "end_line": 199,
+      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
       "id": "code-artifact-82faaa3b-a5c3-47c4-840f-17a135aae29a"
     },
     {
