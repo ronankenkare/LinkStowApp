@@ -14,11 +14,11 @@ The existing System context, Component architecture and Hidden-link security dia
 | --- | --- |
 | [config:info-plist](<../LinkStow-Info.plist#L1>) | Empty base dictionary selected by INFOPLIST_FILE. Generated runtime keys are supplied by project settings; the empty file does not supply Face ID text. |
 | [config:entitlements](<../LinkStow/LinkStow.entitlements#L1>) | Empty signing input selected by CODE_SIGN_ENTITLEMENTS. Declares no additional capability and does not authorize hidden-link access. |
-| [build:Debug:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L460>), [build:Release:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L503>) | NSFaceIDUsageDescription supplies purpose text if OS deviceOwnerAuthentication uses Face ID. That policy also supports passcode; the string is not an authorization decision. |
-| [build:Debug:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L463>), [build:Release:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L506>) | Generated launch metadata is selected. Effective Debug iPhoneOS settings were queried with xcodebuild; Release selection was checked in project source. Neither has UILaunchStoryboardName. |
+| [build:Debug:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L464>), [build:Release:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L507>) | NSFaceIDUsageDescription supplies purpose text if OS deviceOwnerAuthentication uses Face ID. That policy also supports passcode; the string is not an authorization decision. |
+| [build:Debug:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L467>), [build:Release:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L510>) | Generated launch metadata is selected. Effective Debug iPhoneOS settings were queried with xcodebuild; Release selection was checked in project source. Neither has UILaunchStoryboardName. |
 | [resource:storyboard](<../LinkStow/App/LaunchScreen.storyboard#L1>) | Not selected by those launch settings. It contains a real DefaultAppColor reference, but linkStack_icon is missing. No operational launch-screen claim is made. |
-| [config:scheme](<../LinkStow.xcodeproj/xcshareddata/xcschemes/LinkStow.xcscheme#L1>) → [config:test-plan](<../LinkStow.xctestplan#L1>) | Shared scheme selects the test plan and app target. The plan names both unit/UI targets; the UI target contains capture and editing tests and the scheme enables it. These are configuration facts, not test results. |
-| [config:package-pin](<../LinkStow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved#L1>) → [SwiftSoup package declaration](<../LinkStow.xcodeproj/project.pbxproj#L660>) | SwiftSoup is pinned to 2.10.0 at revision `a81b1a5ac933dee8c6cfccf05d5ffcc5eb8c7ec4`; its service import is traced to that dependency. |
+| [config:scheme](<../LinkStow.xcodeproj/xcshareddata/xcschemes/LinkStow.xcscheme#L1>) → [config:test-plan](<../LinkStow.xctestplan#L1>) | Shared scheme selects the test plan and app target. The plan names both unit/UI targets; ViewInspector 0.10.6 links only into the unit-test target, and the UI target runs the live group-filter interaction. These are configuration facts, not test results. |
+| [config:package-pin](<../LinkStow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved#L1>) → [SwiftSoup package declaration](<../LinkStow.xcodeproj/project.pbxproj#L664>) | SwiftSoup is pinned to 2.10.0 at revision `a81b1a5ac933dee8c6cfccf05d5ffcc5eb8c7ec4`; its service import is traced to that dependency. |
 
 Xcode inspection used `xcodebuild -project LinkStow.xcodeproj -scheme LinkStow -configuration Debug -sdk iphoneos -showBuildSettings -json` with temporary derived-data/package directories. Dependency resolution succeeded. The app was not launched, and unit/UI tests were not executed for this trace-only change.
 
@@ -29,9 +29,9 @@ Xcode inspection used `xcodebuild -project LinkStow.xcodeproj -scheme LinkStow -
 | [AccentColor](<../LinkStow/Assets.xcassets/AccentColor.colorset/Contents.json#L1>) | configured-empty | Build settings |
 | [App Icon](<../LinkStow/Assets.xcassets/App Icon.appiconset/Contents.json#L1>) | active | Build settings |
 | [DefaultAppColor](<../LinkStow/Assets.xcassets/DefaultAppColor.colorset/Contents.json#L1>) | active | [MainView.swift line 174](<../LinkStow/View/MainView.swift#L184>), [PreferencesView.swift line 38](<../LinkStow/View/PreferencesView.swift#L38>), [LaunchScreen.storyboard line 45](<../LinkStow/App/LaunchScreen.storyboard#L45>) |
-| [GroupBackground](<../LinkStow/Assets.xcassets/GroupColor/GroupBackground.colorset/Contents.json#L1>) | active | [Group.swift line 86](<../LinkStow/Models/Group.swift#L86>), [LinkEditorView.swift line 526](<../LinkStow/View/LinkEditorView.swift#L530>), [MainView.swift line 574](<../LinkStow/View/MainView.swift#L592>) |
+| [GroupBackground](<../LinkStow/Assets.xcassets/GroupColor/GroupBackground.colorset/Contents.json#L1>) | active | [Group.swift line 86](<../LinkStow/Models/Group.swift#L89>), [LinkEditorView.swift line 526](<../LinkStow/View/LinkEditorView.swift#L530>), [MainView.swift line 574](<../LinkStow/View/MainView.swift#L593>) |
 | [GroupBackgroundSelected](<../LinkStow/Assets.xcassets/GroupColor/GroupBackgroundSelected.colorset/Contents.json#L1>) | active | [LinkEditorView.swift line 526](<../LinkStow/View/LinkEditorView.swift#L530>), [MainView.swift line 76](<../LinkStow/View/MainView.swift#L80>) |
-| [GroupForeground](<../LinkStow/Assets.xcassets/GroupColor/GroupForeground.colorset/Contents.json#L1>) | active | [Group.swift line 85](<../LinkStow/Models/Group.swift#L85>), [LinkEditorView.swift line 525](<../LinkStow/View/LinkEditorView.swift#L529>), [MainView.swift line 573](<../LinkStow/View/MainView.swift#L591>) |
+| [GroupForeground](<../LinkStow/Assets.xcassets/GroupColor/GroupForeground.colorset/Contents.json#L1>) | active | [Group.swift line 85](<../LinkStow/Models/Group.swift#L88>), [LinkEditorView.swift line 525](<../LinkStow/View/LinkEditorView.swift#L529>), [MainView.swift line 573](<../LinkStow/View/MainView.swift#L592>) |
 | [CaptionDemoColor](<../LinkStow/Assets.xcassets/LinkDemoColors/CaptionDemoColor.colorset/Contents.json#L1>) | active | [PreferencesView.swift line 81](<../LinkStow/View/PreferencesView.swift#L81>) |
 | [TitleDemoColor](<../LinkStow/Assets.xcassets/LinkDemoColors/TitleDemoColor.colorset/Contents.json#L1>) | active | [PreferencesView.swift line 67](<../LinkStow/View/PreferencesView.swift#L67>) |
 | [LinkSilver](<../LinkStow/Assets.xcassets/LinkSilver.colorset/Contents.json#L1>) | unreferenced | Catalog inclusion only; no runtime consumer found |
@@ -54,28 +54,28 @@ Image payloads are described by their JSON manifests. The index records the actu
 | Anchor | Status | Range |
 | --- | --- | --- |
 | [build:complete](<../LinkStow.xcodeproj/project.pbxproj#L1>) | active | 1–680 |
-| [build:Debug:plist-input](<../LinkStow.xcodeproj/project.pbxproj#L456>) | active | 447–447 |
-| [build:Debug:generated-plist](<../LinkStow.xcodeproj/project.pbxproj#L455>) | active | 446–446 |
-| [build:Debug:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L460>) | active | 451–451 |
-| [build:Debug:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L463>) | active | 454–454 |
-| [build:Debug:signing-input](<../LinkStow.xcodeproj/project.pbxproj#L449>) | active | 440–440 |
-| [build:Debug:app-icon](<../LinkStow.xcodeproj/project.pbxproj#L446>) | active | 437–437 |
-| [build:Debug:accent-color](<../LinkStow.xcodeproj/project.pbxproj#L447>) | active | 438–438 |
-| [build:Release:plist-input](<../LinkStow.xcodeproj/project.pbxproj#L499>) | active | 490–490 |
-| [build:Release:generated-plist](<../LinkStow.xcodeproj/project.pbxproj#L498>) | active | 489–489 |
-| [build:Release:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L503>) | active | 494–494 |
-| [build:Release:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L506>) | active | 497–497 |
-| [build:Release:signing-input](<../LinkStow.xcodeproj/project.pbxproj#L492>) | active | 483–483 |
-| [build:Release:app-icon](<../LinkStow.xcodeproj/project.pbxproj#L489>) | active | 480–480 |
-| [build:Release:accent-color](<../LinkStow.xcodeproj/project.pbxproj#L490>) | active | 481–481 |
-| [LinkStow synchronized source/resource folder](<../LinkStow.xcodeproj/project.pbxproj#L57>) | active | 57–62 |
+| [build:Debug:plist-input](<../LinkStow.xcodeproj/project.pbxproj#L460>) | active | 447–447 |
+| [build:Debug:generated-plist](<../LinkStow.xcodeproj/project.pbxproj#L459>) | active | 446–446 |
+| [build:Debug:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L464>) | active | 451–451 |
+| [build:Debug:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L467>) | active | 454–454 |
+| [build:Debug:signing-input](<../LinkStow.xcodeproj/project.pbxproj#L453>) | active | 440–440 |
+| [build:Debug:app-icon](<../LinkStow.xcodeproj/project.pbxproj#L450>) | active | 437–437 |
+| [build:Debug:accent-color](<../LinkStow.xcodeproj/project.pbxproj#L451>) | active | 438–438 |
+| [build:Release:plist-input](<../LinkStow.xcodeproj/project.pbxproj#L503>) | active | 490–490 |
+| [build:Release:generated-plist](<../LinkStow.xcodeproj/project.pbxproj#L502>) | active | 489–489 |
+| [build:Release:face-id-purpose](<../LinkStow.xcodeproj/project.pbxproj#L507>) | active | 494–494 |
+| [build:Release:generated-launch-screen](<../LinkStow.xcodeproj/project.pbxproj#L510>) | active | 497–497 |
+| [build:Release:signing-input](<../LinkStow.xcodeproj/project.pbxproj#L496>) | active | 483–483 |
+| [build:Release:app-icon](<../LinkStow.xcodeproj/project.pbxproj#L493>) | active | 480–480 |
+| [build:Release:accent-color](<../LinkStow.xcodeproj/project.pbxproj#L494>) | active | 481–481 |
+| [LinkStow synchronized source/resource folder](<../LinkStow.xcodeproj/project.pbxproj#L58>) | active | 57–62 |
 | [config:info-plist](<../LinkStow-Info.plist#L1>) | empty-input | 1–5 |
 | [config:entitlements](<../LinkStow/LinkStow.entitlements#L1>) | empty-input | 1–5 |
 | [resource:storyboard](<../LinkStow/App/LaunchScreen.storyboard#L1>) | not-selected-by-launch-settings | 1–64 |
 | [config:scheme](<../LinkStow.xcodeproj/xcshareddata/xcschemes/LinkStow.xcscheme#L1>) | active | 1–107 |
 | [config:test-plan](<../LinkStow.xctestplan#L1>) | active | 1–38 |
 | [config:package-pin](<../LinkStow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved#L1>) | active | 1–15 |
-| [SwiftSoup package declaration](<../LinkStow.xcodeproj/project.pbxproj#L660>) | active | 651–660 |
+| [SwiftSoup package declaration](<../LinkStow.xcodeproj/project.pbxproj#L664>) | active | 651–660 |
 | [tool:configuration-checker](<../scripts/check_configuration_traces.py#L1>) | active | 1–112 |
 
 ## Reference semantics

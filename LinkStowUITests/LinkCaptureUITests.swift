@@ -2,10 +2,10 @@ import XCTest
 
 @MainActor
 final class LinkCaptureUITests: XCTestCase {
-    private func launch() -> XCUIApplication {
+    private func launch(arguments: [String] = []) -> XCUIApplication {
         continueAfterFailure = false
         let app = XCUIApplication()
-        app.launchArguments += ["--linkstow-ui-testing"]
+        app.launchArguments += ["--linkstow-ui-testing"] + arguments
         app.launch()
         return app
     }
@@ -100,6 +100,29 @@ final class LinkCaptureUITests: XCTestCase {
         alert.buttons["Delete"].tap()
         let removed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: row)
         XCTAssertEqual(XCTWaiter.wait(for: [removed], timeout: 8), .completed)
+    }
+
+    func testGroupCapsulePaddingCanToggleTheLibraryFilter() {
+        let app = launch(arguments: ["--linkstow-seed-group-filter"])
+        let bubble = app.buttons.matching(identifier: "library-group-filter").firstMatch
+        let rows = app.buttons.matching(identifier: "saved-link-row")
+        let reading = rows.matching(NSPredicate(format: "label CONTAINS %@", "Reading link")).firstMatch
+        let other = rows.matching(NSPredicate(format: "label CONTAINS %@", "Other link")).firstMatch
+
+        XCTAssertTrue(bubble.waitForExistence(timeout: 10))
+        XCTAssertTrue(reading.waitForExistence(timeout: 10))
+        XCTAssertTrue(other.waitForExistence(timeout: 10))
+
+        // This coordinate is on the leading horizontal padding, outside the icon and title.
+        bubble.coordinate(withNormalizedOffset: CGVector(dx: 0, dy: 0.5))
+            .withOffset(CGVector(dx: 6, dy: 0)).tap()
+        let removed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: other)
+        XCTAssertEqual(XCTWaiter.wait(for: [removed], timeout: 8), .completed)
+        XCTAssertTrue(reading.exists)
+
+        bubble.tap()
+        XCTAssertTrue(other.waitForExistence(timeout: 8))
+        XCTAssertTrue(reading.exists)
     }
 
     func testNonLinkTextNeverOpensEditor() {

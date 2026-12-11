@@ -57,8 +57,8 @@
           "path": "LinkStow/App/ModelContainerProvider.swift",
           "symbol": "AppModelContainer",
           "startLine": 4,
-          "endLine": 29,
-          "contentHash": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "endLine": 42,
+          "contentHash": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T17:46:33.730Z",
         "modifiedAt": "2026-10-28T17:46:33.730Z"
@@ -73,8 +73,8 @@
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView",
           "startLine": 43,
-          "endLine": 852,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "endLine": 853,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T17:46:33.980Z",
         "modifiedAt": "2026-10-28T17:46:33.980Z"
@@ -184,9 +184,9 @@
         "properties": {
           "path": "LinkStow/Models/Group.swift",
           "symbol": "GroupModel",
-          "startLine": 6,
-          "endLine": 88,
-          "contentHash": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "startLine": 7,
+          "endLine": 91,
+          "contentHash": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T17:46:35.701Z",
         "modifiedAt": "2026-10-28T17:46:35.701Z"
@@ -2863,7 +2863,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "targetFingerprint": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -2897,7 +2897,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -3135,7 +3135,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -3388,9 +3388,9 @@
         "properties": {
           "path": "LinkStowTests/Models/GroupTests.swift",
           "symbol": "GroupTests",
-          "startLine": 6,
-          "endLine": 993,
-          "contentHash": "b32e1894819c9241b30e896c44b58e405c592839de1afec4b84882a0c4f389be"
+          "startLine": 7,
+          "endLine": 823,
+          "contentHash": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
         },
         "createdAt": "2026-10-28T17:53:19.416Z",
         "modifiedAt": "2026-10-28T17:53:19.416Z"
@@ -4540,7 +4540,7 @@
           "symbol": "MainView.finishLookup calls MainController.fetchLinkMetadata",
           "startLine": 342,
           "endLine": 342,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"
@@ -4604,7 +4604,7 @@
           "symbol": "MainView.addButtonPressed calls MainController.createLink",
           "startLine": 357,
           "endLine": 362,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:05.558Z",
         "modifiedAt": "2026-10-28T18:09:05.558Z"
@@ -4938,9 +4938,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.filterHiddenView calls authenticateUser",
-          "startLine": 516,
-          "endLine": 516,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 517,
+          "endLine": 517,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:08.761Z",
         "modifiedAt": "2026-10-28T18:09:08.761Z"
@@ -4970,9 +4970,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.handleDeleteConfirmation calls MainController.deleteLink",
-          "startLine": 836,
-          "endLine": 836,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 837,
+          "endLine": 837,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:09.051Z",
         "modifiedAt": "2026-10-28T18:09:09.051Z"
@@ -5050,9 +5050,9 @@
         "properties": {
           "path": "LinkStow/Models/Group.swift",
           "symbol": "GroupModel.updateGroup",
-          "startLine": 37,
-          "endLine": 52,
-          "contentHash": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "startLine": 38,
+          "endLine": 53,
+          "contentHash": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:09:09.773Z",
         "modifiedAt": "2026-10-28T18:09:09.773Z"
@@ -5146,9 +5146,9 @@
         "properties": {
           "path": "LinkStow/Models/Group.swift",
           "symbol": "GroupModel.updateGroup calls SymbolModel.init",
-          "startLine": 45,
-          "endLine": 51,
-          "contentHash": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "startLine": 46,
+          "endLine": 52,
+          "contentHash": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:09:10.642Z",
         "modifiedAt": "2026-10-28T18:09:10.642Z"
@@ -5242,9 +5242,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls MainController.openLink",
-          "startLine": 678,
-          "endLine": 678,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 679,
+          "endLine": 679,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:11.513Z",
         "modifiedAt": "2026-10-28T18:09:11.513Z"
@@ -5274,9 +5274,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkEditorView",
-          "startLine": 739,
-          "endLine": 743,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 740,
+          "endLine": 744,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:11.801Z",
         "modifiedAt": "2026-10-28T18:09:11.801Z"
@@ -5290,9 +5290,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls QRCodeView",
-          "startLine": 749,
-          "endLine": 749,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 750,
+          "endLine": 750,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:12.091Z",
         "modifiedAt": "2026-10-28T18:09:12.091Z"
@@ -5322,9 +5322,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls ShareSheet",
-          "startLine": 753,
-          "endLine": 753,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 754,
+          "endLine": 754,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:12.387Z",
         "modifiedAt": "2026-10-28T18:09:12.387Z"
@@ -5338,9 +5338,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkModel.viewSymbol",
-          "startLine": 681,
-          "endLine": 681,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 682,
+          "endLine": 682,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:12.532Z",
         "modifiedAt": "2026-10-28T18:09:12.532Z"
@@ -5370,9 +5370,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.filteredLinks calls LinkModel.checkLinkInGroup",
-          "startLine": 780,
-          "endLine": 780,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 781,
+          "endLine": 781,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:12.818Z",
         "modifiedAt": "2026-10-28T18:09:12.818Z"
@@ -5468,7 +5468,7 @@
           "symbol": "MainView.init",
           "startLine": 94,
           "endLine": 97,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:13.834Z",
         "modifiedAt": "2026-10-28T18:09:13.834Z"
@@ -5500,7 +5500,7 @@
           "symbol": "MainView.controlArea calls LinkEditorView",
           "startLine": 186,
           "endLine": 190,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:14.267Z",
         "modifiedAt": "2026-10-28T18:09:14.267Z"
@@ -5706,9 +5706,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls LinkEditorView (type declaration)",
-          "startLine": 739,
-          "endLine": 743,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 740,
+          "endLine": 744,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:53.214Z",
         "modifiedAt": "2026-10-28T18:10:53.214Z"
@@ -5738,9 +5738,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls QRCodeView (type declaration)",
-          "startLine": 749,
-          "endLine": 749,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 750,
+          "endLine": 750,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:53.799Z",
         "modifiedAt": "2026-10-28T18:10:53.799Z"
@@ -5770,9 +5770,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "MainView.linkListArea calls ShareSheet (type declaration)",
-          "startLine": 753,
-          "endLine": 753,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 754,
+          "endLine": 754,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:54.367Z",
         "modifiedAt": "2026-10-28T18:10:54.367Z"
@@ -5852,7 +5852,7 @@
           "symbol": "MainView.controlArea calls LinkEditorView (type declaration)",
           "startLine": 186,
           "endLine": 190,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.033Z",
         "modifiedAt": "2026-10-28T18:10:56.033Z"
@@ -5866,7 +5866,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -5934,7 +5934,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6291,7 +6291,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6325,7 +6325,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6410,7 +6410,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise definition source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6512,7 +6512,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6580,7 +6580,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6614,7 +6614,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6648,7 +6648,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6733,7 +6733,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise definition source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6954,7 +6954,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -6988,7 +6988,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7022,7 +7022,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7107,7 +7107,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -7430,7 +7430,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: MainController.addGroup invokes GroupModel.updateGroup via groupModel.updateGroup. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7464,7 +7464,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: MainController.updateGroup invokes GroupModel.updateGroup via groupModel.updateGroup. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -7685,7 +7685,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CALLS: RootView.body invokes MainView.init via MainView. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:10:57.129Z",
         "modifiedAt": "2026-10-28T18:10:57.129Z",
@@ -8280,7 +8280,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8297,7 +8297,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8331,7 +8331,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8382,7 +8382,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Additional construction/declaration navigation anchor within this containing Swift source file; exact call mappings are indexed separately.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:16:28.581Z",
         "modifiedAt": "2026-10-28T18:16:28.581Z",
@@ -8401,7 +8401,7 @@
           "symbol": "README — complete document",
           "startLine": 1,
           "endLine": 130,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:17.052Z",
         "modifiedAt": "2026-10-28T18:32:44.437Z"
@@ -8415,9 +8415,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "LinkStow target build settings",
-          "startLine": 445,
-          "endLine": 689,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 449,
+          "endLine": 706,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:31:17.451Z",
         "modifiedAt": "2026-10-28T18:31:17.451Z"
@@ -8449,7 +8449,7 @@
           "symbol": "README — Overview",
           "startLine": 5,
           "endLine": 8,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:17.943Z",
         "modifiedAt": "2026-10-28T18:31:17.943Z"
@@ -8465,7 +8465,7 @@
           "symbol": "README — Feature: Smart link saving",
           "startLine": 11,
           "endLine": 11,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:18.374Z",
         "modifiedAt": "2026-10-28T18:31:18.374Z"
@@ -8481,7 +8481,7 @@
           "symbol": "README — Feature: Groups",
           "startLine": 12,
           "endLine": 12,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:18.762Z",
         "modifiedAt": "2026-10-28T18:31:18.762Z"
@@ -8497,7 +8497,7 @@
           "symbol": "README — Feature: Library filtering",
           "startLine": 13,
           "endLine": 13,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:19.015Z",
         "modifiedAt": "2026-10-28T18:31:19.015Z"
@@ -8513,7 +8513,7 @@
           "symbol": "README — Feature: Hidden links",
           "startLine": 14,
           "endLine": 14,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:19.530Z",
         "modifiedAt": "2026-10-28T18:31:19.530Z"
@@ -8529,7 +8529,7 @@
           "symbol": "README — Feature: Reminder fields",
           "startLine": 15,
           "endLine": 15,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:19.769Z",
         "modifiedAt": "2026-10-28T18:31:19.769Z"
@@ -8545,7 +8545,7 @@
           "symbol": "README — Feature: QR codes",
           "startLine": 16,
           "endLine": 16,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:20.136Z",
         "modifiedAt": "2026-10-28T18:31:20.136Z"
@@ -8561,7 +8561,7 @@
           "symbol": "README — Feature: Custom symbols",
           "startLine": 17,
           "endLine": 17,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:20.549Z",
         "modifiedAt": "2026-10-28T18:31:20.549Z"
@@ -8577,7 +8577,7 @@
           "symbol": "README — Feature: Appearance settings",
           "startLine": 18,
           "endLine": 18,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:20.914Z",
         "modifiedAt": "2026-10-28T18:31:20.914Z"
@@ -8593,7 +8593,7 @@
           "symbol": "README — Requirements / build settings",
           "startLine": 20,
           "endLine": 25,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:21.300Z",
         "modifiedAt": "2026-10-28T18:31:21.300Z"
@@ -8609,7 +8609,7 @@
           "symbol": "README — Getting started and local storage",
           "startLine": 26,
           "endLine": 34,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:21.607Z",
         "modifiedAt": "2026-10-28T18:31:21.607Z"
@@ -8625,7 +8625,7 @@
           "symbol": "README — Project structure",
           "startLine": 35,
           "endLine": 63,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:21.926Z",
         "modifiedAt": "2026-10-28T18:31:21.926Z"
@@ -8641,7 +8641,7 @@
           "symbol": "README — Architecture",
           "startLine": 64,
           "endLine": 80,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:22.306Z",
         "modifiedAt": "2026-10-28T18:31:22.306Z"
@@ -8657,7 +8657,7 @@
           "symbol": "README — Data models",
           "startLine": 81,
           "endLine": 97,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:22.659Z",
         "modifiedAt": "2026-10-28T18:31:22.659Z"
@@ -8673,7 +8673,7 @@
           "symbol": "README — Running tests and trace verification",
           "startLine": 98,
           "endLine": 114,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:23.062Z",
         "modifiedAt": "2026-10-28T18:31:23.062Z"
@@ -8689,7 +8689,7 @@
           "symbol": "README — Diagram bridge: 01 Stakeholder needs",
           "startLine": 121,
           "endLine": 121,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:23.433Z",
         "modifiedAt": "2026-10-28T18:31:23.433Z"
@@ -8705,7 +8705,7 @@
           "symbol": "README — Diagram bridge: 02 System requirements",
           "startLine": 122,
           "endLine": 122,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:23.811Z",
         "modifiedAt": "2026-10-28T18:31:23.811Z"
@@ -8721,7 +8721,7 @@
           "symbol": "README — Diagram bridge: 03 System context",
           "startLine": 123,
           "endLine": 123,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:24.181Z",
         "modifiedAt": "2026-10-28T18:31:24.181Z"
@@ -8737,7 +8737,7 @@
           "symbol": "README — Diagram bridge: 04 Component architecture",
           "startLine": 124,
           "endLine": 124,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:24.550Z",
         "modifiedAt": "2026-10-28T18:31:24.550Z"
@@ -8753,7 +8753,7 @@
           "symbol": "README — Diagram bridge: 05 Subsystems to code",
           "startLine": 125,
           "endLine": 125,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:24.910Z",
         "modifiedAt": "2026-10-28T18:31:24.910Z"
@@ -8769,7 +8769,7 @@
           "symbol": "README — Diagram bridge: 06 Save-link flow",
           "startLine": 126,
           "endLine": 126,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:25.157Z",
         "modifiedAt": "2026-10-28T18:31:25.157Z"
@@ -8785,7 +8785,7 @@
           "symbol": "README — Diagram bridge: 07 Data model",
           "startLine": 127,
           "endLine": 127,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:25.537Z",
         "modifiedAt": "2026-10-28T18:31:25.537Z"
@@ -8801,7 +8801,7 @@
           "symbol": "README — Diagram bridge: 08 Main state machine",
           "startLine": 128,
           "endLine": 128,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:25.894Z",
         "modifiedAt": "2026-10-28T18:31:25.894Z"
@@ -8817,7 +8817,7 @@
           "symbol": "README — Diagram bridge: 09 Hidden-link security",
           "startLine": 129,
           "endLine": 129,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.192Z",
         "modifiedAt": "2026-10-28T18:31:26.192Z"
@@ -8833,7 +8833,7 @@
           "symbol": "README — Diagram bridge: 10 Code call paths",
           "startLine": 130,
           "endLine": 130,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.533Z",
         "modifiedAt": "2026-10-28T18:31:26.533Z"
@@ -8864,7 +8864,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -8898,7 +8898,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Overview describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -8932,7 +8932,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -8949,7 +8949,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Smart link saving describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9000,7 +9000,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9068,7 +9068,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Groups describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9085,7 +9085,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9102,7 +9102,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Library filtering describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9119,7 +9119,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9136,7 +9136,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Hidden links describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9204,7 +9204,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9289,7 +9289,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9340,7 +9340,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9408,7 +9408,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9442,7 +9442,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Appearance settings describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9459,7 +9459,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9476,7 +9476,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Requirements / build settings describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9493,7 +9493,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9527,7 +9527,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Getting started and local storage describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "targetFingerprint": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9544,7 +9544,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9595,7 +9595,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "targetFingerprint": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9612,7 +9612,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9731,7 +9731,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9850,7 +9850,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9935,7 +9935,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9952,7 +9952,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "targetFingerprint": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9986,7 +9986,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Architecture describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10003,7 +10003,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10037,7 +10037,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Data models describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10071,7 +10071,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10122,7 +10122,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Running tests and trace verification describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "b32e1894819c9241b30e896c44b58e405c592839de1afec4b84882a0c4f389be"
+          "targetFingerprint": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10241,7 +10241,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10258,7 +10258,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 01 Stakeholder needs describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10292,7 +10292,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10343,7 +10343,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 02 System requirements describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10377,7 +10377,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10394,7 +10394,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 03 System context describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "3ef61db76267a2fe5eeea1842ae30dfc17cafe43b66d088445fc886782ade541"
+          "targetFingerprint": "f3982a4e5d27c6e24067d80ccc9b2103d732397c90a5adfcef0124c2ec8fd3ec"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10445,7 +10445,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10513,7 +10513,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10547,7 +10547,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 05 Subsystems to code describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10581,7 +10581,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10649,7 +10649,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10683,7 +10683,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 07 Data model describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10717,7 +10717,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10734,7 +10734,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 08 Main state machine describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10768,7 +10768,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10819,7 +10819,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Diagram bridge: 09 Hidden-link security describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10836,7 +10836,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10921,7 +10921,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 01 Stakeholder needs is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10938,7 +10938,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 02 System requirements is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10955,7 +10955,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 03 System context is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10972,7 +10972,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 04 Component architecture is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10989,7 +10989,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 05 Subsystems to code is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11006,7 +11006,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 06 Save-link flow is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11023,7 +11023,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 07 Data model is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11040,7 +11040,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 08 Main state machine is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11057,7 +11057,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 09 Hidden-link security is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11074,7 +11074,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 10 Code call paths is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11091,7 +11091,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11108,7 +11108,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11125,7 +11125,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11142,7 +11142,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11159,7 +11159,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11176,7 +11176,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11193,7 +11193,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11210,7 +11210,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11227,7 +11227,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11244,7 +11244,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11261,7 +11261,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11278,7 +11278,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11295,7 +11295,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11312,7 +11312,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11329,7 +11329,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11346,7 +11346,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11363,7 +11363,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11380,7 +11380,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11397,7 +11397,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11414,7 +11414,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11431,7 +11431,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Target settings enforce the iOS deployment target, supported platforms and Swift language mode documented in this README section.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:32:44.728Z",
         "modifiedAt": "2026-10-28T18:32:44.728Z",
@@ -11448,7 +11448,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "This local tool implements the README trace-integrity verification command; this does not claim execution of application unit tests.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:32:44.728Z",
         "modifiedAt": "2026-10-28T18:32:44.728Z",
@@ -11466,8 +11466,8 @@
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:complete",
           "startLine": 1,
-          "endLine": 689,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "endLine": 706,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:26.877Z",
         "modifiedAt": "2026-10-28T18:50:26.877Z"
@@ -11481,9 +11481,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:plist-input",
-          "startLine": 456,
-          "endLine": 456,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 460,
+          "endLine": 460,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:27.113Z",
         "modifiedAt": "2026-10-28T18:50:27.113Z"
@@ -11497,9 +11497,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:generated-plist",
-          "startLine": 455,
-          "endLine": 455,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 459,
+          "endLine": 459,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:27.344Z",
         "modifiedAt": "2026-10-28T18:50:27.344Z"
@@ -11513,9 +11513,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:face-id-purpose",
-          "startLine": 460,
-          "endLine": 460,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 464,
+          "endLine": 464,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:27.589Z",
         "modifiedAt": "2026-10-28T18:50:27.589Z"
@@ -11529,9 +11529,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:generated-launch-screen",
-          "startLine": 463,
-          "endLine": 463,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 467,
+          "endLine": 467,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:27.861Z",
         "modifiedAt": "2026-10-28T18:50:27.861Z"
@@ -11545,9 +11545,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:signing-input",
-          "startLine": 449,
-          "endLine": 449,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 453,
+          "endLine": 453,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:28.265Z",
         "modifiedAt": "2026-10-28T18:50:28.265Z"
@@ -11561,9 +11561,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:app-icon",
-          "startLine": 446,
-          "endLine": 446,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 450,
+          "endLine": 450,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:28.499Z",
         "modifiedAt": "2026-10-28T18:50:28.499Z"
@@ -11577,9 +11577,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Debug:accent-color",
-          "startLine": 447,
-          "endLine": 447,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 451,
+          "endLine": 451,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:28.914Z",
         "modifiedAt": "2026-10-28T18:50:28.914Z"
@@ -11593,9 +11593,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:plist-input",
-          "startLine": 499,
-          "endLine": 499,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 503,
+          "endLine": 503,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:29.326Z",
         "modifiedAt": "2026-10-28T18:50:29.326Z"
@@ -11609,9 +11609,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:generated-plist",
-          "startLine": 498,
-          "endLine": 498,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 502,
+          "endLine": 502,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:29.573Z",
         "modifiedAt": "2026-10-28T18:50:29.573Z"
@@ -11625,9 +11625,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:face-id-purpose",
-          "startLine": 503,
-          "endLine": 503,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 507,
+          "endLine": 507,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:29.964Z",
         "modifiedAt": "2026-10-28T18:50:29.964Z"
@@ -11641,9 +11641,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:generated-launch-screen",
-          "startLine": 506,
-          "endLine": 506,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 510,
+          "endLine": 510,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:30.361Z",
         "modifiedAt": "2026-10-28T18:50:30.361Z"
@@ -11657,9 +11657,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:signing-input",
-          "startLine": 492,
-          "endLine": 492,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 496,
+          "endLine": 496,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:30.596Z",
         "modifiedAt": "2026-10-28T18:50:30.596Z"
@@ -11673,9 +11673,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:app-icon",
-          "startLine": 489,
-          "endLine": 489,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 493,
+          "endLine": 493,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:30.921Z",
         "modifiedAt": "2026-10-28T18:50:30.921Z"
@@ -11689,9 +11689,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "build:Release:accent-color",
-          "startLine": 490,
-          "endLine": 490,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 494,
+          "endLine": 494,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:31.152Z",
         "modifiedAt": "2026-10-28T18:50:31.152Z"
@@ -11705,9 +11705,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "LinkStow synchronized source/resource folder",
-          "startLine": 57,
-          "endLine": 62,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 58,
+          "endLine": 63,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:31.570Z",
         "modifiedAt": "2026-10-28T18:50:31.570Z"
@@ -11802,8 +11802,8 @@
           "path": "LinkStow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved",
           "symbol": "config:package-pin",
           "startLine": 1,
-          "endLine": 15,
-          "contentHash": "71fcf03746bdca9254fbb3c08d050ba6919a50c1c30faa9f6c4569e93e7f4816"
+          "endLine": 24,
+          "contentHash": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
         },
         "createdAt": "2026-10-28T18:50:33.572Z",
         "modifiedAt": "2026-10-28T18:50:33.572Z"
@@ -11817,9 +11817,9 @@
         "properties": {
           "path": "LinkStow.xcodeproj/project.pbxproj",
           "symbol": "SwiftSoup package declaration",
-          "startLine": 660,
-          "endLine": 669,
-          "contentHash": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "startLine": 664,
+          "endLine": 681,
+          "contentHash": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:33.964Z",
         "modifiedAt": "2026-10-28T18:50:33.964Z"
@@ -11915,7 +11915,7 @@
           "symbol": "Named asset reference: DefaultAppColor",
           "startLine": 184,
           "endLine": 184,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:35.979Z",
         "modifiedAt": "2026-10-28T18:50:35.979Z"
@@ -11961,9 +11961,9 @@
         "properties": {
           "path": "LinkStow/Models/Group.swift",
           "symbol": "Named asset reference: GroupBackground",
-          "startLine": 86,
-          "endLine": 86,
-          "contentHash": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "startLine": 89,
+          "endLine": 89,
+          "contentHash": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:50:36.741Z",
         "modifiedAt": "2026-10-28T18:50:36.741Z"
@@ -11993,9 +11993,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: GroupBackground",
-          "startLine": 592,
-          "endLine": 592,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 593,
+          "endLine": 593,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:37.371Z",
         "modifiedAt": "2026-10-28T18:50:37.371Z"
@@ -12043,7 +12043,7 @@
           "symbol": "Named asset reference: GroupBackgroundSelected",
           "startLine": 80,
           "endLine": 80,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:38.459Z",
         "modifiedAt": "2026-10-28T18:50:38.459Z"
@@ -12073,9 +12073,9 @@
         "properties": {
           "path": "LinkStow/Models/Group.swift",
           "symbol": "Named asset reference: GroupForeground",
-          "startLine": 85,
-          "endLine": 85,
-          "contentHash": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "startLine": 88,
+          "endLine": 88,
+          "contentHash": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:50:39.179Z",
         "modifiedAt": "2026-10-28T18:50:39.179Z"
@@ -12105,9 +12105,9 @@
         "properties": {
           "path": "LinkStow/View/MainView.swift",
           "symbol": "Named asset reference: GroupForeground",
-          "startLine": 591,
-          "endLine": 591,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "startLine": 592,
+          "endLine": 592,
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:39.638Z",
         "modifiedAt": "2026-10-28T18:50:39.638Z"
@@ -12251,7 +12251,7 @@
           "symbol": "Named asset reference: AddButton",
           "startLine": 264,
           "endLine": 264,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:42.340Z",
         "modifiedAt": "2026-10-28T18:50:42.340Z"
@@ -12299,7 +12299,7 @@
           "symbol": "Named asset reference: FilterButton",
           "startLine": 265,
           "endLine": 265,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:43.281Z",
         "modifiedAt": "2026-10-28T18:50:43.281Z"
@@ -12331,7 +12331,7 @@
           "symbol": "Named asset reference: LinkNotFoundButton",
           "startLine": 263,
           "endLine": 263,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:43.869Z",
         "modifiedAt": "2026-10-28T18:50:43.869Z"
@@ -12363,7 +12363,7 @@
           "symbol": "Named asset reference: PasteButton",
           "startLine": 261,
           "endLine": 261,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:44.364Z",
         "modifiedAt": "2026-10-28T18:50:44.364Z"
@@ -12395,7 +12395,7 @@
           "symbol": "Named asset reference: SearchButton",
           "startLine": 262,
           "endLine": 262,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:44.899Z",
         "modifiedAt": "2026-10-28T18:50:44.899Z"
@@ -12443,7 +12443,7 @@
           "symbol": "Named asset reference: linkStow_icon",
           "startLine": 199,
           "endLine": 199,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:45.794Z",
         "modifiedAt": "2026-10-28T18:50:45.794Z"
@@ -12491,7 +12491,7 @@
           "symbol": "README branding image",
           "startLine": 2,
           "endLine": 2,
-          "contentHash": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:50:46.518Z",
         "modifiedAt": "2026-10-28T18:50:46.518Z"
@@ -12505,7 +12505,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12522,7 +12522,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12539,7 +12539,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12556,7 +12556,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12573,7 +12573,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12590,7 +12590,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12607,7 +12607,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12624,7 +12624,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12641,7 +12641,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12658,7 +12658,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12675,7 +12675,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12692,7 +12692,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12709,7 +12709,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12726,7 +12726,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12743,7 +12743,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12760,7 +12760,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION PART: Exact project setting/declaration within this Xcode project file.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12794,7 +12794,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTED CONFIGURATION INPUT: Empty base plist selected by INFOPLIST_FILE; generated keys come from project settings, not this empty dictionary.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12811,7 +12811,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTED SIGNING INPUT: Empty entitlements file selected by CODE_SIGN_ENTITLEMENTS; declares no extra capabilities.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12896,7 +12896,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "PLATFORM CONFIGURATION EVIDENCE: Hidden-link UI uses LocalAuthentication; this setting supplies the Face ID purpose text in this build configuration.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12913,7 +12913,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "ASSOCIATED PLATFORM PURPOSE: OS Face ID presentation uses this declared purpose; not a direct Swift method call or entitlement grant.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -12964,7 +12964,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "NOT SELECTED AT LAUNCH: Effective Debug settings and declared Release settings select generated launch-screen metadata and contain no UILaunchStoryboardName.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13049,7 +13049,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "PLATFORM CONFIGURATION EVIDENCE: Hidden-link UI uses LocalAuthentication; this setting supplies the Face ID purpose text in this build configuration.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13066,7 +13066,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "ASSOCIATED PLATFORM PURPOSE: OS Face ID presentation uses this declared purpose; not a direct Swift method call or entitlement grant.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13117,7 +13117,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "NOT SELECTED AT LAUNCH: Effective Debug settings and declared Release settings select generated launch-screen metadata and contain no UILaunchStoryboardName.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13168,7 +13168,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION CONTEXT: Build/resource evidence for the application boundary. The storyboard is explicitly not selected as the launch screen.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13185,7 +13185,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURATION CONTEXT: Build/resource evidence for the application boundary. The storyboard is explicitly not selected as the launch screen.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.944Z",
         "modifiedAt": "2026-10-28T18:50:46.944Z",
@@ -13219,7 +13219,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "RESOURCE IN SOURCE FOLDER: Present in the synchronized app source/resource folder; inclusion does not establish startup selection.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13236,7 +13236,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: configured-empty. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13253,7 +13253,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13287,7 +13287,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13321,7 +13321,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13355,7 +13355,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13389,7 +13389,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13423,7 +13423,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13457,7 +13457,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13491,7 +13491,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13508,7 +13508,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: documentation-only. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13525,7 +13525,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13559,7 +13559,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13576,7 +13576,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: dormant. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13593,7 +13593,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13627,7 +13627,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13661,7 +13661,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13695,7 +13695,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: unreferenced. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13712,7 +13712,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CATALOG RESOURCE INPUT: Asset definition in the app asset catalog. Status: active. Inclusion is distinct from runtime use.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13763,7 +13763,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13831,7 +13831,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13899,7 +13899,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -13967,7 +13967,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14001,7 +14001,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233"
+          "targetFingerprint": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14069,7 +14069,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14205,7 +14205,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14239,7 +14239,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14273,7 +14273,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14307,7 +14307,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14341,7 +14341,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14375,7 +14375,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14477,7 +14477,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTATION PART: Brand image reference within the README.",
-          "targetFingerprint": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c"
+          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14511,7 +14511,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTS BUILD TARGET: Build/launch actions select the LinkStow target defined by this project.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14528,7 +14528,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SELECTS TEST TARGETS: Names LinkStowTests and LinkStowUITests; the UI target has isolated capture and editing tests. The shared scheme enables the UI Testable.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14579,7 +14579,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "CONFIGURED TEST SOURCE: Unit-test source belongs to the target named by the test plan; this is not test execution evidence.",
-          "targetFingerprint": "b32e1894819c9241b30e896c44b58e405c592839de1afec4b84882a0c4f389be"
+          "targetFingerprint": "fbd8baa4e905e436204c13cafa0a2fbd652b2c73ea11ff2eb33258e85998120d"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14715,7 +14715,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "LOCKS DEPENDENCY: Pins the SwiftSoup package used by the project; the lockfile is not a cache or log.",
-          "targetFingerprint": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99"
+          "targetFingerprint": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14732,7 +14732,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "RESOLVED DEPENDENCY: Project declares SwiftSoup; the resolved lock records its checked-in version and revision.",
-          "targetFingerprint": "71fcf03746bdca9254fbb3c08d050ba6919a50c1c30faa9f6c4569e93e7f4816"
+          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14749,7 +14749,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "IMPORTS PINNED PACKAGE: LinkMetadataService imports SwiftSoup; the resolved package supplies its HTML parser.",
-          "targetFingerprint": "71fcf03746bdca9254fbb3c08d050ba6919a50c1c30faa9f6c4569e93e7f4816"
+          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14766,7 +14766,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "EXTERNAL DEPENDENCY EVIDENCE: Metadata retrieval uses the pinned SwiftSoup library.",
-          "targetFingerprint": "71fcf03746bdca9254fbb3c08d050ba6919a50c1c30faa9f6c4569e93e7f4816"
+          "targetFingerprint": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14853,7 +14853,7 @@
           "symbol": "MainView.beginLookup calls LinkMetadataService.normalizedURL",
           "startLine": 321,
           "endLine": 321,
-          "contentHash": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "contentHash": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"
@@ -14900,7 +14900,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Precise source anchor within this file.",
-          "targetFingerprint": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b"
+          "targetFingerprint": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7"
         },
         "createdAt": "2026-10-28T17:47:03.819Z",
         "modifiedAt": "2026-10-28T17:47:03.819Z",
@@ -14985,8 +14985,8 @@
           "path": "LinkStowUITests/LinkCaptureUITests.swift",
           "symbol": "LinkCaptureUITests",
           "startLine": 4,
-          "endLine": 111,
-          "contentHash": "3effc5e11e0d74a314cf8052f97c834d87ec92aef33550ea7fde5c4acd951143"
+          "endLine": 134,
+          "contentHash": "3f9ed7c44da6fac551447fad64ac3a067cfc8549e2861f23076e071b62ecd52f"
         },
         "createdAt": "2026-10-28T18:09:02.666Z",
         "modifiedAt": "2026-10-28T18:09:02.666Z"
@@ -15057,6 +15057,23 @@
         "modifiedAt": "2026-10-28T17:47:03.819Z",
         "sourceId": "code-artifact-42bd944f-0e5d-42eb-a7ed-6b2c8f6510e4",
         "targetId": "document-requirement-a4f2ba2a-2be6-4ae8-809b-f9f7c021237e",
+        "soft": true
+      },
+      {
+        "id": "represents-9f088c89-a6d6-4280-b394-dd749afa9a66",
+        "kind": "represents",
+        "ownerId": null,
+        "name": "",
+        "documentation": "",
+        "properties": {
+          "origin": "manual",
+          "rationale": "iPhone simulator test taps the group bubble padding and verifies that only links belonging to the group remain visible.",
+          "targetFingerprint": "[\"document-requirement\",\"REQ-006 Select and sort library records\",{\"key\":\"REQ-006\",\"title\":\"Select and sort library records\",\"statement\":\"MainView shall query nonhidden and hidden records separately, sorted by title. Normal/group selection uses nonhidden records; hidden selection uses hidden records. Group membership filters by identity. The sort control reverses title order. Text filtering remains dormant (see GAP-001). Status: as implemented, not an approved future requirement.\"}]"
+        },
+        "createdAt": "2026-10-28T17:47:03.819Z",
+        "modifiedAt": "2026-10-28T17:47:03.819Z",
+        "sourceId": "code-artifact-42bd944f-0e5d-42eb-a7ed-6b2c8f6510e4",
+        "targetId": "document-requirement-3e786509-9ead-4cb4-a415-9a44cd8a4a78",
         "soft": true
       }
     ],

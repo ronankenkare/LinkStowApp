@@ -9,8 +9,8 @@
       "symbol": "build:complete",
       "status": "active",
       "start_line": 1,
-      "end_line": 689,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "end_line": 706,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-ee879224-53bc-4d24-b6ff-ae3d8439dbf2"
     },
     {
@@ -18,9 +18,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:plist-input",
       "status": "active",
-      "start_line": 456,
-      "end_line": 456,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 460,
+      "end_line": 460,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-844d4abe-1825-4b0e-97db-2fed99f5f9f4"
     },
     {
@@ -28,9 +28,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:generated-plist",
       "status": "active",
-      "start_line": 455,
-      "end_line": 455,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 459,
+      "end_line": 459,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-c721a52a-f8fe-4191-b4ed-e10a4ca7038a"
     },
     {
@@ -38,9 +38,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:face-id-purpose",
       "status": "active",
-      "start_line": 460,
-      "end_line": 460,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 464,
+      "end_line": 464,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-52553ecb-e912-4ee3-8805-6ace708d84b1"
     },
     {
@@ -48,9 +48,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:generated-launch-screen",
       "status": "active",
-      "start_line": 463,
-      "end_line": 463,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 467,
+      "end_line": 467,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-3e434895-b55a-4ca1-9e26-84a09a3eb677"
     },
     {
@@ -58,9 +58,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:signing-input",
       "status": "active",
-      "start_line": 449,
-      "end_line": 449,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 453,
+      "end_line": 453,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-6f4307ed-5a16-48db-b621-6ef2546d33de"
     },
     {
@@ -68,9 +68,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:app-icon",
       "status": "active",
-      "start_line": 446,
-      "end_line": 446,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 450,
+      "end_line": 450,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-825c61c6-a735-41d2-bdf9-9a3146b4049a"
     },
     {
@@ -78,9 +78,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:accent-color",
       "status": "active",
-      "start_line": 447,
-      "end_line": 447,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 451,
+      "end_line": 451,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-f2d04e87-64d2-46b8-8811-bed3e0c47766"
     },
     {
@@ -88,9 +88,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:plist-input",
       "status": "active",
-      "start_line": 499,
-      "end_line": 499,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 503,
+      "end_line": 503,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-459e21c0-36d6-46ab-8abe-553caa6fdaa9"
     },
     {
@@ -98,9 +98,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:generated-plist",
       "status": "active",
-      "start_line": 498,
-      "end_line": 498,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 502,
+      "end_line": 502,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-7f106840-41a8-4b7d-8e51-c1c1c9e95df2"
     },
     {
@@ -108,9 +108,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:face-id-purpose",
       "status": "active",
-      "start_line": 503,
-      "end_line": 503,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 507,
+      "end_line": 507,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-0571d7e1-8fc2-4977-9e84-4ca95530af00"
     },
     {
@@ -118,9 +118,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:generated-launch-screen",
       "status": "active",
-      "start_line": 506,
-      "end_line": 506,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 510,
+      "end_line": 510,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-bdc0a246-ec90-42bf-9bc5-05f3459be0e3"
     },
     {
@@ -128,9 +128,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:signing-input",
       "status": "active",
-      "start_line": 492,
-      "end_line": 492,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 496,
+      "end_line": 496,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-d8fd33cb-cb46-475d-8f7d-c51e2ee27980"
     },
     {
@@ -138,9 +138,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:app-icon",
       "status": "active",
-      "start_line": 489,
-      "end_line": 489,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 493,
+      "end_line": 493,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-a6e4b7f6-a914-402f-ba01-82d3e94b4e8c"
     },
     {
@@ -148,9 +148,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:accent-color",
       "status": "active",
-      "start_line": 490,
-      "end_line": 490,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 494,
+      "end_line": 494,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-e029675e-93ab-4753-83fa-51e42988ed7a"
     },
     {
@@ -158,9 +158,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "LinkStow synchronized source/resource folder",
       "status": "active",
-      "start_line": 57,
-      "end_line": 62,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 58,
+      "end_line": 63,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-225bdd64-d61d-4215-9bc0-b3c1437ec0f2"
     },
     {
@@ -219,8 +219,8 @@
       "symbol": "config:package-pin",
       "status": "active",
       "start_line": 1,
-      "end_line": 15,
-      "sha256": "71fcf03746bdca9254fbb3c08d050ba6919a50c1c30faa9f6c4569e93e7f4816",
+      "end_line": 24,
+      "sha256": "c1df8414f75b794012a409312b395a2d8f9a39829e0c624edb941117f33fd0fe",
       "id": "code-artifact-8fe9171d-9035-40ac-8a90-ec5c59dd3a75"
     },
     {
@@ -228,9 +228,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "SwiftSoup package declaration",
       "status": "active",
-      "start_line": 660,
-      "end_line": 669,
-      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
+      "start_line": 664,
+      "end_line": 681,
+      "sha256": "c1b34ac42e265e8f050edd8ef9c78c02244dba7135788cf203324fc68dd1955f",
       "id": "code-artifact-3219132b-9eed-42ee-b124-d11bc069b677"
     },
     {
@@ -290,7 +290,7 @@
       "status": "active",
       "start_line": 184,
       "end_line": 184,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-f71dc74c-75a7-4921-8e36-9565bae360dd"
     },
     {
@@ -318,9 +318,9 @@
       "path": "LinkStow/Models/Group.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 86,
-      "end_line": 86,
-      "sha256": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233",
+      "start_line": 89,
+      "end_line": 89,
+      "sha256": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79",
       "id": "code-artifact-12fb2a04-bdef-4de2-9286-2a0c4b732e01"
     },
     {
@@ -338,9 +338,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 592,
-      "end_line": 592,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "start_line": 593,
+      "end_line": 593,
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-c16ef2a6-b41d-412f-89c6-88235c462409"
     },
     {
@@ -370,7 +370,7 @@
       "status": "active",
       "start_line": 80,
       "end_line": 80,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-449a786a-05f1-4582-a512-6975b6f3cc48"
     },
     {
@@ -388,9 +388,9 @@
       "path": "LinkStow/Models/Group.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 85,
-      "end_line": 85,
-      "sha256": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233",
+      "start_line": 88,
+      "end_line": 88,
+      "sha256": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79",
       "id": "code-artifact-121bce7f-d246-4265-8a60-9c143cb532fa"
     },
     {
@@ -408,9 +408,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 591,
-      "end_line": 591,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "start_line": 592,
+      "end_line": 592,
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-9ea90681-5b5d-4b45-8678-c4b084f9bdc0"
     },
     {
@@ -500,7 +500,7 @@
       "status": "active",
       "start_line": 264,
       "end_line": 264,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-a0879845-ab6f-4ace-a498-01eef1cc06bd"
     },
     {
@@ -530,7 +530,7 @@
       "status": "dormant",
       "start_line": 265,
       "end_line": 265,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-513aa28e-02cc-4f8b-99f2-d111c34f039e"
     },
     {
@@ -550,7 +550,7 @@
       "status": "active",
       "start_line": 263,
       "end_line": 263,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-b42a0d62-7a58-494a-a8e3-35e5aa66dc72"
     },
     {
@@ -570,7 +570,7 @@
       "status": "active",
       "start_line": 261,
       "end_line": 261,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-cecb78ef-b8de-45ce-87ee-87c96439fb9e"
     },
     {
@@ -590,7 +590,7 @@
       "status": "active",
       "start_line": 262,
       "end_line": 262,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-bc7c5dcc-82b6-43e1-bcd5-29bbd827e32c"
     },
     {
@@ -620,7 +620,7 @@
       "status": "active",
       "start_line": 199,
       "end_line": 199,
-      "sha256": "7ac0960a1b35e898709a4ba83f02e289c098fd4751137dbd2608ef82a427b93b",
+      "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
       "id": "code-artifact-82faaa3b-a5c3-47c4-840f-17a135aae29a"
     },
     {
@@ -650,7 +650,7 @@
       "status": "documentation-only",
       "start_line": 2,
       "end_line": 2,
-      "sha256": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "id": "code-artifact-64b2bcd0-e535-42e7-a814-722fc9343f56"
     }
   ],

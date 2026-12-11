@@ -107,8 +107,8 @@ xcodebuild test \
 Or run from Xcode with `⌘U`. Model and controller tests use an in-memory `ModelContainer` so they don't affect persisted data.
 
 **Test targets:**
-- `LinkStowTests` — Unit tests for models, controllers, services, and view models
-- `LinkStowUITests` — Isolated UI tests for offline add/cancel, changing input during a lookup, edit, and delete confirmation
+- `LinkStowTests` — Unit tests for models, controllers, services, view models, and group bubbles (ViewInspector is test-only)
+- `LinkStowUITests` — Isolated UI tests for offline add/cancel, changing input during a lookup, edit, delete confirmation, and group-filter hit testing
 
 For saved diagram and source-reference integrity, run `python3 scripts/check_traceability.py`.
 
@@ -124,7 +124,7 @@ Plus+C stores section-level **diagram → README → source** links in `project.
 | [04 Component architecture](<diagrams/04 Component architecture.plc>) | [Architecture](#architecture) explains the MVVM/controller responsibilities | [RootView](LinkStow/App/RootView.swift#L5), [MainController](LinkStow/Controllers/MainController.swift#L7), [LinkEditorViewModel](LinkStow/ViewModels/LinkEditorViewModel.swift#L5) |
 | [05 Subsystems to code](<diagrams/05 Subsystems to code.plc>) | [Project structure](#project-structure) maps responsibilities to files | [App entry](LinkStow/App/LinkStowApp.swift#L5), [MainView](LinkStow/View/MainView.swift#L43), [LinkEditorView](LinkStow/View/LinkEditorView.swift#L10) |
 | [06 Save-link flow](<diagrams/06 Save-link flow.plc>) | [Smart link saving](#features) and [architecture](#architecture) explain capture and save coordination | [Metadata lookup](LinkStow/Services/LinkMetadataService.swift#L55), [Editor save](LinkStow/ViewModels/LinkEditorViewModel.swift#L77), [Add link](LinkStow/Controllers/MainController.swift#L38) |
-| [07 Data model](<diagrams/07 Data model.plc>) | [Data models](#data-models) and the relationship description explain persisted fields and inverse groups | [LinkModel](LinkStow/Models/Link.swift#L13), [GroupModel](LinkStow/Models/Group.swift#L6), [SymbolModel](LinkStow/Models/Symbol.swift#L62) |
+| [07 Data model](<diagrams/07 Data model.plc>) | [Data models](#data-models) and the relationship description explain persisted fields and inverse groups | [LinkModel](LinkStow/Models/Link.swift#L13), [GroupModel](LinkStow/Models/Group.swift#L7), [SymbolModel](LinkStow/Models/Symbol.swift#L62) |
 | [08 Main state machine](<diagrams/08 Main state machine.plc>) | [Library filtering](#features) states that text filtering is dormant while group filtering and sorting work | [MainButtonState](LinkStow/View/MainView.swift#L28), [Filter selection](LinkStow/View/MainView.swift#L532), [Filtered records](LinkStow/View/MainView.swift#L765) |
 | [09 Hidden-link security](<diagrams/09 Hidden-link security.plc>) | [Hidden links](#features) and [LinkModel](#data-models) describe UI authentication and visibility | [authenticateUser](LinkStow/Services/Authentication.swift#L6), [Hidden editor toggle](LinkStow/ViewModels/LinkEditorViewModel.swift#L144), [Hidden filter](LinkStow/View/MainView.swift#L497) |
 | [10 Code call paths](<diagrams/10 Code call paths.plc>) | [Architecture](#architecture) identifies the editor → controller → model save path | [Editor Save action](LinkStow/View/LinkEditorView.swift#L60), [View-model save](LinkStow/ViewModels/LinkEditorViewModel.swift#L77), [Model update](LinkStow/Models/Link.swift#L61) |

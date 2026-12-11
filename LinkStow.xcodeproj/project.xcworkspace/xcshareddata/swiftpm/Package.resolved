@@ -9,6 +9,15 @@
         "revision" : "a81b1a5ac933dee8c6cfccf05d5ffcc5eb8c7ec4",
         "version" : "2.10.0"
       }
+    },
+    {
+      "identity" : "viewinspector",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/nalexn/ViewInspector.git",
+      "state" : {
+        "revision" : "4d5e732cb5f49d8d819262acaab783efca172e0b",
+        "version" : "0.10.6"
+      }
     }
   ],
   "version" : 3

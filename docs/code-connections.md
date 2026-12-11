@@ -50,23 +50,23 @@ The call-site link opens the precise invoking statement; the definition link ope
 | CODE-022 | editor | [LinkEditorViewModel.save](../LinkStow/ViewModels/LinkEditorViewModel.swift#L109) | [LinkEditorViewModel.reset](../LinkStow/ViewModels/LinkEditorViewModel.swift#L114) |
 | CODE-023 | persistence | [LinkModel.updateLink](../LinkStow/Models/Link.swift#L79) | [SymbolModel.updateSymbol](../LinkStow/Models/Symbol.swift#L89) |
 | CODE-024 | authentication | [LinkEditorViewModel.toggleHidden](../LinkStow/ViewModels/LinkEditorViewModel.swift#L150) | [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
-| CODE-025 | authentication | [MainView.filterHiddenView](../LinkStow/View/MainView.swift#L516) | [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
+| CODE-025 | authentication | [MainView.filterHiddenView](../LinkStow/View/MainView.swift#L517) | [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
 | CODE-026 | authentication | [PreferencesView.hiddenGroupSection](../LinkStow/View/PreferencesView.swift#L116) | [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
-| CODE-027 | persistence | [MainView.handleDeleteConfirmation](../LinkStow/View/MainView.swift#L836) | [MainController.deleteLink](../LinkStow/Controllers/MainController.swift#L115) |
+| CODE-027 | persistence | [MainView.handleDeleteConfirmation](../LinkStow/View/MainView.swift#L837) | [MainController.deleteLink](../LinkStow/Controllers/MainController.swift#L115) |
 | CODE-028 | groups | [GroupEditorView.body](../LinkStow/View/GroupEditorView.swift#L82) | [MainController.addGroup](../LinkStow/Controllers/MainController.swift#L150) |
-| CODE-029 | groups | [MainController.addGroup](../LinkStow/Controllers/MainController.swift#L158) | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L37) |
+| CODE-029 | groups | [MainController.addGroup](../LinkStow/Controllers/MainController.swift#L158) | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L38) |
 | CODE-030 | groups | [GroupEditorView.body](../LinkStow/View/GroupEditorView.swift#L73) | [MainController.updateGroup](../LinkStow/Controllers/MainController.swift#L163) |
-| CODE-031 | groups | [MainController.updateGroup](../LinkStow/Controllers/MainController.swift#L171) | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L37) |
+| CODE-031 | groups | [MainController.updateGroup](../LinkStow/Controllers/MainController.swift#L171) | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L38) |
 | CODE-032 | groups | [GroupEditorView.handleDeleteConfirmation](../LinkStow/View/GroupEditorView.swift#L120) | [MainController.deleteGroup](../LinkStow/Controllers/MainController.swift#L182) |
-| CODE-033 | groups | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L45) | [SymbolModel.init](../LinkStow/Models/Symbol.swift#L73) |
+| CODE-033 | groups | [GroupModel.updateGroup](../LinkStow/Models/Group.swift#L46) | [SymbolModel.init](../LinkStow/Models/Symbol.swift#L73) |
 | CODE-034 | export | [QRCodeView.qrImage](../LinkStow/View/QRCodeView.swift#L14) | [QRCodeGenerator.generateQRCode](../LinkStow/Services/QRCodeGenerator.swift#L7) |
 | CODE-035 | export | [QRCodeView.body](../LinkStow/View/QRCodeView.swift#L77) | [ShareSheet (type declaration)](../LinkStow/View/QRCodeView.swift#L90) |
-| CODE-036 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L678) | [MainController.openLink](../LinkStow/Controllers/MainController.swift#L126) |
-| CODE-037 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L739) | [LinkEditorView (type declaration)](../LinkStow/View/LinkEditorView.swift#L10) |
-| CODE-038 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L749) | [QRCodeView (type declaration)](../LinkStow/View/QRCodeView.swift#L7) |
-| CODE-039 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L753) | [ShareSheet (type declaration)](../LinkStow/View/QRCodeView.swift#L90) |
-| CODE-040 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L681) | [LinkModel.viewSymbol](../LinkStow/Models/Link.swift#L134) |
-| CODE-041 | library | [MainView.filteredLinks](../LinkStow/View/MainView.swift#L780) | [LinkModel.checkLinkInGroup](../LinkStow/Models/Link.swift#L117) |
+| CODE-036 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L679) | [MainController.openLink](../LinkStow/Controllers/MainController.swift#L126) |
+| CODE-037 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L740) | [LinkEditorView (type declaration)](../LinkStow/View/LinkEditorView.swift#L10) |
+| CODE-038 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L750) | [QRCodeView (type declaration)](../LinkStow/View/QRCodeView.swift#L7) |
+| CODE-039 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L754) | [ShareSheet (type declaration)](../LinkStow/View/QRCodeView.swift#L90) |
+| CODE-040 | library | [MainView.linkListArea](../LinkStow/View/MainView.swift#L682) | [LinkModel.viewSymbol](../LinkStow/Models/Link.swift#L134) |
+| CODE-041 | library | [MainView.filteredLinks](../LinkStow/View/MainView.swift#L781) | [LinkModel.checkLinkInGroup](../LinkStow/Models/Link.swift#L117) |
 | CODE-042 | groups | [LinkEditorView.body](../LinkStow/View/LinkEditorView.swift#L73) | [GroupEditorView (type declaration)](../LinkStow/View/GroupEditorView.swift#L22) |
 | CODE-043 | composition | [RootView.makeController](../LinkStow/App/RootView.swift#L33) | [MainController.init](../LinkStow/Controllers/MainController.swift#L12) |
 | CODE-044 | composition | [RootView.body](../LinkStow/App/RootView.swift#L17) | [MainView.init](../LinkStow/View/MainView.swift#L94) |

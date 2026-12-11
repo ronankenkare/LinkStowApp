@@ -493,6 +493,7 @@ private extension MainView {
             groupBubble(group: group, selected: filterGroupSelected == group)
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("library-group-filter")
     }
 
     // MARK: Filter All View

@@ -51,7 +51,7 @@ Example: `NEED-005 ← REQ-012 ← LinkStow ← OpenQRSharing ← QRCodeGenerato
 | REQ-002 — Retrieve best-effort metadata | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L11) |
 | REQ-003 — Allow manual capture after verification failure | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkEditorView](../LinkStow/View/LinkEditorView.swift#L10) |
 | REQ-004 — Store the library locally | NEED-006 | LocalPersistence | [LinkStowApp](../LinkStow/App/LinkStowApp.swift#L5), [AppModelContainer](../LinkStow/App/ModelContainerProvider.swift#L4), [MainController](../LinkStow/Controllers/MainController.swift#L7) |
-| REQ-005 — Maintain reusable groups | NEED-002 | LibraryInteraction, LocalPersistence | [GroupEditorView](../LinkStow/View/GroupEditorView.swift#L22), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkModel](../LinkStow/Models/Link.swift#L13), [GroupModel](../LinkStow/Models/Group.swift#L6) |
+| REQ-005 — Maintain reusable groups | NEED-002 | LibraryInteraction, LocalPersistence | [GroupEditorView](../LinkStow/View/GroupEditorView.swift#L22), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkModel](../LinkStow/Models/Link.swift#L13), [GroupModel](../LinkStow/Models/Group.swift#L7) |
 | REQ-006 — Select and sort library records | NEED-002 | LibraryInteraction | [MainView](../LinkStow/View/MainView.swift#L43) |
 | REQ-007 — Guard selected hidden-link UI transitions | NEED-003 | HiddenLinkGuards | [MainView](../LinkStow/View/MainView.swift#L43), [PreferencesView](../LinkStow/View/PreferencesView.swift#L3), [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5), [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
 | REQ-008 — Clear groups when saving a hidden link | NEED-003 | LocalPersistence, HiddenLinkGuards | [LinkModel](../LinkStow/Models/Link.swift#L13), [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5) |
@@ -72,16 +72,16 @@ Ten XCTest files are registered in Plus+C with hashes and requirement traces. Re
 | --- | --- |
 | [MainControllerTests](../LinkStowTests/Controllers/MainControllerTests.swift#L6) | REQ-003, REQ-004, REQ-005, REQ-008, REQ-011 |
 | [LinkTests](../LinkStowTests/Models/LinkTests.swift#L6) | REQ-004, REQ-005, REQ-008, REQ-009, REQ-014 |
-| [GroupTests](../LinkStowTests/Models/GroupTests.swift#L6) | REQ-004, REQ-005, REQ-009 |
+| [GroupTests](../LinkStowTests/Models/GroupTests.swift#L7) | REQ-004, REQ-005, REQ-009 |
 | [LinkGroupRelationshipTests](../LinkStowTests/Models/LinkGroupRelationshipTests.swift#L5) | REQ-005 |
 | [SymbolTests](../LinkStowTests/Models/SymbolTests.swift#L6) | REQ-004, REQ-009 |
 | [UserDefaultsTests](../LinkStowTests/Models/UserDefaultsTests.swift#L4) | REQ-010 |
 | [QRCodeGeneratorTests](../LinkStowTests/Services/QRCodeGeneratorTests.swift#L6) | REQ-012 |
 | [LinkMetadataServiceTests](../LinkStowTests/Services/LinkMetadataServiceTests.swift#L6) | REQ-001, REQ-002 |
-| [LinkCaptureUITests](../LinkStowUITests/LinkCaptureUITests.swift#L4) | REQ-003, REQ-004, REQ-015, REQ-016 |
+| [LinkCaptureUITests](../LinkStowUITests/LinkCaptureUITests.swift#L4) | REQ-003, REQ-004, REQ-006, REQ-015, REQ-016 |
 | [LinkEditorViewModelTests](../LinkStowTests/ViewModels/LinkEditorViewModelTests.swift#L6) | REQ-007, REQ-008, REQ-014, REQ-015 |
 
-Preview and capture tests cover request counts, offline capture, invalid input, in-flight edits, cancellation, and deletion confirmation. Share-sheet presentation and successful OS authentication still lack dedicated automated coverage. UserDefaultsTests covers the typed preference helper; it does not exercise the production AppStorage screens. Authentication tests exercise the unhide path and concurrent-request guard, not a successful LAContext prompt.
+Group-bubble unit tests use ViewInspector to check content, styling, layout, fallback symbols, and updates. The simulator UI also verifies that tapping the capsule padding filters real library rows. Preview and capture tests cover request counts, offline capture, invalid input, in-flight edits, cancellation, and deletion confirmation. Share-sheet presentation and successful OS authentication still lack dedicated automated coverage. UserDefaultsTests covers the typed preference helper; it does not exercise the production AppStorage screens. Authentication tests exercise the unhide path and concurrent-request guard, not a successful LAContext prompt.
 
 ## Known implementation gaps
 
