@@ -9,8 +9,8 @@
       "symbol": "build:complete",
       "status": "active",
       "start_line": 1,
-      "end_line": 680,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "end_line": 689,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-ee879224-53bc-4d24-b6ff-ae3d8439dbf2"
     },
     {
@@ -18,9 +18,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:plist-input",
       "status": "active",
-      "start_line": 447,
-      "end_line": 447,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 456,
+      "end_line": 456,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-844d4abe-1825-4b0e-97db-2fed99f5f9f4"
     },
     {
@@ -28,9 +28,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:generated-plist",
       "status": "active",
-      "start_line": 446,
-      "end_line": 446,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 455,
+      "end_line": 455,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-c721a52a-f8fe-4191-b4ed-e10a4ca7038a"
     },
     {
@@ -38,9 +38,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:face-id-purpose",
       "status": "active",
-      "start_line": 451,
-      "end_line": 451,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 460,
+      "end_line": 460,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-52553ecb-e912-4ee3-8805-6ace708d84b1"
     },
     {
@@ -48,9 +48,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:generated-launch-screen",
       "status": "active",
-      "start_line": 454,
-      "end_line": 454,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 463,
+      "end_line": 463,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-3e434895-b55a-4ca1-9e26-84a09a3eb677"
     },
     {
@@ -58,9 +58,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:signing-input",
       "status": "active",
-      "start_line": 440,
-      "end_line": 440,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 449,
+      "end_line": 449,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-6f4307ed-5a16-48db-b621-6ef2546d33de"
     },
     {
@@ -68,9 +68,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:app-icon",
       "status": "active",
-      "start_line": 437,
-      "end_line": 437,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 446,
+      "end_line": 446,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-825c61c6-a735-41d2-bdf9-9a3146b4049a"
     },
     {
@@ -78,9 +78,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Debug:accent-color",
       "status": "active",
-      "start_line": 438,
-      "end_line": 438,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 447,
+      "end_line": 447,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-f2d04e87-64d2-46b8-8811-bed3e0c47766"
     },
     {
@@ -88,9 +88,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:plist-input",
       "status": "active",
-      "start_line": 490,
-      "end_line": 490,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 499,
+      "end_line": 499,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-459e21c0-36d6-46ab-8abe-553caa6fdaa9"
     },
     {
@@ -98,9 +98,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:generated-plist",
       "status": "active",
-      "start_line": 489,
-      "end_line": 489,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 498,
+      "end_line": 498,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-7f106840-41a8-4b7d-8e51-c1c1c9e95df2"
     },
     {
@@ -108,9 +108,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:face-id-purpose",
       "status": "active",
-      "start_line": 494,
-      "end_line": 494,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 503,
+      "end_line": 503,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-0571d7e1-8fc2-4977-9e84-4ca95530af00"
     },
     {
@@ -118,9 +118,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:generated-launch-screen",
       "status": "active",
-      "start_line": 497,
-      "end_line": 497,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 506,
+      "end_line": 506,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-bdc0a246-ec90-42bf-9bc5-05f3459be0e3"
     },
     {
@@ -128,9 +128,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:signing-input",
       "status": "active",
-      "start_line": 483,
-      "end_line": 483,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 492,
+      "end_line": 492,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-d8fd33cb-cb46-475d-8f7d-c51e2ee27980"
     },
     {
@@ -138,9 +138,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:app-icon",
       "status": "active",
-      "start_line": 480,
-      "end_line": 480,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 489,
+      "end_line": 489,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-a6e4b7f6-a914-402f-ba01-82d3e94b4e8c"
     },
     {
@@ -148,9 +148,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "build:Release:accent-color",
       "status": "active",
-      "start_line": 481,
-      "end_line": 481,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 490,
+      "end_line": 490,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-e029675e-93ab-4753-83fa-51e42988ed7a"
     },
     {
@@ -160,7 +160,7 @@
       "status": "active",
       "start_line": 57,
       "end_line": 62,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-225bdd64-d61d-4215-9bc0-b3c1437ec0f2"
     },
     {
@@ -200,7 +200,7 @@
       "status": "active",
       "start_line": 1,
       "end_line": 107,
-      "sha256": "f979a866a236873d11e052f0840083f8310f9450a05015f873d50ee4d762aa15",
+      "sha256": "19f6e784f0747043cd6df2ed1d98b9af449a4dadcc4279c17ff61415b85ed686",
       "id": "code-artifact-6a3516ef-3557-45a5-a89a-c74f98080b80"
     },
     {
@@ -228,9 +228,9 @@
       "path": "LinkStow.xcodeproj/project.pbxproj",
       "symbol": "SwiftSoup package declaration",
       "status": "active",
-      "start_line": 651,
-      "end_line": 660,
-      "sha256": "a9237e66816bd375acd2074f8e12b05bc7584e7b0c4fec21abcb876debd28d5f",
+      "start_line": 660,
+      "end_line": 669,
+      "sha256": "193a235bf71e36799a2c313dc0111a697ef2536c2e169aeb04041be9e3debd99",
       "id": "code-artifact-3219132b-9eed-42ee-b124-d11bc069b677"
     },
     {
@@ -238,9 +238,9 @@
       "path": "LinkStow/Services/LinkMetadataService.swift",
       "symbol": "SwiftSoup import",
       "status": "active",
-      "start_line": 3,
-      "end_line": 3,
-      "sha256": "87bebc8d05fb00815c4ec40b10ff3d7d504a5948d922a4ebf88444fd1fb11979",
+      "start_line": 2,
+      "end_line": 2,
+      "sha256": "6256984f01f88be2da3d435e7b97705118b69b220fabb6004fe60c4f47efdac9",
       "id": "code-artifact-be1169ba-b7d7-4e79-94be-2f99b6bdba5c"
     },
     {
@@ -288,9 +288,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: DefaultAppColor",
       "status": "active",
-      "start_line": 174,
-      "end_line": 174,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 186,
+      "end_line": 186,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-f71dc74c-75a7-4921-8e36-9565bae360dd"
     },
     {
@@ -328,9 +328,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 526,
-      "end_line": 526,
-      "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+      "start_line": 529,
+      "end_line": 529,
+      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
       "id": "code-artifact-9548b834-4171-411c-8a07-45820ed5dfa4"
     },
     {
@@ -338,9 +338,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupBackground",
       "status": "active",
-      "start_line": 574,
-      "end_line": 574,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 581,
+      "end_line": 581,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-c16ef2a6-b41d-412f-89c6-88235c462409"
     },
     {
@@ -358,9 +358,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupBackgroundSelected",
       "status": "active",
-      "start_line": 526,
-      "end_line": 526,
-      "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+      "start_line": 529,
+      "end_line": 529,
+      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
       "id": "code-artifact-0ec5c94f-c870-4415-9807-46dfca3097ce"
     },
     {
@@ -368,9 +368,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupBackgroundSelected",
       "status": "active",
-      "start_line": 76,
-      "end_line": 76,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 79,
+      "end_line": 79,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-449a786a-05f1-4582-a512-6975b6f3cc48"
     },
     {
@@ -398,9 +398,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 525,
-      "end_line": 525,
-      "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+      "start_line": 528,
+      "end_line": 528,
+      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
       "id": "code-artifact-1ffd95cf-7fb9-4b12-90b2-af61897f826a"
     },
     {
@@ -408,9 +408,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: GroupForeground",
       "status": "active",
-      "start_line": 573,
-      "end_line": 573,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 580,
+      "end_line": 580,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-9ea90681-5b5d-4b45-8678-c4b084f9bdc0"
     },
     {
@@ -488,9 +488,9 @@
       "path": "LinkStow/View/LinkEditorView.swift",
       "symbol": "Named asset reference: AddButton",
       "status": "active",
-      "start_line": 571,
-      "end_line": 571,
-      "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+      "start_line": 574,
+      "end_line": 574,
+      "sha256": "3a296529328aab06779a652c470f8ea94fc7f344dd85dd2b2f9d3f40d1ac217b",
       "id": "code-artifact-8eba646d-48d5-4866-9697-fb50961158d1"
     },
     {
@@ -498,9 +498,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: AddButton",
       "status": "active",
-      "start_line": 261,
-      "end_line": 261,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 266,
+      "end_line": 266,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-a0879845-ab6f-4ace-a498-01eef1cc06bd"
     },
     {
@@ -528,9 +528,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: FilterButton",
       "status": "dormant",
-      "start_line": 262,
-      "end_line": 262,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 267,
+      "end_line": 267,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-513aa28e-02cc-4f8b-99f2-d111c34f039e"
     },
     {
@@ -548,9 +548,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: LinkNotFoundButton",
       "status": "active",
-      "start_line": 260,
-      "end_line": 260,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 265,
+      "end_line": 265,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-b42a0d62-7a58-494a-a8e3-35e5aa66dc72"
     },
     {
@@ -568,9 +568,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: PasteButton",
       "status": "active",
-      "start_line": 258,
-      "end_line": 258,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 263,
+      "end_line": 263,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-cecb78ef-b8de-45ce-87ee-87c96439fb9e"
     },
     {
@@ -588,9 +588,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: SearchButton",
       "status": "active",
-      "start_line": 259,
-      "end_line": 259,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 264,
+      "end_line": 264,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-bc7c5dcc-82b6-43e1-bcd5-29bbd827e32c"
     },
     {
@@ -618,9 +618,9 @@
       "path": "LinkStow/View/MainView.swift",
       "symbol": "Named asset reference: linkStow_icon",
       "status": "active",
-      "start_line": 189,
-      "end_line": 189,
-      "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+      "start_line": 201,
+      "end_line": 201,
+      "sha256": "eb31c4809ca882d99c1a8b5ebaf5fc1b6bf77b08f38802a93e4dacdcec0a545f",
       "id": "code-artifact-82faaa3b-a5c3-47c4-840f-17a135aae29a"
     },
     {
@@ -650,7 +650,7 @@
       "status": "documentation-only",
       "start_line": 2,
       "end_line": 2,
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "dd076c4119c0bc41b42eb9945d8c1186ee59bd85da6a78ef04d42c0652ca3f1c",
       "id": "code-artifact-64b2bcd0-e535-42e7-a814-722fc9343f56"
     }
   ],
@@ -1493,7 +1493,7 @@
       "source_id": "code-artifact-9dcbd99e-ebab-4c25-af0f-987519158a04",
       "target_id": "code-artifact-ee879224-53bc-4d24-b6ff-ae3d8439dbf2",
       "role": "selects_test_targets",
-      "rationale": "SELECTS TEST TARGETS: Names LinkStowTests and LinkStowUITests; the UI target has no checked-in test sources. Scheme legacy UI Testable is marked skipped."
+      "rationale": "SELECTS TEST TARGETS: Names LinkStowTests and LinkStowUITests; the UI target has isolated capture and editing tests. The shared scheme enables the UI Testable."
     },
     {
       "kind": "represents",

@@ -12,9 +12,6 @@ let LARGE_SYMBOL: CGFloat = DEVICE_CORNER_RADIUS * 2
 @Model
 class LinkModel {
 
-    // Connect to LinkMetadataService
-    @Transient var linkService: LinkMetadataService = LinkMetadataService()
-
     // MARK: - Attributes -
     
     var url: String

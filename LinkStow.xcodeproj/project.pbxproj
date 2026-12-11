@@ -64,6 +64,11 @@
 			path = LinkStowTests;
 			sourceTree = "<group>";
 		};
+		05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LinkStowUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -100,6 +105,7 @@
 				05F4963A2EF487DF003B99AB /* LinkStow.xctestplan */,
 				05D2BE292DB5CB2B0007A6F1 /* LinkStow */,
 				05D2BE392DB5CB2D0007A6F1 /* LinkStowTests */,
+				05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */,
 				05FE155E2DC017C0004B53DC /* Frameworks */,
 				05D2BE282DB5CB2B0007A6F1 /* Products */,
 			);
@@ -188,6 +194,9 @@
 			);
 			dependencies = (
 				05D2BE422DB5CB2D0007A6F1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */,
 			);
 			name = LinkStowUITests;
 			packageProductDependencies = (

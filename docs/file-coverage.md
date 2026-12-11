@@ -8,8 +8,8 @@ below; application behavior has not been changed.
 
 ## Why files can appear disconnected
 
-The authored model covers **all 25 Swift files: 17 application files and 8 test
-files**. All 25 have registered artifacts with saved native trace relationships.
+The authored model covers **all 27 Swift files: 17 application files and 10 test
+files**. All 27 have registered artifacts with saved native trace relationships.
 The original completeness result counted registered elements; it did not mean
 every repository file had a trace. The checker now also inventories Swift files
 independently and fails if a new app or test Swift file is untraced.
@@ -40,7 +40,7 @@ free-function dependencies and cannot determine whether a file is dead.
 | `LinkStow.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings` | Shared Xcode workspace option | Tooling configuration; not application logic |
 | `LinkStow.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved` | Pins SwiftSoup 2.10.0 and its revision | Traced to the package declaration and service import; not a log or disposable cache |
 | `LinkStow.xcodeproj/xcshareddata/xcschemes/LinkStow.xcscheme` | Build/run/test actions and test-plan selection | Traced to the selected plan and build target |
-| `LinkStow.xctestplan` | Lists unit/UI test targets; also referenced as a unit-test resource | Traced to existing unit-test sources; UI target remains a source-less placeholder. No test execution is implied |
+| `LinkStow.xctestplan` | Lists unit/UI test targets; also referenced as a unit-test resource | Traced to existing unit-test sources; UI target now includes capture and editing tests. No test execution is implied |
 | `LinkStow-Info.plist` | Empty dictionary referenced by `INFOPLIST_FILE`; settings generate its actual values | Traced as an empty base input; generated purpose/launch keys are separate project-setting anchors |
 | `LinkStow/LinkStow.entitlements` | Empty dictionary referenced by `CODE_SIGN_ENTITLEMENTS` | Traced signing input; grants no additional capability |
 | `LinkStow/App/LaunchScreen.storyboard` | Old launch-screen resource | Effective Debug iPhoneOS settings and declared Release settings select generated launch metadata, without UILaunchStoryboardName. Traced as unselected; missing linkStack_icon is an explicit finding. App launch was not executed |
@@ -95,9 +95,9 @@ index, rather than being treated as line-oriented source code.
 | [LinkEditorView.reminderSection](../LinkStow/View/LinkEditorView.swift#L41) | Section invocation is commented out. Reminder field/model code exists, but the controls are not rendered and notifications are not scheduled |
 | [MainButtonState.filterLink](../LinkStow/View/MainView.swift#L28) | Declared and checked, but never assigned as a current main state. Text search and the corresponding button presentation are dormant; group filtering remains operational |
 | [LinkStowApp.notificationError](../LinkStow/App/LinkStowApp.swift#L6) | State and alert scaffolding exist, but no operation assigns an error value |
-| [LinkModel.linkService](../LinkStow/Models/Link.swift#L16) | Constructs a transient metadata-service instance that is never read; actual metadata requests use MainController.linkService |
-| [LinkModel.isLinkHidden / toggleHideLink](../LinkStow/Models/Link.swift#L127) | Exercised by model tests; no production callers found. The UI uses the flag/view-model save path instead |
-| [RootView.groups / links](../LinkStow/App/RootView.swift#L8) | Query results are not read by RootView.body; MainView owns its own queries. Unused results do not imply the property wrappers have no runtime work |
+| [LinkModel.linkService](../LinkStow/Models/Link.swift#L14) | Constructs a transient metadata-service instance that is never read; actual metadata requests use MainController.linkService |
+| [LinkModel.isLinkHidden / toggleHideLink](../LinkStow/Models/Link.swift#L124) | Exercised by model tests; no production callers found. The UI uses the flag/view-model save path instead |
+| [RootView.groups / links](../LinkStow/App/RootView.swift#L9) | Query results are not read by RootView.body; MainView owns its own queries. Unused results do not imply the property wrappers have no runtime work |
 | [GroupEditorView.groupsList](../LinkStow/View/GroupEditorView.swift#L24) | Query result is declared but never read in this view |
 | [LinkMetadataService import](../LinkStow/Services/LinkMetadataService.swift#L2) | `LinkPresentation` is imported but no LinkPresentation API is used; implementation uses URLSession and SwiftSoup |
 

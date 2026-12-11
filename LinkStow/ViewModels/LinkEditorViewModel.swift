@@ -86,7 +86,7 @@ final class LinkEditorViewModel {
                 symbolColor: selectedColor,
                 reminderEnabled: reminderDateToggleOn,
                 reminderDate: reminderDate,
-                reminderAllDay: reminderTimeToggleOn,
+                reminderAllDay: !reminderTimeToggleOn,
                 groups: selectedGroups,
                 isHidden: isHidden
             )
@@ -101,7 +101,7 @@ final class LinkEditorViewModel {
                 symbolColor: selectedColor,
                 reminderEnabled: reminderDateToggleOn,
                 reminderDate: reminderDate,
-                reminderAllDay: reminderTimeToggleOn,
+                reminderAllDay: !reminderTimeToggleOn,
                 groups: selectedGroups,
                 isHidden: isHidden
             )

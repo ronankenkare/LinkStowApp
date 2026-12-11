@@ -96,7 +96,7 @@
         "documentation": "",
         "properties": {
           "trigger": "text changes",
-          "guard": "nonempty and not suppressed"
+          "guard": "nonempty user edit"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -125,9 +125,9 @@
         "name": "",
         "documentation": "",
         "properties": {
-          "trigger": "Paste verification completes",
-          "guard": "verified",
-          "effect": "load metadata"
+          "trigger": "Paste preview completes",
+          "guard": "preview available",
+          "effect": "populate preview"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -141,8 +141,8 @@
         "name": "",
         "documentation": "",
         "properties": {
-          "trigger": "Paste verification completes",
-          "guard": "not verified"
+          "trigger": "Paste preview completes",
+          "guard": "valid URL; preview unavailable"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -157,8 +157,8 @@
         "documentation": "",
         "properties": {
           "trigger": "Search completes",
-          "guard": "verified",
-          "effect": "load metadata"
+          "guard": "preview available",
+          "effect": "populate preview"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -173,7 +173,7 @@
         "documentation": "",
         "properties": {
           "trigger": "Search completes",
-          "guard": "not verified"
+          "guard": "valid URL; preview unavailable"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -203,7 +203,7 @@
         "documentation": "",
         "properties": {
           "trigger": "text changes",
-          "guard": "nonempty and not suppressed"
+          "guard": "nonempty user edit"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
         "modifiedAt": "2026-10-28T18:14:13.810Z",
@@ -232,7 +232,7 @@
         "name": "",
         "documentation": "",
         "properties": {
-          "trigger": "Add as Entered or clear text",
+          "trigger": "Add Without Preview or clear text",
           "effect": "button: create draft and show editor; clear: reset"
         },
         "createdAt": "2026-10-28T17:46:31.376Z",
@@ -258,7 +258,7 @@
         "kind": "note",
         "ownerId": null,
         "name": "",
-        "documentation": "No explicit loading state, cancellation token, or request-generation guard exists for async verification/metadata. Results can arrive after input changes. The editor is a sheet outside MainButtonState; capture resets before it opens.",
+        "documentation": "While a preview is in flight, the main action is disabled. An edit, clear, or filter reset cancels the task; only the current request is allowed to update the UI. Invalid input stays in place and shows a validation message. The editor is a sheet outside MainButtonState; capture resets before it opens.",
         "properties": {
           "targetKind": "diagram",
           "targetId": null

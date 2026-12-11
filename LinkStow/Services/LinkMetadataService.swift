@@ -1,209 +1,113 @@
 import Foundation
-import LinkPresentation
 import SwiftSoup
+import UIKit
+
+struct LinkPreview {
+    let title: String?
+    let caption: String?
+    let favicon: Data?
+}
 
 final class LinkMetadataService {
+    typealias Loader = (URL) async throws -> (Data, URLResponse)
 
-    private let session: URLSession = {
-        let config = URLSessionConfiguration.default
-        config.timeoutIntervalForRequest = 10
-        config.timeoutIntervalForResource = 30
+    private static let session: URLSession = {
+        let config = URLSessionConfiguration.ephemeral
+        config.timeoutIntervalForRequest = 5
+        config.timeoutIntervalForResource = 8
         return URLSession(configuration: config)
     }()
 
-    // VERIFY LINK
-    // Description: Verify that the link is real and accessible.
-    // Input:       URL string
-    // Output:      Verified URL string (with https:// or http:// added if needed).
-    //              Nil - Link is not real or accessible.
-    func verifyLink(from urlString: String) async throws -> String? {
-        // Helper function to verify a URL string
-        func verifyURL(_ urlStr: String) async throws -> Bool {
-            guard let url = URL(string: urlStr),
-                url.scheme?.hasPrefix("http") == true else {
-                return false
-            }
+    private let load: Loader
 
-            do {
-                let (data, response) = try await session.data(from: url)
-                if let http = response as? HTTPURLResponse, !(200...399).contains(http.statusCode) {
-                    return false
-                }
-                let html = String(decoding: data, as: UTF8.self)
-                _ = try SwiftSoup.parse(html)
-                return true
-            } catch {
-                // Network errors or parsing errors -> not verified
-                return false
+    init(load: @escaping Loader = { url in
+        try await LinkMetadataService.session.data(from: url)
+    }) {
+        self.load = load
+    }
+
+    /// Accept explicit web URLs and bare host names, but not whitespace, arbitrary
+    /// text, or unsupported schemes. The result is safe to reuse for offline saving.
+    static func normalizedURL(from input: String) -> URL? {
+        let trimmed = input.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty,
+              trimmed.rangeOfCharacter(from: .whitespacesAndNewlines) == nil else { return nil }
+
+        let lower = trimmed.lowercased()
+        let explicit = lower.hasPrefix("https://") || lower.hasPrefix("http://")
+        if !explicit && trimmed.contains("://") { return nil }
+        let candidate = explicit ? trimmed : "https://" + trimmed
+        guard let parts = URLComponents(string: candidate),
+              let host = parts.host, !host.isEmpty,
+              parts.user == nil, parts.password == nil,
+              explicit || host.contains(".") || host.lowercased() == "localhost" || host.hasPrefix("["),
+              let url = parts.url, isWebURL(url) else { return nil }
+        return url
+    }
+
+    static func isWebURL(_ url: URL) -> Bool {
+        guard let scheme = url.scheme?.lowercased(), let host = url.host, !host.isEmpty else { return false }
+        return scheme == "http" || scheme == "https"
+    }
+
+    /// One document request yields all fields. Failure to fetch a preview is
+    /// distinct from invalid input: the caller can still save the original URL.
+    func fetchMetadata(for url: URL) async -> LinkPreview? {
+        guard Self.isWebURL(url), !Task.isCancelled else { return nil }
+        do {
+            let (data, response) = try await load(url)
+            guard !Task.isCancelled, let http = response as? HTTPURLResponse,
+                  (200...299).contains(http.statusCode) else { return nil }
+            // PDFs and other downloadable resources are valid URLs but have no HTML preview.
+            guard http.mimeType == nil || ["text/html", "application/xhtml+xml"].contains(http.mimeType?.lowercased() ?? ""),
+                  data.count <= 2_000_000 else {
+                return LinkPreview(title: nil, caption: nil, favicon: nil)
+            }
+            let document = try SwiftSoup.parse(String(decoding: data, as: UTF8.self))
+            let title = try document.title()
+            let caption = try document.select("meta[name='description'], meta[name='Description']")
+                .first()?.attr("content").trimmingCharacters(in: .whitespacesAndNewlines)
+            let baseURL = http.url ?? url
+            let favicon = try await fetchFavicon(from: document, baseURL: baseURL)
+            guard !Task.isCancelled else { return nil }
+            return LinkPreview(
+                title: title.isEmpty ? nil : title,
+                caption: caption?.isEmpty == false ? caption : nil,
+                favicon: favicon
+            )
+        } catch {
+            return nil
+        }
+    }
+
+    private func fetchFavicon(from document: Document, baseURL: URL) async throws -> Data? {
+        let selectors = [
+            ("link[rel~=icon]", "href"),
+            ("link[rel~=apple-touch-icon-precomposed]", "href"),
+            ("link[rel~=apple-touch-icon]", "href"),
+            ("link[rel~=mask-icon]", "href"),
+            ("meta[property=og:image]", "content")
+        ]
+        // Preserve the preferred candidate order, without retrying identical URLs.
+        var candidates: [URL] = []
+        for (selector, attribute) in selectors {
+            if let raw = try document.select(selector).first()?.attr(attribute), !raw.isEmpty,
+               let url = URL(string: raw, relativeTo: baseURL)?.absoluteURL {
+                candidates.append(url)
             }
         }
-        
-        // Try the original URL first
-        if try await verifyURL(urlString) {
-            return urlString
+        if let fallback = URL(string: "/favicon.ico", relativeTo: baseURL)?.absoluteURL {
+            candidates.append(fallback)
         }
-        
-        // If it failed and doesn't start with http:// or https://, try adding https://
-        let lowercased = urlString.lowercased()
-        if !lowercased.hasPrefix("http://") && !lowercased.hasPrefix("https://") {
-            let httpsURL = "https://" + urlString
-            if try await verifyURL(httpsURL) {
-                return httpsURL
-            }
-            
-            // If https:// failed, try http://
-            let httpURL = "http://" + urlString
-            if try await verifyURL(httpURL) {
-                return httpURL
-            }
+
+        var attempted: Set<URL> = []
+        for candidate in candidates where Self.isWebURL(candidate) && attempted.insert(candidate).inserted {
+            try Task.checkCancellation()
+            guard let (data, response) = try? await load(candidate),
+                  let http = response as? HTTPURLResponse, (200...299).contains(http.statusCode),
+                  !data.isEmpty, data.count <= 1_000_000, UIImage(data: data) != nil else { continue }
+            return data
         }
-        
         return nil
     }
-
-    // FETCH WEBSITE TITLE
-    // Description: Fetch the title of the website.
-    // Input:       URL string
-    // Output:      Title of the website.
-    //              Nil - Failed to fetch title.
-    func fetchWebsiteTitle(from urlString: String) async throws -> String? {
-        guard let url = URL(string: urlString),
-            url.scheme?.hasPrefix("http") == true else {
-            return nil
-        }
-
-        do {
-            let (data, response) = try await session.data(from: url)
-            if let http = response as? HTTPURLResponse, !(200...399).contains(http.statusCode) {
-                return nil
-            }
-            let html = String(decoding: data, as: UTF8.self)
-            let document = try SwiftSoup.parse(html)
-            let title = try document.title()
-            return title.isEmpty ? nil : title
-        } catch {
-            return nil
-        }
-    }
-
-    // FETCH WEBSITE DESCRIPTION
-    // Description: Fetch the description of the website.
-    // Input:       URL string
-    // Output:      Description of the website.
-    //              Nil - Failed to fetch description.
-    func fetchWebsiteDescription(from urlString: String) async throws -> String? {
-        guard let url = URL(string: urlString),
-            url.scheme?.hasPrefix("http") == true else {
-            return nil
-        }
-
-        do {
-            let (data, response) = try await session.data(from: url)
-            if let http = response as? HTTPURLResponse, !(200...399).contains(http.statusCode) {
-                return nil
-            }
-            let html = String(decoding: data, as: UTF8.self)
-            let document = try SwiftSoup.parse(html)
-            if let meta: Element = try document.select("meta[name='description'], meta[name='Description']").first() {
-                let content = try meta.attr("content")
-                return content.isEmpty ? nil : content
-            }
-            return nil
-        } catch {
-            return nil
-        }
-    }
-
-    // FETCH WEBSITE ICON
-    // Description: Fetch the icon image bytes of the website (favicon or touch icon).
-    // Input:       URL string
-    // Output:      Image data for the icon.
-    //              Nil - Failed to fetch icon or not an image.
-    func fetchWebsiteIcon(from urlString: String) async throws -> Data? {
-        guard let url = URL(string: urlString),
-            url.scheme?.hasPrefix("http") == true else {
-            return nil
-        }
-
-        // Attempt to fetch HTML and locate a favicon-like link. If parsing finds none,
-        // we will fall back to the conventional /favicon.ico path at the site root.
-        // If the network request itself fails, return nil (do not attempt fallback).
-        do {
-            let (data, response) = try await session.data(from: url)
-            if let http = response as? HTTPURLResponse, !(200...399).contains(http.statusCode) {
-                return nil
-            }
-            let html = String(decoding: data, as: UTF8.self)
-            let document = try SwiftSoup.parse(html)
-
-            // Common favicon selectors ordered by typical preference
-            let selectors = [
-                "link[rel~=icon]",                                    // rel contains 'icon'
-                "link[rel~=shortcut][rel~=icon]",                      // 'shortcut icon'
-                "link[rel~=apple-touch-icon-precomposed]",
-                "link[rel~=apple-touch-icon]",
-                "link[rel~=mask-icon]"
-            ]
-
-            // Helper to download and validate image content
-            func downloadImageData(from candidate: URL) async -> Data? {
-                do {
-                    let (imgData, imgResponse) = try await session.data(from: candidate)
-                    if let http = imgResponse as? HTTPURLResponse, !(200...399).contains(http.statusCode) {
-                        return nil
-                    }
-                    if let mime = (imgResponse as? HTTPURLResponse)?.value(forHTTPHeaderField: "Content-Type")?.lowercased(),
-                       mime.hasPrefix("image/") {
-                        return imgData
-                    }
-                    // Some servers omit Content-Type or send octet-stream; accept small-ish blobs as icons
-                    // if size is within a reasonable icon range (>0 and < 1MB)
-                    if imgData.count > 0 && imgData.count < 1_000_000 {
-                        return imgData
-                    }
-                    return nil
-                } catch {
-                    return nil
-                }
-            }
-
-            for selector in selectors {
-                if let element = try document.select(selector).first() {
-                    let href = try element.attr("href")
-                    if !href.isEmpty, let resolved = URL(string: href, relativeTo: url)?.absoluteURL {
-                        if let imageData = await downloadImageData(from: resolved) {
-                            return imageData
-                        }
-                    }
-                }
-            }
-
-            // Fallback: Some sites expose icons via Open Graph image (not strictly a favicon but useful)
-            if let ogImage = try document.select("meta[property=og:image]").first() {
-                let content = try ogImage.attr("content")
-                if !content.isEmpty, let resolved = URL(string: content, relativeTo: url)?.absoluteURL {
-                    if let imageData = await downloadImageData(from: resolved) {
-                        return imageData
-                    }
-                }
-            }
-            
-            // Final fallback: try standard /favicon.ico at the site root (only if fetch succeeded)
-            var components = URLComponents(url: url, resolvingAgainstBaseURL: false)
-            components?.path = "/favicon.ico"
-            components?.query = nil
-            if let fallbackUrl = components?.url, let imageData = await downloadImageData(from: fallbackUrl) {
-                return imageData
-            }
-            return nil
-        } catch {
-            // Network error (e.g., unreachable host) -> no icon
-            return nil
-        }
-    }
-
-    
-    
 }
-
-

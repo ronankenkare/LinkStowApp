@@ -1,0 +1,108 @@
+import XCTest
+
+@MainActor
+final class LinkCaptureUITests: XCTestCase {
+    private func launch() -> XCUIApplication {
+        let app = XCUIApplication()
+        app.launchArguments += ["--linkstow-ui-testing"]
+        app.launch()
+        return app
+    }
+
+    private func waitForLabel(_ label: String, on element: XCUIElement) {
+        let expectation = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label == %@", label), object: element)
+        XCTAssertEqual(XCTWaiter.wait(for: [expectation], timeout: 8), .completed)
+    }
+
+    private func search(_ input: String, in app: XCUIApplication) {
+        let field = app.textFields["capture-url"]
+        XCTAssertTrue(field.waitForExistence(timeout: 8))
+        field.tap()
+        field.typeText(input)
+        let action = app.buttons["capture-action"]
+        waitForLabel("Search", on: action)
+        action.tap()
+    }
+
+    private func openOfflineEditor(in app: XCUIApplication) {
+        let action = app.buttons["capture-action"]
+        waitForLabel("Add Link Without Preview", on: action)
+        action.tap()
+        XCTAssertTrue(app.navigationBars["New Link"].waitForExistence(timeout: 8))
+    }
+
+    private func saveEditor(in app: XCUIApplication, title: String = "New Link") {
+        app.navigationBars[title].buttons["Save"].tap()
+        XCTAssertTrue(app.buttons["saved-link-row"].firstMatch.waitForExistence(timeout: 8))
+    }
+
+    func testOfflineCaptureCanBeCancelledThenSaved() {
+        let app = launch()
+        search("example.com", in: app)
+        openOfflineEditor(in: app)
+        XCTAssertEqual(app.textFields["link-editor-title"].value as? String, "example.com")
+        app.navigationBars["New Link"].buttons["Cancel"].tap()
+        waitForLabel("Paste", on: app.buttons["capture-action"])
+        XCTAssertFalse(app.buttons["saved-link-row"].firstMatch.exists)
+
+        search("example.com", in: app)
+        openOfflineEditor(in: app)
+        saveEditor(in: app)
+    }
+
+    func testClearingSlowLookupAllowsAnotherLinkToBeSaved() {
+        let app = launch()
+        search("slow.example.com", in: app)
+        let action = app.buttons["capture-action"]
+        let disabled = XCTNSPredicateExpectation(predicate: NSPredicate(format: "enabled == false"), object: action)
+        XCTAssertEqual(XCTWaiter.wait(for: [disabled], timeout: 8), .completed)
+        app.buttons["capture-clear"].tap()
+        waitForLabel("Paste", on: action)
+        search("example.org", in: app)
+        openOfflineEditor(in: app)
+        XCTAssertEqual(app.textFields["link-editor-title"].value as? String, "example.org")
+        saveEditor(in: app)
+    }
+
+    func testEditAndDeleteConfirmation() {
+        let app = launch()
+        search("example.com", in: app)
+        openOfflineEditor(in: app)
+        saveEditor(in: app)
+
+        let row = app.buttons["saved-link-row"].firstMatch
+        row.swipeLeft()
+        let edit = app.buttons["Edit"]
+        XCTAssertTrue(edit.waitForExistence(timeout: 5))
+        edit.tap()
+        XCTAssertTrue(app.navigationBars["Edit Link"].waitForExistence(timeout: 8))
+        let title = app.textFields["link-editor-title"]
+        app.buttons["link-editor-clear-title"].tap()
+        title.tap()
+        title.typeText("Updated link")
+        saveEditor(in: app, title: "Edit Link")
+        let renamed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "label CONTAINS %@", "Updated link"), object: row)
+        XCTAssertEqual(XCTWaiter.wait(for: [renamed], timeout: 5), .completed)
+
+        row.swipeRight()
+        app.buttons["Delete"].tap()
+        let alert = app.alerts["Delete Link"]
+        XCTAssertTrue(alert.waitForExistence(timeout: 5))
+        alert.buttons["Cancel"].tap()
+        XCTAssertTrue(row.exists)
+
+        row.swipeRight()
+        app.buttons["Delete"].tap()
+        XCTAssertTrue(alert.waitForExistence(timeout: 5))
+        alert.buttons["Delete"].tap()
+        let removed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: row)
+        XCTAssertEqual(XCTWaiter.wait(for: [removed], timeout: 8), .completed)
+    }
+
+    func testNonLinkTextNeverOpensEditor() {
+        let app = launch()
+        search("two words", in: app)
+        XCTAssertTrue(app.staticTexts["capture-error"].waitForExistence(timeout: 5))
+        XCTAssertFalse(app.navigationBars["New Link"].exists)
+    }
+}
