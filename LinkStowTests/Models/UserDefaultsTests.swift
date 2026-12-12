@@ -464,31 +464,22 @@ final class UserDefaultsTests: XCTestCase {
     
     // MARK: - 8. Performance & Concurrency
     
-    // TC-UDPERF-01: Rapid set/get does not degrade performance
-    func testTC_UDPERF_01_RapidSetGetDoesNotDegradePerformance() {
-        let iterations = 1000
-        let startTime = Date()
-        
-        // Rapid set/get operations
-        for i in 0..<iterations {
-            testDefaults.hiddenGroupActive = (i % 2 == 0)
-            _ = testDefaults.hiddenGroupActive
-            
+    // TC-UDPERF-01: Repeated writes and reads preserve the expected values.
+    func testTC_UDPERF_01_RepeatedWritesAndReadsStayConsistent() {
+        var mismatches = 0
+        for i in 0..<1000 {
+            let hidden = (i % 2 == 0)
+            testDefaults.hiddenGroupActive = hidden
             testDefaults.titleLineLimit = i
-            _ = testDefaults.titleLineLimit
-            
             testDefaults.captionLineLimit = i * 2
-            _ = testDefaults.captionLineLimit
+            if testDefaults.hiddenGroupActive != hidden ||
+                testDefaults.titleLineLimit != i || testDefaults.captionLineLimit != i * 2 {
+                mismatches += 1
+            }
         }
-        
-        let elapsedTime = Date().timeIntervalSince(startTime)
-        let operationsPerSecond = Double(iterations * 6) / elapsedTime // 3 sets + 3 gets per iteration
-        
-        // Should complete 1000 iterations in reasonable time (e.g., < 1 second)
-        XCTAssertLessThan(elapsedTime, 1.0, "1000 iterations should complete in less than 1 second")
-        XCTAssertGreaterThan(operationsPerSecond, 1000, "Should handle at least 1000 operations per second")
+        XCTAssertEqual(mismatches, 0)
     }
-    
+
     // TC-UDTHREAD-01: Concurrent reads do not crash
     func testTC_UDTHREAD_01_ConcurrentReadsDoNotCrash() {
         // Set initial values

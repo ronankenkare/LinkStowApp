@@ -41,7 +41,7 @@
         "id": "action-cf3f01bf-c717-4541-a085-ecdbd0980c9c",
         "kind": "action",
         "ownerId": null,
-        "name": "Verify original URL, then HTTPS and HTTP",
+        "name": "Normalize URL and request preview",
         "documentation": "",
         "properties": {},
         "createdAt": "2026-10-28T17:42:50.156Z",
@@ -51,7 +51,7 @@
         "id": "decision-4f642768-f2c1-4a7b-9c4e-7dda47a852e4",
         "kind": "decision",
         "ownerId": null,
-        "name": "Verification succeeded?",
+        "name": "Preview available?",
         "documentation": "",
         "properties": {},
         "createdAt": "2026-10-28T17:42:50.156Z",
@@ -61,7 +61,7 @@
         "id": "action-3effaa91-3cc7-4250-b758-cb0dd8848f45",
         "kind": "action",
         "ownerId": null,
-        "name": "Fetch title, description, icon sequentially",
+        "name": "Show preview from one document",
         "documentation": "",
         "properties": {},
         "createdAt": "2026-10-28T17:42:50.156Z",
@@ -71,7 +71,7 @@
         "id": "action-197c5d74-7cfe-4150-b30f-9f0b7c08cc78",
         "kind": "action",
         "ownerId": null,
-        "name": "Show Add Link as Entered",
+        "name": "Show Add Link Without Preview",
         "documentation": "",
         "properties": {},
         "createdAt": "2026-10-28T17:42:50.156Z",
@@ -196,7 +196,7 @@
         "name": "",
         "documentation": "",
         "properties": {
-          "guard": "verified"
+          "guard": "preview available"
         },
         "createdAt": "2026-10-28T17:42:50.156Z",
         "modifiedAt": "2026-10-28T18:14:13.066Z",
@@ -252,7 +252,7 @@
         "name": "",
         "documentation": "",
         "properties": {
-          "guard": "Add as entered"
+          "guard": "Add without preview"
         },
         "createdAt": "2026-10-28T17:42:50.156Z",
         "modifiedAt": "2026-10-28T18:14:13.066Z",
@@ -362,7 +362,7 @@
         "kind": "note",
         "ownerId": null,
         "name": "",
-        "documentation": "New link path: createLink does not insert. Saving calls the view model and controller; insertion relies on SwiftData autosave. Existing edits instead call updateLink and try? save(). Metadata errors become empty/nil values. Cancel dismisses an uninserted draft. No notification is scheduled.",
+        "documentation": "New link path: createLink does not insert. Saving calls the view model and controller; insertion relies on SwiftData autosave. Existing edits instead call updateLink and try? save(). An unavailable preview leaves a valid URL saveable with the host as its title. Invalid input shows an error and does not start a lookup. Cancel dismisses an uninserted draft. No notification is scheduled.",
         "properties": {
           "targetKind": "diagram",
           "targetId": null

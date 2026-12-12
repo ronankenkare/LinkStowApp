@@ -1,5 +1,6 @@
 import SwiftUI
 import SwiftData
+import UIKit
 
 // MARK: - Group Model
 @Model
@@ -61,7 +62,7 @@ final class GroupModel {
 func groupBubble(group: GroupModel, selected: Bool) -> some View {
     HStack(spacing: GROUP_BUBBLE_SPACING) {
         ZStack {
-            if group.symbol.getSymbolType() == .icon {
+            if group.symbol.getSymbolType() == .icon, UIImage(systemName: group.symbol.icon) != nil {
                 Image(systemName: group.symbol.icon)
                     .resizable()
                     .scaledToFit()
@@ -70,7 +71,7 @@ func groupBubble(group: GroupModel, selected: Bool) -> some View {
                 Text(group.symbol.emoji)
                     .font(.system(size: 16)).bold()
             } else {
-                // Fallback for favicon (shouldn't happen for groups, but handle gracefully)
+                // Unsupported types and missing system symbols use the generic link icon.
                 Image(systemName: "link")
                     .resizable()
                     .scaledToFit()
@@ -79,10 +80,12 @@ func groupBubble(group: GroupModel, selected: Bool) -> some View {
         }
         Text(group.name)
             .font(.subheadline).bold()
+            .lineLimit(1)
+            .truncationMode(.tail)
     }
     .padding(GROUP_PADDING)
     .frame(height: GROUP_HEIGHT)
     .foregroundColor(selected ? Color.white : Color("GroupForeground"))
-    .glassEffect(.regular.tint(selected ? group.getSymbolColor().opacity(0.8) : Color("GroupBackground").opacity(0.8)).interactive())
+    .glassEffect(.regular.tint(selected ? group.getSymbolColor().opacity(0.8) : Color("GroupBackground").opacity(0.8)).interactive(), in: Capsule())
     .contentShape(Capsule())
 }

@@ -5,351 +5,90 @@
   "native_kind": "represents",
   "connections": [
     {
-      "id": "CODE-001",
+      "id": "CODE-052",
       "category": "capture",
-      "caller": "MainView.searchButtonPressed",
-      "expression": "mainController.verifyLink",
+      "caller": "MainView.beginLookup",
+      "expression": "LinkMetadataService.normalizedURL",
       "relationship": "calls",
       "native_kind": "represents",
-      "rationale": "CALLS: MainView.searchButtonPressed invokes MainController.verifyLink via mainController.verifyLink. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
+      "rationale": "CALLS: MainView.beginLookup invokes LinkMetadataService.normalizedURL before any network request.",
       "call_site": {
-        "key": "MainView.searchButtonPressed.calls.MainController.verifyLink",
+        "key": "MainView.beginLookup.calls.LinkMetadataService.normalizedURL",
         "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.searchButtonPressed calls MainController.verifyLink",
-        "start_line": 334,
-        "end_line": 334,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "symbol": "MainView.beginLookup calls LinkMetadataService.normalizedURL",
+        "start_line": 321,
+        "end_line": 321,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
+        "role": "call-site",
+        "id": "code-artifact-6f3ee40b-dddf-4004-ac36-28069ab59314"
+      },
+      "callee": {
+        "key": "LinkMetadataService.normalizedURL",
+        "path": "LinkStow/Services/LinkMetadataService.swift",
+        "symbol": "LinkMetadataService.normalizedURL",
+        "start_line": 31,
+        "end_line": 46,
+        "sha256": "6256984f01f88be2da3d435e7b97705118b69b220fabb6004fe60c4f47efdac9",
+        "role": "definition",
+        "id": "code-artifact-4cf6d151-e94d-4af2-a55f-e7599a7c8dbf"
+      }
+    },
+    {
+      "id": "CODE-001",
+      "category": "capture",
+      "caller": "MainView.finishLookup",
+      "expression": "mainController.fetchLinkMetadata",
+      "relationship": "calls",
+      "native_kind": "represents",
+      "rationale": "CALLS: MainView.finishLookup invokes MainController.fetchLinkMetadata via mainController.fetchLinkMetadata. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
+      "call_site": {
+        "key": "MainView.finishLookup.calls.MainController.fetchLinkMetadata",
+        "path": "LinkStow/View/MainView.swift",
+        "symbol": "MainView.finishLookup calls MainController.fetchLinkMetadata",
+        "start_line": 342,
+        "end_line": 342,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-2d666cec-7c0b-4c5f-b4c0-908dbf2c4410"
       },
       "callee": {
-        "key": "MainController.verifyLink",
+        "key": "MainController.fetchLinkMetadata",
         "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.verifyLink",
-        "start_line": 120,
-        "end_line": 122,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "symbol": "MainController.fetchLinkMetadata",
+        "start_line": 121,
+        "end_line": 123,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-79cdce4d-c012-4814-a793-1ad7d582558a"
-      }
-    },
-    {
-      "id": "CODE-002",
-      "category": "capture",
-      "caller": "MainView.searchButtonPressed",
-      "expression": "mainController.fetchWebsiteTitle",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.searchButtonPressed invokes MainController.fetchWebsiteTitle via mainController.fetchWebsiteTitle. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.searchButtonPressed.calls.MainController.fetchWebsiteTitle",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.searchButtonPressed calls MainController.fetchWebsiteTitle",
-        "start_line": 336,
-        "end_line": 336,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-6c768065-43a5-46e7-9491-6cf85d9249f5"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteTitle",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteTitle",
-        "start_line": 125,
-        "end_line": 127,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-fa423368-8083-4042-8cd7-77b611562510"
-      }
-    },
-    {
-      "id": "CODE-003",
-      "category": "capture",
-      "caller": "MainView.searchButtonPressed",
-      "expression": "mainController.fetchWebsiteDescription",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.searchButtonPressed invokes MainController.fetchWebsiteDescription via mainController.fetchWebsiteDescription. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.searchButtonPressed.calls.MainController.fetchWebsiteDescription",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.searchButtonPressed calls MainController.fetchWebsiteDescription",
-        "start_line": 337,
-        "end_line": 337,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-58f63e21-6f46-46a3-a127-25844a3ac2aa"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteDescription",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteDescription",
-        "start_line": 130,
-        "end_line": 132,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-802c5a85-c909-4a4a-8560-90aa01e54732"
-      }
-    },
-    {
-      "id": "CODE-004",
-      "category": "capture",
-      "caller": "MainView.searchButtonPressed",
-      "expression": "mainController.fetchWebsiteIcon",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.searchButtonPressed invokes MainController.fetchWebsiteIcon via mainController.fetchWebsiteIcon. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.searchButtonPressed.calls.MainController.fetchWebsiteIcon",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.searchButtonPressed calls MainController.fetchWebsiteIcon",
-        "start_line": 338,
-        "end_line": 338,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-9bbb9236-9fe3-44b6-aa2e-b2f99b4346bc"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteIcon",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteIcon",
-        "start_line": 135,
-        "end_line": 137,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-6e5d9344-261d-4f96-8d83-f65b8f67ad0e"
-      }
-    },
-    {
-      "id": "CODE-005",
-      "category": "capture",
-      "caller": "MainView.pasteButtonPressed",
-      "expression": "mainController.verifyLink",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.pasteButtonPressed invokes MainController.verifyLink via mainController.verifyLink. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.pasteButtonPressed.calls.MainController.verifyLink",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.pasteButtonPressed calls MainController.verifyLink",
-        "start_line": 299,
-        "end_line": 299,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-5779938a-a160-4df8-9209-c25dd9865742"
-      },
-      "callee": {
-        "key": "MainController.verifyLink",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.verifyLink",
-        "start_line": 120,
-        "end_line": 122,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-79cdce4d-c012-4814-a793-1ad7d582558a"
-      }
-    },
-    {
-      "id": "CODE-006",
-      "category": "capture",
-      "caller": "MainView.pasteButtonPressed",
-      "expression": "mainController.fetchWebsiteTitle",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.pasteButtonPressed invokes MainController.fetchWebsiteTitle via mainController.fetchWebsiteTitle. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.pasteButtonPressed.calls.MainController.fetchWebsiteTitle",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.pasteButtonPressed calls MainController.fetchWebsiteTitle",
-        "start_line": 302,
-        "end_line": 302,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-680bfbc6-2b02-4f06-9435-f74d23091b54"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteTitle",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteTitle",
-        "start_line": 125,
-        "end_line": 127,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-fa423368-8083-4042-8cd7-77b611562510"
-      }
-    },
-    {
-      "id": "CODE-007",
-      "category": "capture",
-      "caller": "MainView.pasteButtonPressed",
-      "expression": "mainController.fetchWebsiteDescription",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.pasteButtonPressed invokes MainController.fetchWebsiteDescription via mainController.fetchWebsiteDescription. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.pasteButtonPressed.calls.MainController.fetchWebsiteDescription",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.pasteButtonPressed calls MainController.fetchWebsiteDescription",
-        "start_line": 303,
-        "end_line": 303,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-3fbe3c3b-c791-45f8-b182-c2bb96c961d7"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteDescription",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteDescription",
-        "start_line": 130,
-        "end_line": 132,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-802c5a85-c909-4a4a-8560-90aa01e54732"
-      }
-    },
-    {
-      "id": "CODE-008",
-      "category": "capture",
-      "caller": "MainView.pasteButtonPressed",
-      "expression": "mainController.fetchWebsiteIcon",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainView.pasteButtonPressed invokes MainController.fetchWebsiteIcon via mainController.fetchWebsiteIcon. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainView.pasteButtonPressed.calls.MainController.fetchWebsiteIcon",
-        "path": "LinkStow/View/MainView.swift",
-        "symbol": "MainView.pasteButtonPressed calls MainController.fetchWebsiteIcon",
-        "start_line": 304,
-        "end_line": 304,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
-        "role": "call-site",
-        "id": "code-artifact-5e5b7444-6206-428b-adc2-c1453912885d"
-      },
-      "callee": {
-        "key": "MainController.fetchWebsiteIcon",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteIcon",
-        "start_line": 135,
-        "end_line": 137,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "definition",
-        "id": "code-artifact-6e5d9344-261d-4f96-8d83-f65b8f67ad0e"
       }
     },
     {
       "id": "CODE-009",
       "category": "metadata",
-      "caller": "MainController.verifyLink",
-      "expression": "linkService.verifyLink",
+      "caller": "MainController.fetchLinkMetadata",
+      "expression": "linkService.fetchMetadata",
       "relationship": "calls",
       "native_kind": "represents",
-      "rationale": "CALLS: MainController.verifyLink invokes LinkMetadataService.verifyLink via linkService.verifyLink. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
+      "rationale": "CALLS: MainController.fetchLinkMetadata invokes LinkMetadataService.fetchMetadata via linkService.fetchMetadata. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
       "call_site": {
-        "key": "MainController.verifyLink.calls.LinkMetadataService.verifyLink",
+        "key": "MainController.fetchLinkMetadata.calls.LinkMetadataService.fetchMetadata",
         "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.verifyLink calls LinkMetadataService.verifyLink",
-        "start_line": 121,
-        "end_line": 121,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "symbol": "MainController.fetchLinkMetadata calls LinkMetadataService.fetchMetadata",
+        "start_line": 122,
+        "end_line": 122,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-3f34a427-203b-4aa4-a5d0-b2b043a1a24d"
       },
       "callee": {
-        "key": "LinkMetadataService.verifyLink",
+        "key": "LinkMetadataService.fetchMetadata",
         "path": "LinkStow/Services/LinkMetadataService.swift",
-        "symbol": "LinkMetadataService.verifyLink",
-        "start_line": 19,
-        "end_line": 62,
-        "sha256": "87bebc8d05fb00815c4ec40b10ff3d7d504a5948d922a4ebf88444fd1fb11979",
+        "symbol": "LinkMetadataService.fetchMetadata",
+        "start_line": 55,
+        "end_line": 81,
+        "sha256": "6256984f01f88be2da3d435e7b97705118b69b220fabb6004fe60c4f47efdac9",
         "role": "definition",
         "id": "code-artifact-dcecc3b6-267c-4c54-9a55-15dd23cd2f37"
-      }
-    },
-    {
-      "id": "CODE-010",
-      "category": "metadata",
-      "caller": "MainController.fetchWebsiteTitle",
-      "expression": "linkService.fetchWebsiteTitle",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainController.fetchWebsiteTitle invokes LinkMetadataService.fetchWebsiteTitle via linkService.fetchWebsiteTitle. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainController.fetchWebsiteTitle.calls.LinkMetadataService.fetchWebsiteTitle",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteTitle calls LinkMetadataService.fetchWebsiteTitle",
-        "start_line": 126,
-        "end_line": 126,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "call-site",
-        "id": "code-artifact-ef9fba11-8583-4cc5-856d-b36331413a5d"
-      },
-      "callee": {
-        "key": "LinkMetadataService.fetchWebsiteTitle",
-        "path": "LinkStow/Services/LinkMetadataService.swift",
-        "symbol": "LinkMetadataService.fetchWebsiteTitle",
-        "start_line": 69,
-        "end_line": 87,
-        "sha256": "87bebc8d05fb00815c4ec40b10ff3d7d504a5948d922a4ebf88444fd1fb11979",
-        "role": "definition",
-        "id": "code-artifact-04d08a98-e901-4ccf-90ff-926108210c85"
-      }
-    },
-    {
-      "id": "CODE-011",
-      "category": "metadata",
-      "caller": "MainController.fetchWebsiteDescription",
-      "expression": "linkService.fetchWebsiteDescription",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainController.fetchWebsiteDescription invokes LinkMetadataService.fetchWebsiteDescription via linkService.fetchWebsiteDescription. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainController.fetchWebsiteDescription.calls.LinkMetadataService.fetchWebsiteDescription",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteDescription calls LinkMetadataService.fetchWebsiteDescription",
-        "start_line": 131,
-        "end_line": 131,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "call-site",
-        "id": "code-artifact-22eda99a-7f52-492c-b8f7-8dc3b1a2dcc3"
-      },
-      "callee": {
-        "key": "LinkMetadataService.fetchWebsiteDescription",
-        "path": "LinkStow/Services/LinkMetadataService.swift",
-        "symbol": "LinkMetadataService.fetchWebsiteDescription",
-        "start_line": 94,
-        "end_line": 115,
-        "sha256": "87bebc8d05fb00815c4ec40b10ff3d7d504a5948d922a4ebf88444fd1fb11979",
-        "role": "definition",
-        "id": "code-artifact-c96f99f6-f675-4ac0-b0c5-15ad43f31f6f"
-      }
-    },
-    {
-      "id": "CODE-012",
-      "category": "metadata",
-      "caller": "MainController.fetchWebsiteIcon",
-      "expression": "linkService.fetchWebsiteIcon",
-      "relationship": "calls",
-      "native_kind": "represents",
-      "rationale": "CALLS: MainController.fetchWebsiteIcon invokes LinkMetadataService.fetchWebsiteIcon via linkService.fetchWebsiteIcon. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
-      "call_site": {
-        "key": "MainController.fetchWebsiteIcon.calls.LinkMetadataService.fetchWebsiteIcon",
-        "path": "LinkStow/Controllers/MainController.swift",
-        "symbol": "MainController.fetchWebsiteIcon calls LinkMetadataService.fetchWebsiteIcon",
-        "start_line": 136,
-        "end_line": 136,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
-        "role": "call-site",
-        "id": "code-artifact-22f4bf64-d877-46b9-a2bc-da3cc1781de8"
-      },
-      "callee": {
-        "key": "LinkMetadataService.fetchWebsiteIcon",
-        "path": "LinkStow/Services/LinkMetadataService.swift",
-        "symbol": "LinkMetadataService.fetchWebsiteIcon",
-        "start_line": 122,
-        "end_line": 203,
-        "sha256": "87bebc8d05fb00815c4ec40b10ff3d7d504a5948d922a4ebf88444fd1fb11979",
-        "role": "definition",
-        "id": "code-artifact-69e9bfae-a674-47df-a734-e243c5a8114e"
       }
     },
     {
@@ -364,9 +103,9 @@
         "key": "MainView.addButtonPressed.calls.MainController.createLink",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.addButtonPressed calls MainController.createLink",
-        "start_line": 322,
-        "end_line": 327,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 357,
+        "end_line": 362,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-55d6f8a7-34fe-4798-9d3e-6a824efed187"
       },
@@ -374,9 +113,9 @@
         "key": "MainController.createLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.createLink",
-        "start_line": 21,
-        "end_line": 34,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 22,
+        "end_line": 35,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-d9f01bc0-b379-4149-afc9-756eb374f3d2"
       }
@@ -393,9 +132,9 @@
         "key": "MainController.createLink.calls.LinkModel.init",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.createLink calls LinkModel.init",
-        "start_line": 27,
-        "end_line": 32,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 28,
+        "end_line": 33,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-0e480c21-4e80-469e-965f-e33601bf5d1a"
       },
@@ -403,9 +142,9 @@
         "key": "LinkModel.init",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.init",
-        "start_line": 41,
-        "end_line": 58,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 38,
+        "end_line": 55,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "definition",
         "id": "code-artifact-5aeaaf8d-ff69-44a5-8818-27c177ddccad"
       }
@@ -424,7 +163,7 @@
         "symbol": "LinkEditorView.body calls LinkEditorViewModel.save",
         "start_line": 60,
         "end_line": 60,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "call-site",
         "id": "code-artifact-5a344b54-2e21-4a1a-b9aa-395b996cb65c"
       },
@@ -434,7 +173,7 @@
         "symbol": "LinkEditorViewModel.save",
         "start_line": 77,
         "end_line": 110,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "definition",
         "id": "code-artifact-576d5fd5-63da-4828-860d-2a2c94246f9f"
       }
@@ -453,7 +192,7 @@
         "symbol": "LinkEditorView.body calls LinkEditorViewModel.initialize",
         "start_line": 67,
         "end_line": 67,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "call-site",
         "id": "code-artifact-bb3babbb-18a0-46ea-bf89-274ea020e1c7"
       },
@@ -463,7 +202,7 @@
         "symbol": "LinkEditorViewModel.initialize",
         "start_line": 43,
         "end_line": 73,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "definition",
         "id": "code-artifact-4f41d590-dc3c-470d-8b43-f52712096f6e"
       }
@@ -482,7 +221,7 @@
         "symbol": "LinkEditorView.body calls LinkEditorViewModel.reset",
         "start_line": 52,
         "end_line": 52,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "call-site",
         "id": "code-artifact-116c9e6d-6d92-4a95-965e-1c1ec41b8fc3"
       },
@@ -492,7 +231,7 @@
         "symbol": "LinkEditorViewModel.reset",
         "start_line": 114,
         "end_line": 140,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "definition",
         "id": "code-artifact-f18ad5fe-f76f-4c64-a3b6-b62b3b81b9a0"
       }
@@ -511,7 +250,7 @@
         "symbol": "LinkEditorViewModel.save calls MainController.addLink",
         "start_line": 79,
         "end_line": 92,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "call-site",
         "id": "code-artifact-ee0e170b-9fd8-4787-a8ed-966e5a9aebd7"
       },
@@ -519,9 +258,9 @@
         "key": "MainController.addLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.addLink",
-        "start_line": 38,
-        "end_line": 73,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 39,
+        "end_line": 74,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-247793d7-84d4-42eb-82ae-ef009a3a637d"
       }
@@ -538,9 +277,9 @@
         "key": "MainController.addLink.calls.LinkModel.updateLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.addLink calls LinkModel.updateLink",
-        "start_line": 56,
-        "end_line": 71,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 57,
+        "end_line": 72,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-9782400f-9e23-4337-9a0e-57c8ad502ea8"
       },
@@ -548,9 +287,9 @@
         "key": "LinkModel.updateLink",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.updateLink",
-        "start_line": 61,
-        "end_line": 109,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 58,
+        "end_line": 106,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "definition",
         "id": "code-artifact-525be922-2b0e-48ea-9d1c-41122e5cc83f"
       }
@@ -569,7 +308,7 @@
         "symbol": "LinkEditorViewModel.save calls MainController.updateLink",
         "start_line": 94,
         "end_line": 107,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "call-site",
         "id": "code-artifact-a83aa024-c61e-49a2-8228-35b9babfbe51"
       },
@@ -577,9 +316,9 @@
         "key": "MainController.updateLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.updateLink",
-        "start_line": 76,
-        "end_line": 111,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 77,
+        "end_line": 112,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-db390592-030b-4248-9674-c7f4adc938da"
       }
@@ -596,9 +335,9 @@
         "key": "MainController.updateLink.calls.LinkModel.updateLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.updateLink calls LinkModel.updateLink",
-        "start_line": 94,
-        "end_line": 109,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 95,
+        "end_line": 110,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-011dec3c-5ac6-46e2-8697-c85fb0f09253"
       },
@@ -606,9 +345,9 @@
         "key": "LinkModel.updateLink",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.updateLink",
-        "start_line": 61,
-        "end_line": 109,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 58,
+        "end_line": 106,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "definition",
         "id": "code-artifact-525be922-2b0e-48ea-9d1c-41122e5cc83f"
       }
@@ -627,7 +366,7 @@
         "symbol": "LinkEditorViewModel.save calls LinkEditorViewModel.reset",
         "start_line": 109,
         "end_line": 109,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "call-site",
         "id": "code-artifact-2f84a720-9784-46d2-be91-3525adbc0c73"
       },
@@ -637,7 +376,7 @@
         "symbol": "LinkEditorViewModel.reset",
         "start_line": 114,
         "end_line": 140,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "definition",
         "id": "code-artifact-f18ad5fe-f76f-4c64-a3b6-b62b3b81b9a0"
       }
@@ -654,9 +393,9 @@
         "key": "LinkModel.updateLink.calls.SymbolModel.updateSymbol",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.updateLink calls SymbolModel.updateSymbol",
-        "start_line": 82,
-        "end_line": 87,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 79,
+        "end_line": 84,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "call-site",
         "id": "code-artifact-456ed743-983f-4e74-8a5d-72d159fc7791"
       },
@@ -685,7 +424,7 @@
         "symbol": "LinkEditorViewModel.toggleHidden calls authenticateUser",
         "start_line": 150,
         "end_line": 150,
-        "sha256": "16f254cbcec714974df56230c46879d064410ac9c1beff41617299323b9c335a",
+        "sha256": "d2d072973b3fb79c619764d5545a8e896e588b6006814c2d51d291ce1992c32e",
         "role": "call-site",
         "id": "code-artifact-131bfb80-de27-451c-94a3-bd1b4809d074"
       },
@@ -712,9 +451,9 @@
         "key": "MainView.filterHiddenView.calls.Authentication.authenticateUser",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.filterHiddenView calls authenticateUser",
-        "start_line": 498,
-        "end_line": 498,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 517,
+        "end_line": 517,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-a0e28b5c-b8d2-4f2d-bfe5-ce1d02eb9106"
       },
@@ -770,9 +509,9 @@
         "key": "MainView.handleDeleteConfirmation.calls.MainController.deleteLink",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.handleDeleteConfirmation calls MainController.deleteLink",
-        "start_line": 817,
-        "end_line": 817,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 837,
+        "end_line": 837,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-cf8d4caf-8733-4975-aae2-dd293c53579d"
       },
@@ -780,9 +519,9 @@
         "key": "MainController.deleteLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.deleteLink",
-        "start_line": 114,
-        "end_line": 117,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 115,
+        "end_line": 118,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-cbeb3e99-fc1f-480a-a1c4-ceb266311fe2"
       }
@@ -809,9 +548,9 @@
         "key": "MainController.addGroup",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.addGroup",
-        "start_line": 165,
-        "end_line": 175,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 150,
+        "end_line": 160,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-79f9bc3d-1c1f-4861-8e72-2dbceaafd2a6"
       }
@@ -828,9 +567,9 @@
         "key": "MainController.addGroup.calls.GroupModel.updateGroup",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.addGroup calls GroupModel.updateGroup",
-        "start_line": 173,
-        "end_line": 173,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 158,
+        "end_line": 158,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-449ef081-f15d-4cd4-8fd6-ce24f8603396"
       },
@@ -838,9 +577,9 @@
         "key": "GroupModel.updateGroup",
         "path": "LinkStow/Models/Group.swift",
         "symbol": "GroupModel.updateGroup",
-        "start_line": 37,
-        "end_line": 52,
-        "sha256": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233",
+        "start_line": 38,
+        "end_line": 53,
+        "sha256": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79",
         "role": "definition",
         "id": "code-artifact-bb784ca5-8ec7-438f-afd2-1353d5dc0337"
       }
@@ -867,9 +606,9 @@
         "key": "MainController.updateGroup",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.updateGroup",
-        "start_line": 178,
-        "end_line": 194,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 163,
+        "end_line": 179,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-644e5cae-4ab8-4fa2-a298-7a8ead5ec85e"
       }
@@ -886,9 +625,9 @@
         "key": "MainController.updateGroup.calls.GroupModel.updateGroup",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.updateGroup calls GroupModel.updateGroup",
-        "start_line": 186,
-        "end_line": 192,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 171,
+        "end_line": 177,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-af9071d3-c839-421c-a9b3-9db2e0b11d8d"
       },
@@ -896,9 +635,9 @@
         "key": "GroupModel.updateGroup",
         "path": "LinkStow/Models/Group.swift",
         "symbol": "GroupModel.updateGroup",
-        "start_line": 37,
-        "end_line": 52,
-        "sha256": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233",
+        "start_line": 38,
+        "end_line": 53,
+        "sha256": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79",
         "role": "definition",
         "id": "code-artifact-bb784ca5-8ec7-438f-afd2-1353d5dc0337"
       }
@@ -925,9 +664,9 @@
         "key": "MainController.deleteGroup",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.deleteGroup",
-        "start_line": 197,
-        "end_line": 200,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 182,
+        "end_line": 185,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-4aa1e217-a552-4b57-867b-aa70792ef25d"
       }
@@ -944,9 +683,9 @@
         "key": "GroupModel.updateGroup.calls.SymbolModel.init",
         "path": "LinkStow/Models/Group.swift",
         "symbol": "GroupModel.updateGroup calls SymbolModel.init",
-        "start_line": 45,
-        "end_line": 51,
-        "sha256": "cab8212468d6b22f56bdc09f8d7f437d4e3e09d57c573fc185437583551c0233",
+        "start_line": 46,
+        "end_line": 52,
+        "sha256": "7a53bd716643348646ba9ad7978de382e9b4ad5106b1bb7dba446687037a3e79",
         "role": "call-site",
         "id": "code-artifact-6b3f2cb6-2ac3-4c7c-94cc-61fa2e84951f"
       },
@@ -1031,9 +770,9 @@
         "key": "MainView.linkListArea.calls.MainController.openLink",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.linkListArea calls MainController.openLink",
-        "start_line": 660,
-        "end_line": 660,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 679,
+        "end_line": 679,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-61ca6654-f117-425c-9c28-8693665ea4e4"
       },
@@ -1041,9 +780,9 @@
         "key": "MainController.openLink",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.openLink",
-        "start_line": 140,
-        "end_line": 143,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 126,
+        "end_line": 129,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-86d2f6c0-4fa2-4200-9789-d6e598c92af2"
       }
@@ -1060,9 +799,9 @@
         "key": "MainView.linkListArea.calls.LinkEditorView.type",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.linkListArea calls LinkEditorView (type declaration)",
-        "start_line": 720,
-        "end_line": 724,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 740,
+        "end_line": 744,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-36ea5798-ced2-43e0-8a14-66d7643308ac"
       },
@@ -1072,7 +811,7 @@
         "symbol": "LinkEditorView (type declaration)",
         "start_line": 10,
         "end_line": 77,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "definition",
         "id": "code-artifact-ddd21be2-fc57-43be-83e0-340a250028a3"
       }
@@ -1089,9 +828,9 @@
         "key": "MainView.linkListArea.calls.QRCodeView.type",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.linkListArea calls QRCodeView (type declaration)",
-        "start_line": 730,
-        "end_line": 730,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 750,
+        "end_line": 750,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-1cff1763-4482-47de-a602-df7da5ba31e6"
       },
@@ -1118,9 +857,9 @@
         "key": "MainView.linkListArea.calls.ShareSheet.type",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.linkListArea calls ShareSheet (type declaration)",
-        "start_line": 734,
-        "end_line": 734,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 754,
+        "end_line": 754,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-d9aadc5d-6c80-4fba-a828-3bc7e6af1e5f"
       },
@@ -1147,9 +886,9 @@
         "key": "MainView.linkListArea.calls.LinkModel.viewSymbol",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.linkListArea calls LinkModel.viewSymbol",
-        "start_line": 663,
-        "end_line": 663,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 682,
+        "end_line": 682,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-ed21ddb4-a4fa-4c10-ba35-555ae6a48839"
       },
@@ -1157,9 +896,9 @@
         "key": "LinkModel.viewSymbol",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.viewSymbol",
-        "start_line": 137,
-        "end_line": 148,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 134,
+        "end_line": 145,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "definition",
         "id": "code-artifact-e4c75792-d912-4127-938e-f1928473976e"
       }
@@ -1176,9 +915,9 @@
         "key": "MainView.filteredLinks.calls.LinkModel.checkLinkInGroup",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.filteredLinks calls LinkModel.checkLinkInGroup",
-        "start_line": 761,
-        "end_line": 761,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 781,
+        "end_line": 781,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-f379a419-c4bc-4f9d-b553-f2df1507b8ad"
       },
@@ -1186,9 +925,9 @@
         "key": "LinkModel.checkLinkInGroup",
         "path": "LinkStow/Models/Link.swift",
         "symbol": "LinkModel.checkLinkInGroup",
-        "start_line": 120,
-        "end_line": 122,
-        "sha256": "0478925de337d9a360b03ecd3ff5d0787e3188b259fcf094ba806cc4fde36f48",
+        "start_line": 117,
+        "end_line": 119,
+        "sha256": "0ef3cbc71cbd7f8d7ed29fed7b6a7b302b24e310f4c58531d1e94c6d35d529db",
         "role": "definition",
         "id": "code-artifact-17bc04c3-d7cd-4ec4-9109-c87ccbfd9bc6"
       }
@@ -1207,7 +946,7 @@
         "symbol": "LinkEditorView.body calls GroupEditorView (type declaration)",
         "start_line": 73,
         "end_line": 73,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "call-site",
         "id": "code-artifact-b66fa987-7737-4f82-b18d-c6eae72bc845"
       },
@@ -1225,18 +964,18 @@
     {
       "id": "CODE-043",
       "category": "composition",
-      "caller": "RootView.body",
+      "caller": "RootView.makeController",
       "expression": "MainController",
       "relationship": "calls",
       "native_kind": "represents",
-      "rationale": "CALLS: RootView.body invokes MainController.init via MainController. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
+      "rationale": "CALLS: RootView.makeController invokes MainController.init via MainController. Source is the exact call expression; target is its declaration. Manually inspected static call-site mapping, not a compiler-resolved runtime call graph.",
       "call_site": {
-        "key": "RootView.body.calls.MainController.init",
+        "key": "RootView.makeController.calls.MainController.init",
         "path": "LinkStow/App/RootView.swift",
-        "symbol": "RootView.body calls MainController.init",
-        "start_line": 13,
-        "end_line": 13,
-        "sha256": "9fdf75e0d6631a908c3c553688a18cc129fba2648610004ce5f45ebe08532095",
+        "symbol": "RootView.makeController calls MainController.init",
+        "start_line": 33,
+        "end_line": 33,
+        "sha256": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f",
         "role": "call-site",
         "id": "code-artifact-0ab28916-ffe8-4ae7-888d-604e96210c4d"
       },
@@ -1245,8 +984,8 @@
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.init",
         "start_line": 12,
-        "end_line": 15,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "end_line": 16,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-6d69d083-d3e9-4b2c-bb24-843d805c4139"
       }
@@ -1263,9 +1002,9 @@
         "key": "RootView.body.calls.MainView.init",
         "path": "LinkStow/App/RootView.swift",
         "symbol": "RootView.body calls MainView.init",
-        "start_line": 18,
-        "end_line": 18,
-        "sha256": "9fdf75e0d6631a908c3c553688a18cc129fba2648610004ce5f45ebe08532095",
+        "start_line": 17,
+        "end_line": 17,
+        "sha256": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f",
         "role": "call-site",
         "id": "code-artifact-50a32c8c-4f2f-4e77-a01d-81fca6ae4b81"
       },
@@ -1273,9 +1012,9 @@
         "key": "MainView.init",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.init",
-        "start_line": 90,
-        "end_line": 93,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 94,
+        "end_line": 97,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "definition",
         "id": "code-artifact-635a9669-aaa1-4ecd-ae01-69df0364a5c8"
       }
@@ -1302,9 +1041,9 @@
         "key": "RootView.type",
         "path": "LinkStow/App/RootView.swift",
         "symbol": "RootView (type declaration)",
-        "start_line": 5,
-        "end_line": 22,
-        "sha256": "9fdf75e0d6631a908c3c553688a18cc129fba2648610004ce5f45ebe08532095",
+        "start_line": 6,
+        "end_line": 35,
+        "sha256": "d2913078cefd5b84227e5394f2d74de0bd7c1efe3ffee762b696a9678f750d1f",
         "role": "definition",
         "id": "code-artifact-7121a0ad-df31-4946-9b94-2ee74bfbdaa6"
       }
@@ -1321,9 +1060,9 @@
         "key": "MainView.controlArea.calls.LinkEditorView.type",
         "path": "LinkStow/View/MainView.swift",
         "symbol": "MainView.controlArea calls LinkEditorView (type declaration)",
-        "start_line": 176,
-        "end_line": 180,
-        "sha256": "372e7cf5a70a0c4e96e50b1fe5f1cb90c4387850b2c84d536f2bb6b90c9f6299",
+        "start_line": 186,
+        "end_line": 190,
+        "sha256": "2f2667d78487e73fad627988bbfa58efcd685735cf092827d5be0cbbd83c52d7",
         "role": "call-site",
         "id": "code-artifact-54e56ee3-1b8d-4eed-ba3e-2e9a73148adb"
       },
@@ -1333,7 +1072,7 @@
         "symbol": "LinkEditorView (type declaration)",
         "start_line": 10,
         "end_line": 77,
-        "sha256": "e12a95e027d3d55dcd2bbd249b37ecdd6e3dcff5f8da1c909660702f769ffa05",
+        "sha256": "ee5f75672ee2624510d144751c1bfacd4753dcd7ba8a90cbc3dccf54d062ba36",
         "role": "definition",
         "id": "code-artifact-ddd21be2-fc57-43be-83e0-340a250028a3"
       }
@@ -1437,9 +1176,9 @@
         "key": "MainController.openLink.calls.MainController.isValidURLScheme",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.openLink calls MainController.isValidURLScheme",
-        "start_line": 141,
-        "end_line": 141,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 127,
+        "end_line": 127,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "call-site",
         "id": "code-artifact-aa502a60-5c96-4609-8577-9e5122a5b208"
       },
@@ -1447,9 +1186,9 @@
         "key": "MainController.isValidURLScheme",
         "path": "LinkStow/Controllers/MainController.swift",
         "symbol": "MainController.isValidURLScheme",
-        "start_line": 145,
-        "end_line": 148,
-        "sha256": "d4f70f8491cbf2fef84d3521a03205776f8d9f7d0fd9e375bd872cbf472ed728",
+        "start_line": 131,
+        "end_line": 133,
+        "sha256": "c50f0df758c2e761295baa29edfb905b8489cf0558500b228561b423c4d75bd4",
         "role": "definition",
         "id": "code-artifact-a584e41f-db61-414a-9c19-3c1721d0de57"
       }

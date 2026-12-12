@@ -1,6 +1,7 @@
 import XCTest
 import SwiftData
 import SwiftUI
+import ViewInspector
 @testable import LinkStow
 
 final class GroupTests: XCTestCase {
@@ -693,301 +694,129 @@ final class GroupTests: XCTestCase {
         }
     }
     
-    // MARK: - Section 5-9: groupBubble View Tests (Structural/Indirect)
-    
-    // Note: Full view rendering tests require ViewInspector or snapshot testing framework.
-    // These tests verify the underlying model behavior that drives the view rendering.
-    
+    // MARK: - Group bubble view tests
+
+    @MainActor
     func testTC_GVIEW_01_IconRendering() throws {
-        // TC-GVIEW-01: Icon rendering (structural test)
-        // Verify symbol.type == .icon renders Image(systemName:)
-        // Verify size = 16x16 (structural - verify symbol type and icon name)
-        let group = createTestGroup(
-            name: "Icon Group",
-            icon: "star.fill",
-            emoji: "⭐",
-            color: .blue,
-            type: .icon
-        )
-        
-        // Verify symbol type is .icon
-        XCTAssertEqual(group.symbol.getSymbolType(), .icon, "Symbol type should be .icon")
-        
-        // Verify icon name is set correctly
-        XCTAssertEqual(group.symbol.icon, "star.fill", "Icon name should be set correctly")
-        
-        // Note: Full rendering test (Image(systemName:) with size 16x16) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Icon Group", icon: "star.fill", type: .icon)
+        let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
+        XCTAssertEqual(try image.actualImage().name(), "star.fill")
+        XCTAssertEqual(try image.fixedWidth(), 16)
+        XCTAssertEqual(try image.fixedHeight(), 16)
     }
-    
+
+    @MainActor
     func testTC_GVIEW_02_EmojiRendering() throws {
-        // TC-GVIEW-02: Emoji rendering (structural test)
-        // Verify symbol.type == .emoji renders Text
-        // Verify font size = 16, bold (structural - verify symbol type and emoji)
-        let group = createTestGroup(
-            name: "Emoji Group",
-            icon: "star.fill",
-            emoji: "⭐",
-            color: .green,
-            type: .emoji
-        )
-        
-        // Verify symbol type is .emoji
-        XCTAssertEqual(group.symbol.getSymbolType(), .emoji, "Symbol type should be .emoji")
-        
-        // Verify emoji is set correctly
-        XCTAssertEqual(group.symbol.emoji, "⭐", "Emoji should be set correctly")
-        
-        // Note: Full rendering test (Text with font size 16, bold) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Emoji Group", emoji: "⭐", type: .emoji)
+        let emoji = try groupBubble(group: group, selected: false).inspect().find(text: "⭐")
+        XCTAssertTrue(try emoji.attributes().isBold())
+        // Text.bold() has its own attribute; the base font is still 16 pt.
+        XCTAssertEqual(try emoji.attributes().font(), .system(size: 16))
     }
-    
+
+    @MainActor
     func testTC_GVIEW_03_FallbackRendering() throws {
-        // TC-GVIEW-03: Fallback rendering (structural test)
-        // Verify symbol.type == .favicon renders fallback "link" system image
-        // Verify no crash
-        let group = createTestGroup(
-            name: "Favicon Group",
-            icon: "link",
-            emoji: "🔗",
-            color: .blue,
-            type: .favicon
-        )
-        
-        // Verify symbol type is .favicon
-        XCTAssertEqual(group.symbol.getSymbolType(), .favicon, "Symbol type should be .favicon")
-        
-        // Verify faviconData is nil (groups don't use favicons)
-        XCTAssertNil(group.symbol.faviconData, "faviconData should be nil")
-        
-        // Verify no crash - can access symbol properties
-        let _ = group.symbol.icon
-        let _ = group.symbol.emoji
-        let _ = group.getSymbolColor()
-        
-        // Note: Full rendering test (fallback Image(systemName: "link")) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Favicon Group", type: .favicon)
+        let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
+        XCTAssertEqual(try image.actualImage().name(), "link")
     }
-    
+
+    @MainActor
     func testTC_GVIEW_04_GroupNameAppearsCorrectly() throws {
-        // TC-GVIEW-04: Group name appears correctly (structural test)
-        let groupName = "My Test Group"
-        let group = createTestGroup(name: groupName)
-        
-        // Verify name is set correctly
-        XCTAssertEqual(group.name, groupName, "Group name should be set correctly")
-        
-        // Note: Full rendering test (Text with group.name) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "My Test Group")
+        let name = try groupBubble(group: group, selected: false).inspect().find(text: group.name)
+        XCTAssertTrue(try name.attributes().isBold())
     }
-    
+
+    @MainActor
     func testTC_GVIEW_05_EmptyGroupNameRendersWithoutCrash() throws {
-        // TC-GVIEW-05: Empty group name renders without crash (structural test)
         let group = createTestGroup(name: "")
-        
-        // Verify name is empty
-        XCTAssertEqual(group.name, "", "Group name should be empty")
-        
-        // Verify no crash - can access name
-        let _ = group.name
-        
-        // Note: Full rendering test (Text with empty string) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        XCTAssertNoThrow(try groupBubble(group: group, selected: false).inspect().find(text: ""))
     }
-    
-    func testTC_GVIEW_06_LongGroupNameTruncatesGracefully() throws {
-        // TC-GVIEW-06: Long group name truncates gracefully (structural test)
-        let longName = String(repeating: "A", count: 100)
-        let group = createTestGroup(name: longName)
-        
-        // Verify long name is stored
-        XCTAssertEqual(group.name, longName, "Long group name should be stored")
-        XCTAssertEqual(group.name.count, 100, "Group name should have 100 characters")
-        
-        // Note: Full rendering test (truncation behavior) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+
+    @MainActor
+    func testTC_GVIEW_06_LongGroupNameUsesOneLine() throws {
+        let name = String(repeating: "A", count: 100)
+        let group = createTestGroup(name: name)
+        let label = try groupBubble(group: group, selected: false).inspect().find(text: name)
+        XCTAssertEqual(try label.lineLimit(), 1)
     }
-    
+
+    @MainActor
     func testTC_GVIEW_07_SelectedStateStyling() throws {
-        // TC-GVIEW-07: Selected = true (structural test)
-        // Verify foreground color = .white
-        // Verify glass tint uses group.getSymbolColor().opacity(0.8)
-        let group = createTestGroup(
-            name: "Test Group",
-            icon: "star.fill",
-            emoji: "⭐",
-            color: .red,
-            type: .icon
-        )
-        
-        // Verify we can get symbol color for selected state
-        let symbolColor = group.getSymbolColor()
-        XCTAssertNotNil(symbolColor, "Should be able to get symbol color")
-        
-        // Verify color components can be extracted
-        let components = colorComponents(color: symbolColor)
-        XCTAssertNotNil(components, "Should be able to extract color components")
-        
-        // Note: Full rendering test (foreground color and glass tint) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Selected", color: .red)
+        let bubble = try groupBubble(group: group, selected: true).inspect().find(ViewType.HStack.self)
+        XCTAssertEqual(try bubble.foregroundColor(), .white)
+        XCTAssertEqual(try bubble.glassEffect().tintColor(), group.getSymbolColor().opacity(0.8))
     }
-    
+
+    @MainActor
     func testTC_GVIEW_08_UnselectedStateStyling() throws {
-        // TC-GVIEW-08: Selected = false (structural test)
-        // Verify foreground color = Color("GroupForeground")
-        // Verify glass tint uses Color("GroupBackground")
-        let group = createTestGroup(name: "Test Group")
-        
-        // Verify group exists and can be accessed
-        XCTAssertNotNil(group, "Group should exist")
-        
-        // Note: Full rendering test (foreground color and glass tint) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Unselected", color: .red)
+        let bubble = try groupBubble(group: group, selected: false).inspect().find(ViewType.HStack.self)
+        XCTAssertEqual(try bubble.foregroundColor(), Color("GroupForeground"))
+        XCTAssertEqual(try bubble.glassEffect().tintColor(), Color("GroupBackground").opacity(0.8))
     }
-    
+
+    @MainActor
     func testTC_GVIEW_09_HeightEqualsGroupHeight() throws {
-        // TC-GVIEW-09: Height equals GROUP_HEIGHT (44)
-        // Verify constant is correct
-        XCTAssertEqual(GROUP_HEIGHT, 44, "GROUP_HEIGHT should be 44")
-        XCTAssertEqual(GROUP_HEIGHT, GROUP_CORNER_RADIUS * 2, "GROUP_HEIGHT should equal GROUP_CORNER_RADIUS * 2")
-        XCTAssertEqual(GROUP_CORNER_RADIUS, DEVICE_CORNER_RADIUS - PADDING, "GROUP_CORNER_RADIUS should be calculated correctly")
-        
-        // Note: Full rendering test (frame height) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Height")
+        let bubble = try groupBubble(group: group, selected: false).inspect().find(ViewType.HStack.self)
+        XCTAssertEqual(try bubble.fixedHeight(), 44)
     }
-    
+
+    @MainActor
     func testTC_GVIEW_10_PaddingEqualsGroupPadding() throws {
-        // TC-GVIEW-10: Padding equals GROUP_PADDING (12)
-        // Verify constant is correct
-        XCTAssertEqual(GROUP_PADDING, 12, "GROUP_PADDING should be 12")
-        
-        // Note: Full rendering test (padding modifier) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+        let group = createTestGroup(name: "Padding")
+        let bubble = try groupBubble(group: group, selected: false).inspect().find(ViewType.HStack.self)
+        let padding = try bubble.padding()
+        XCTAssertEqual([padding.top, padding.leading, padding.bottom, padding.trailing], [12, 12, 12, 12])
     }
-    
-    func testTC_GVIEW_11_CapsuleContentShapeApplied() throws {
-        // TC-GVIEW-11: Capsule content shape applied (structural test)
-        let group = createTestGroup(name: "Test Group")
-        
-        // Verify group exists
-        XCTAssertNotNil(group, "Group should exist")
-        
-        // Note: Full rendering test (contentShape(Capsule())) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
+
+    @MainActor
+    func testTC_GVIEW_11_CapsuleGlassIsInteractive() throws {
+        let group = createTestGroup(name: "Capsule")
+        let bubble = try groupBubble(group: group, selected: false).inspect().find(ViewType.HStack.self)
+        let glass = try bubble.glassEffect()
+        XCTAssertTrue(try glass.isInteractive())
+        // Actual hit-testing on the capsule padding is tested by LinkCaptureUITests.
     }
-    
-    func testTC_GVIEW_12_TapInteractionHitsEntireCapsuleArea() throws {
-        // TC-GVIEW-12: Tap interaction hits entire capsule area (structural test)
-        let group = createTestGroup(name: "Test Group")
-        
-        // Verify group exists
-        XCTAssertNotNil(group, "Group should exist")
-        
-        // Note: Full interaction test requires ViewInspector or UI testing
-        throw XCTSkip("Full interaction test requires ViewInspector or UI testing framework")
+
+    @MainActor
+    func testTC_GEDGE_01_InvalidSFSymbolNameFallsBack() throws {
+        let group = createTestGroup(name: "Invalid", icon: "invalid.symbol.name.that.does.not.exist", type: .icon)
+        let image = try groupBubble(group: group, selected: false).inspect().find(ViewType.Image.self)
+        XCTAssertEqual(try image.actualImage().name(), "link")
     }
-    
-    // MARK: - Section 9: Edge & Defensive Tests
-    
-    func testTC_GEDGE_01_InvalidSFSymbolName() throws {
-        // TC-GEDGE-01: Invalid SF Symbol name
-        // Test with invalid symbol name
-        let invalidIcon = "invalid.symbol.name.that.does.not.exist"
-        let group = createTestGroup(
-            name: "Test Group",
-            icon: invalidIcon,
-            emoji: "🔗",
-            color: .blue,
-            type: .icon
-        )
-        
-        // Verify does not crash
-        XCTAssertNotNil(group, "Group should be created even with invalid icon name")
-        XCTAssertEqual(group.symbol.icon, invalidIcon, "Invalid icon name should be stored")
-        
-        // Verify symbol type is still .icon
-        XCTAssertEqual(group.symbol.getSymbolType(), .icon, "Symbol type should still be .icon")
-        
-        // Verify no crash - can access properties
-        let _ = group.symbol.icon
-        let _ = group.getSymbolColor()
-        
-        // Note: Full rendering test (empty or fallback image) requires ViewInspector
-        throw XCTSkip("Full view rendering test requires ViewInspector framework")
-    }
-    
-    func testTC_GEDGE_02_PerformanceManyGroupBubbles() throws {
-        // TC-GEDGE-02: Performance - many group bubbles
-        // Render many group bubbles
-        // Verify no stutter (measure performance)
-        
-        // Create many groups
-        var groups: [GroupModel] = []
-        for i in 0..<100 {
-            let group = createTestGroup(
-                name: "Group \(i)",
-                icon: "star.fill",
-                emoji: "⭐",
-                color: .blue,
-                type: i % 2 == 0 ? .icon : .emoji
-            )
-            groups.append(group)
+
+    @MainActor
+    func testTC_GEDGE_02_MeasureBuildingManyGroupBubbles() {
+        let groups = (0..<100).map { index in
+            createTestGroup(name: "Group \(index)", type: index.isMultiple(of: 2) ? .icon : .emoji)
         }
-        
+        measure(metrics: [XCTClockMetric()]) {
+            let names = groups.compactMap { group in
+                try? groupBubble(group: group, selected: false).inspect().find(text: group.name).string()
+            }
+            XCTAssertEqual(names, groups.map(\.name))
+        }
+    }
+
+    @MainActor
+    func testTC_GEDGE_03_UpdatedGroupShowsLatestNameAndIcon() throws {
+        let group = createTestGroup(name: "Before")
         try modelContext.save()
-        
-        // Verify all groups were created
-        let fetchDescriptor = FetchDescriptor<GroupModel>()
-        let fetchedGroups = try modelContext.fetch(fetchDescriptor)
-        XCTAssertGreaterThanOrEqual(fetchedGroups.count, 100, "Should have at least 100 groups")
-        
-        // Measure time to access all groups
-        let startTime = CFAbsoluteTimeGetCurrent()
-        for group in fetchedGroups {
-            let _ = group.name
-            let _ = group.symbol.getSymbolType()
-            let _ = group.getSymbolColor()
+        let identity = group.persistentModelID
+
+        for index in 0..<50 {
+            group.updateGroup(name: "Updated \(index)", icon: "heart.fill", emoji: "❤️",
+                              color: .red, type: index.isMultiple(of: 2) ? .icon : .emoji)
         }
-        let elapsedTime = CFAbsoluteTimeGetCurrent() - startTime
-        
-        // Verify performance is reasonable (should be very fast for property access)
-        XCTAssertLessThan(elapsedTime, 1.0, "Accessing 100 groups should take less than 1 second")
-        
-        // Note: Full rendering performance test requires ViewInspector or snapshot testing
-        throw XCTSkip("Full rendering performance test requires ViewInspector or snapshot testing framework")
-    }
-    
-    func testTC_GEDGE_03_FrequentUpdatesDontRecreateViews() throws {
-        // TC-GEDGE-03: Frequent updates don't recreate views
-        // Update group frequently
-        // Verify views don't recreate unnecessarily
-        
-        let group = createTestGroup(name: "Test Group")
-        
-        // Update group many times
-        for i in 0..<50 {
-            group.updateGroup(
-                name: "Updated \(i)",
-                icon: i % 2 == 0 ? "star.fill" : "heart.fill",
-                emoji: i % 2 == 0 ? "⭐" : "❤️",
-                color: i % 3 == 0 ? .blue : (i % 3 == 1 ? .red : .green),
-                type: i % 2 == 0 ? .icon : .emoji
-            )
-        }
-        
         try modelContext.save()
-        
-        // Verify final state is correct
-        XCTAssertEqual(group.name, "Updated 49", "Final name should be correct")
-        XCTAssertEqual(group.symbol.getSymbolType(), .emoji, "Final symbol type should be .emoji")
-        
-        // Verify group identity is preserved
-        let groupID = group.persistentModelID
-        let fetchDescriptor = FetchDescriptor<GroupModel>(predicate: #Predicate { $0.persistentModelID == groupID })
-        let fetchedGroups = try modelContext.fetch(fetchDescriptor)
-        XCTAssertEqual(fetchedGroups.count, 1, "Should still have one group with same ID")
-        
-        // Note: Full view recreation test requires ViewInspector
-        throw XCTSkip("Full view recreation test requires ViewInspector framework")
+        let view = try groupBubble(group: group, selected: false).inspect()
+        XCTAssertEqual(group.persistentModelID, identity)
+        XCTAssertEqual(try view.find(text: "Updated 49").string(), "Updated 49")
+        XCTAssertEqual(try view.find(text: "❤️").string(), "❤️")
+        XCTAssertThrowsError(try view.find(text: "Before"))
     }
 }

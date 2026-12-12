@@ -1,0 +1,71 @@
+name: iOS tests
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  simulator:
+    runs-on: macos-26
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check traceability
+        run: python3 scripts/check_traceability.py
+      - name: Select an available iPhone simulator
+        id: simulator
+        shell: bash
+        run: |
+          select_iphone() {
+            xcodebuild -project LinkStow.xcodeproj -scheme LinkStow -showdestinations > "$RUNNER_TEMP/destinations" || return 0
+            cat "$RUNNER_TEMP/destinations" >&2
+            python3 - "$RUNNER_TEMP/destinations" <<'PY'
+          import re
+          import sys
+          from pathlib import Path
+          for line in Path(sys.argv[1]).read_text().split("Ineligible destinations")[0].splitlines():
+              if re.search(r"platform:\s*iOS Simulator", line) and re.search(r"name:\s*iPhone", line):
+                  match = re.search(r"id:\s*([0-9A-Fa-f-]{36}),", line)
+                  if match:
+                      print(match[1])
+                      break
+          PY
+          }
+
+          default_xcode="$(xcode-select -p)"
+          id="$(select_iphone)"
+          # Runner images can have an iOS runtime for a non-default Xcode only.
+          if [ -z "$id" ]; then
+            for app in /Applications/Xcode_26.5.app /Applications/Xcode_26.4.1.app /Applications/Xcode_26.2.app; do
+              [ -d "$app/Contents/Developer" ] || continue
+              sudo xcode-select -s "$app/Contents/Developer"
+              id="$(select_iphone)"
+              [ -z "$id" ] || break
+            done
+          fi
+          if [ -z "$id" ]; then
+            sudo xcode-select -s "$default_xcode"
+            xcodebuild -downloadPlatform iOS
+            id="$(select_iphone)"
+          fi
+          if [ -z "$id" ]; then
+            echo "No compatible iPhone simulator was found." >&2
+            exit 1
+          fi
+          xcodebuild -version
+          printf 'id=%s\n' "$id" >> "$GITHUB_OUTPUT"
+      - name: Run unit and UI tests
+        run: |
+          set -o pipefail
+          xcodebuild test -project LinkStow.xcodeproj -scheme LinkStow \
+            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.id }}" \
+            -parallel-testing-enabled NO -resultBundlePath "$RUNNER_TEMP/LinkStow.xcresult" \
+            CODE_SIGNING_ALLOWED=NO
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: LinkStow-xcresult
+          path: ${{ runner.temp }}/LinkStow.xcresult

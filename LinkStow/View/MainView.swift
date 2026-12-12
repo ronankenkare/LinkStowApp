@@ -49,7 +49,7 @@ struct MainView: View {
     @AppStorage("titleLineLimit") private var titleLineLimit: Int = 3
     @AppStorage("captionLineLimit") private var captionLineLimit: Int = 2
 
-    @FocusState private var isLinkTitleFocused: Bool
+    @FocusState private var captureFieldFocused: Bool
     @State private var topAreaHeight: CGFloat = 0
     @State private var additionalTopAreaHeight: CGFloat = 0
     @State private var filterGroupSelected: GroupModel? = nil
@@ -60,14 +60,18 @@ struct MainView: View {
     @State private var groups: [GroupModel] = []
     
     @State private var mainTextField: String = ""
-    @State private var mainTextFieldDisabled: Bool = false
-    @State private var showMainTextFieldClearButton: Bool = false
+    private struct LookupRequest: Equatable {
+        let id = UUID()
+        let url: URL
+    }
+    @State private var lookupRequest: LookupRequest?
+    @State private var lookupTask: Task<Void, Never>?
+    @State private var captureError: String?
     @State private var mainState: MainButtonState = .pasteLink
 
     @State private var linkTitle: String = ""
     @State private var linkDescription: String = ""
     @State private var linkFaviconImage: Data? = nil
-    @State private var showLinkTitleClearButton: Bool = false
     @State private var newLink: LinkModel? = nil
     
     // Filter Area State
@@ -122,6 +126,7 @@ struct MainView: View {
                 }
             }
             .ignoresSafeArea(edges: .vertical)
+            .onDisappear { cancelLookup() }
             .toolbar {
                 // Preferences Button
                 ToolbarItem(placement: .topBarTrailing) {
@@ -162,6 +167,11 @@ private extension MainView {
             Spacer().frame(height: TOP_SAFE_AREA_HEIGHT)
             linkStowTitleView
             mainTextFieldView
+            if let captureError {
+                Text(captureError)
+                    .foregroundStyle(.white)
+                    .accessibilityIdentifier("capture-error")
+            }
             if (mainState == .linkNotFound) {
                 linkNotFoundView.transition(.opacity.combined(with: .scale))
             }
@@ -198,30 +208,25 @@ private extension MainView {
     // MARK: Main Text Field View
     private var mainTextFieldView: some View {
         HStack(spacing: 8) {
-            TextField(mainState == .filterLink ? "Find link" : "Enter link", text: $mainTextField)
-                .autocapitalization(.none)
-                .onChange(of: mainTextField) { oldValue, newValue in
-                    if newValue.isEmpty {
-                        showMainTextFieldClearButton = false
-                        if !(mainState == .filterLink) {
-                            changeMainState(to: .pasteLink)
-                        }
-                    } else {
-                        showMainTextFieldClearButton = true
-                        if !mainTextFieldDisabled && !(mainState == .filterLink) {
-                            changeMainState(to: .searchLink)
-                        }
-                    }
-                    mainTextFieldDisabled = false
-                }
-                .keyboardType(mainState == .filterLink ? .default : .URL)
-            if showMainTextFieldClearButton {
-                Button(action: {
-                    mainTextField = ""  
-                }) {
+            TextField(mainState == .filterLink ? "Find link" : "Enter link", text: Binding(
+                get: { mainTextField },
+                set: { updateCaptureInput($0) }
+            ))
+            .textInputAutocapitalization(.never)
+            .autocorrectionDisabled()
+            .keyboardType(mainState == .filterLink ? .default : .URL)
+            .accessibilityIdentifier("capture-url")
+            .focused($captureFieldFocused)
+
+            if !mainTextField.isEmpty {
+                Button {
+                    updateCaptureInput("")
+                } label: {
                     Image(systemName: "xmark.circle.fill")
                         .foregroundColor(.gray)
                 }
+                .accessibilityLabel("Clear link")
+                .accessibilityIdentifier("capture-clear")
             }
         }
         .padding(PADDING)
@@ -235,11 +240,7 @@ private extension MainView {
 
     // MARK: Main Button View
     private var mainButtonView: some View {
-        Button(action: {
-            Task {
-                await mainButtonPressed()
-            }
-        }) {
+        Button(action: mainButtonPressed) {
             mainButtonLabel
                 .font(.headline).bold()
                 .padding(PADDING)
@@ -250,6 +251,8 @@ private extension MainView {
                 )
                 .foregroundStyle(Color.white)
         }
+        .disabled(lookupRequest != nil)
+        .accessibilityIdentifier("capture-action")
     }
 
     // MARK: Main Button Color
@@ -265,84 +268,99 @@ private extension MainView {
 
     // MARK: Main Button Label View
     private var mainButtonLabel: some View {
-        ZStack {
-            Text("Paste").opacity(mainState == .pasteLink ? 1 : 0)
-            Text("Search").opacity(mainState == .searchLink ? 1 : 0)    
-            Text("Add Link as Entered").opacity(mainState == .linkNotFound ? 1 : 0)
-            Text("Add").opacity(mainState == .addLink ? 1 : 0)
-            Text("Filter").opacity(mainState == .filterLink ? 1 : 0)
-        }
-    }
-
-    // MARK: Main Button Pressed
-    private func mainButtonPressed() async {
-        switch mainState {
-            case .pasteLink:
-                await pasteButtonPressed()
-            case .searchLink:
-                await searchButtonPressed()
-            case .linkNotFound:
-                linkNotFoundPressed()
-            case .addLink:
-                addButtonPressed()
-            case .filterLink:
-                print("Filter link")
-        }
-    }
-
-    // MARK: Paste Button Pressed
-    private func pasteButtonPressed() async {
-        mainTextFieldDisabled = true
-        if let pastedText = UIPasteboard.general.string {
-            mainTextField = pastedText
-            do {
-                if let verifiedURL = try await mainController.verifyLink(from: pastedText) {
-                    mainTextFieldDisabled = true
-                    mainTextField = verifiedURL
-                    linkTitle = try await mainController.fetchWebsiteTitle(from: verifiedURL) ?? ""
-                    linkDescription = try await mainController.fetchWebsiteDescription(from: verifiedURL) ?? ""
-                    linkFaviconImage = try await mainController.fetchWebsiteIcon(from: verifiedURL)
-                    changeMainState(to: .addLink)
-                    showLinkTitleClearButton = !mainTextField.isEmpty
-                } else {
-                    changeMainState(to: .linkNotFound)
+        Group {
+            if lookupRequest != nil {
+                Label("Looking up link…", systemImage: "hourglass")
+            } else {
+                switch mainState {
+                case .pasteLink: Text("Paste")
+                case .searchLink: Text("Search")
+                case .linkNotFound: Text("Add Link Without Preview")
+                case .addLink: Text("Add")
+                case .filterLink: Text("Filter")
                 }
-            } catch {
-                changeMainState(to: .linkNotFound)
             }
         }
     }
 
-    private func linkNotFoundPressed() {
-        addButtonPressed()
+    private func mainButtonPressed() {
+        guard lookupRequest == nil else { return }
+        switch mainState {
+        case .pasteLink:
+            guard let pastedText = UIPasteboard.general.string,
+                  !pastedText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else {
+                captureError = "No link to paste"
+                return
+            }
+            updateCaptureInput(pastedText)
+            beginLookup()
+        case .searchLink:
+            beginLookup()
+        case .linkNotFound, .addLink:
+            addButtonPressed()
+        case .filterLink:
+            break
+        }
     }
 
-    // MARK: Add Button Pressed
+    private func updateCaptureInput(_ input: String) {
+        // UIKit may re-emit the current value when ending text entry.
+        guard input != mainTextField else { return }
+        cancelLookup()
+        mainTextField = input
+        captureError = nil
+        linkTitle = ""
+        linkDescription = ""
+        linkFaviconImage = nil
+        if mainState != .filterLink {
+            changeMainState(to: input.isEmpty ? .pasteLink : .searchLink)
+        }
+    }
+
+    private func beginLookup() {
+        guard let url = LinkMetadataService.normalizedURL(from: mainTextField) else {
+            captureError = "Enter a valid web address"
+            return
+        }
+        captureError = nil
+        let request = LookupRequest(url: url)
+        lookupRequest = request
+        lookupTask = Task { @MainActor in
+            await finishLookup(request)
+        }
+        captureFieldFocused = false
+    }
+
+    private func cancelLookup() {
+        lookupTask?.cancel()
+        lookupTask = nil
+        lookupRequest = nil
+    }
+
+    @MainActor
+    private func finishLookup(_ request: LookupRequest) async {
+        let preview = await mainController.fetchLinkMetadata(for: request.url)
+        // Also check identity: a non-cooperative loader or repeated identical
+        // text must not let an old result replace the current request.
+        guard !Task.isCancelled, lookupRequest?.id == request.id else { return }
+        lookupTask = nil
+        lookupRequest = nil
+        mainTextField = request.url.absoluteString
+        linkTitle = preview?.title ?? request.url.host ?? request.url.absoluteString
+        linkDescription = preview?.caption ?? ""
+        linkFaviconImage = preview?.favicon
+        changeMainState(to: preview == nil ? .linkNotFound : .addLink)
+    }
+
     private func addButtonPressed() {
+        guard let url = LinkMetadataService.normalizedURL(from: mainTextField) else { return }
         newLink = mainController.createLink(
-            url: mainTextField,
+            url: url.absoluteString,
             title: linkTitle,
             caption: linkDescription,
             faviconImage: linkFaviconImage
         )
         resetMainController()
-    }
-    
-    // MARK: Search Button Pressed
-    private func searchButtonPressed() async {
-        do {
-            if let verifiedURL = try await mainController.verifyLink(from: mainTextField) {
-                mainTextField = verifiedURL
-                linkTitle = try await mainController.fetchWebsiteTitle(from: verifiedURL) ?? ""
-                linkDescription = try await mainController.fetchWebsiteDescription(from: verifiedURL) ?? ""
-                linkFaviconImage = try await mainController.fetchWebsiteIcon(from: verifiedURL)
-                changeMainState(to: .addLink)
-            } else {
-                changeMainState(to: .linkNotFound)
-            }
-        } catch {
-            changeMainState(to: .linkNotFound)
-        }
     }
 
     // MARK: Change Main State
@@ -357,12 +375,12 @@ private extension MainView {
         if !filterLink {
             changeMainState(to: .pasteLink)
         }
+        cancelLookup()
+        captureError = nil
         mainTextField = ""
-        showMainTextFieldClearButton = false
         linkTitle = ""
         linkDescription = ""
         linkFaviconImage = nil
-        showLinkTitleClearButton = false
     }
     
     // MARK: Link Not Found View
@@ -377,7 +395,7 @@ private extension MainView {
                     startPoint: .top,
                     endPoint: .bottom))
                 .shadow(color: .black.opacity(0.3), radius: 10, x: 0, y: 5)
-            Text("Link Not Found")
+            Text("Preview Unavailable")
                 .font(.title2).bold().foregroundColor(.white)
         }
         .padding()
@@ -391,8 +409,8 @@ private extension MainView {
         HStack(spacing: PADDING) {
             VStack(alignment: .leading, spacing: PADDING) {
                 HStack(spacing: PADDING) {
-                    if linkFaviconImage != nil {
-                        Image(uiImage: UIImage(data: linkFaviconImage!)!)
+                    if let linkFaviconImage, let image = UIImage(data: linkFaviconImage) {
+                        Image(uiImage: image)
                             .resizable()
                             .scaledToFit()
                             .frame(width: SMALL_SYMBOL, height: SMALL_SYMBOL)
@@ -475,6 +493,7 @@ private extension MainView {
             groupBubble(group: group, selected: filterGroupSelected == group)
         }
         .buttonStyle(.plain)
+        .accessibilityIdentifier("library-group-filter")
     }
 
     // MARK: Filter All View
@@ -679,6 +698,7 @@ private extension MainView {
                                 .padding(.vertical, 4)
                             }
                             .buttonStyle(.plain)
+                            .accessibilityIdentifier("saved-link-row")
                             .swipeActions(edge: .leading, allowsFullSwipe: false) {
                                 Button(role: .destructive) {
                                     handleDeleteButton(for: link)

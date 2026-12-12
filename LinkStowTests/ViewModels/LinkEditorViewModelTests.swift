@@ -173,6 +173,28 @@ final class LinkEditorViewModelTests: XCTestCase {
     }
 
 
+    func testEditingTitlePreservesBothStoredReminderModes() {
+        let date = Date(timeIntervalSince1970: 2_000_000_000)
+        for allDay in [true, false] {
+            let link = makeLink()
+            modelContext.insert(link)
+            link.reminderEnabled = true
+            link.reminderDate = date
+            link.reminderAllDay = allDay
+
+            let vm = LinkEditorViewModel()
+            vm.initialize(from: link, isNew: false)
+            XCTAssertEqual(vm.reminderTimeToggleOn, !allDay)
+            vm.linkTitle = "Edited title"
+            vm.save(link: link, isNew: false, mainController: controller)
+
+            XCTAssertTrue(link.reminderEnabled)
+            XCTAssertEqual(link.reminderDate, date)
+            XCTAssertEqual(link.reminderAllDay, allDay)
+        }
+    }
+
+
     // MARK: - Show Link Title Clear Button
 
     func testShowLinkTitleClearButtonReturnsTrueForNonEmptyTitle() {

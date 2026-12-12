@@ -58,7 +58,7 @@ def check(root=ROOT):
         e["properties"]["path"] for e in artifacts
         if any(e["id"] in (source, target) for _, source, target in edges)
     }
-    for folder in ("LinkStow", "LinkStowTests"):
+    for folder in ("LinkStow", "LinkStowTests", "LinkStowUITests"):
         for path in sorted((root / folder).rglob("*.swift")):
             relative = path.relative_to(root).as_posix()
             if relative not in traced_paths:

@@ -3,7 +3,7 @@
   "version": 1,
   "readme": {
     "path": "README.md",
-    "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+    "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
     "id": "code-artifact-94eee4b2-a85a-40cd-afa3-44ca460e35fd",
     "start_line": 1,
     "end_line": 130
@@ -11,10 +11,10 @@
   "parts": [
     {
       "key": "overview",
-      "symbol": "README \u2014 Overview",
+      "symbol": "README — Overview",
       "title": "Overview",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-ada898f3-1dec-4ab9-9f74-5a63c38682a4",
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
@@ -26,10 +26,10 @@
     },
     {
       "key": "feature-saving",
-      "symbol": "README \u2014 Feature: Smart link saving",
+      "symbol": "README — Feature: Smart link saving",
       "title": "Feature: Smart link saving",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
         "code-artifact-d3bfcdaf-8aad-44ca-9fad-1adf8632fc5a",
@@ -41,10 +41,10 @@
     },
     {
       "key": "feature-groups",
-      "symbol": "README \u2014 Feature: Groups",
+      "symbol": "README — Feature: Groups",
       "title": "Feature: Groups",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-0d222a7c-b462-40e7-8985-4b92648cb3f5",
         "code-artifact-d3bfcdaf-8aad-44ca-9fad-1adf8632fc5a",
@@ -57,10 +57,10 @@
     },
     {
       "key": "feature-filtering",
-      "symbol": "README \u2014 Feature: Library filtering",
+      "symbol": "README — Feature: Library filtering",
       "title": "Feature: Library filtering",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152"
       ],
@@ -70,10 +70,10 @@
     },
     {
       "key": "feature-hidden",
-      "symbol": "README \u2014 Feature: Hidden links",
+      "symbol": "README — Feature: Hidden links",
       "title": "Feature: Hidden links",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
         "code-artifact-bfaaeef1-f768-4f12-ae68-55dfb23012cb",
@@ -86,10 +86,10 @@
     },
     {
       "key": "feature-reminders",
-      "symbol": "README \u2014 Feature: Reminder fields",
+      "symbol": "README — Feature: Reminder fields",
       "title": "Feature: Reminder fields",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-5836852b-fb79-41ed-a538-75c641ee9a6e",
         "code-artifact-3bff9460-3982-43c7-82a7-d27d645c656b",
@@ -102,10 +102,10 @@
     },
     {
       "key": "feature-qr",
-      "symbol": "README \u2014 Feature: QR codes",
+      "symbol": "README — Feature: QR codes",
       "title": "Feature: QR codes",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-15068a32-c7ed-4627-a27a-d5a3ed7a2877",
         "code-artifact-24790a7e-4fb8-4b8a-8501-2be5618b129d"
@@ -116,10 +116,10 @@
     },
     {
       "key": "feature-symbols",
-      "symbol": "README \u2014 Feature: Custom symbols",
+      "symbol": "README — Feature: Custom symbols",
       "title": "Feature: Custom symbols",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-aaea9ff4-463c-46d4-bf99-7adbd7f738d6",
         "code-artifact-0d222a7c-b462-40e7-8985-4b92648cb3f5",
@@ -131,10 +131,10 @@
     },
     {
       "key": "feature-appearance",
-      "symbol": "README \u2014 Feature: Appearance settings",
+      "symbol": "README — Feature: Appearance settings",
       "title": "Feature: Appearance settings",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-bfaaeef1-f768-4f12-ae68-55dfb23012cb",
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152"
@@ -145,10 +145,10 @@
     },
     {
       "key": "prerequisites",
-      "symbol": "README \u2014 Requirements / build settings",
+      "symbol": "README — Requirements / build settings",
       "title": "Requirements / build settings",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-4d729977-1318-4870-a8d7-a073403b4bfc"
       ],
@@ -158,10 +158,10 @@
     },
     {
       "key": "setup",
-      "symbol": "README \u2014 Getting started and local storage",
+      "symbol": "README — Getting started and local storage",
       "title": "Getting started and local storage",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-ada898f3-1dec-4ab9-9f74-5a63c38682a4",
         "code-artifact-cb1f48b8-7006-46c6-85cf-6311028f41ea"
@@ -172,10 +172,10 @@
     },
     {
       "key": "structure",
-      "symbol": "README \u2014 Project structure",
+      "symbol": "README — Project structure",
       "title": "Project structure",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-ada898f3-1dec-4ab9-9f74-5a63c38682a4",
         "code-artifact-621dd448-dd11-4bcb-a650-2759c8873d2d",
@@ -201,10 +201,10 @@
     },
     {
       "key": "architecture",
-      "symbol": "README \u2014 Architecture",
+      "symbol": "README — Architecture",
       "title": "Architecture",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-621dd448-dd11-4bcb-a650-2759c8873d2d",
         "code-artifact-d3bfcdaf-8aad-44ca-9fad-1adf8632fc5a",
@@ -221,10 +221,10 @@
     },
     {
       "key": "models",
-      "symbol": "README \u2014 Data models",
+      "symbol": "README — Data models",
       "title": "Data models",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-5836852b-fb79-41ed-a538-75c641ee9a6e",
         "code-artifact-9a1f8751-93d6-4191-9956-b157ba076df0",
@@ -236,10 +236,10 @@
     },
     {
       "key": "tests",
-      "symbol": "README \u2014 Running tests and trace verification",
+      "symbol": "README — Running tests and trace verification",
       "title": "Running tests and trace verification",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-5dddc961-2c88-4ceb-a57b-63c29b14bc47",
         "code-artifact-f32f2350-a72f-4bf6-9fd3-d763a4b17ae2",
@@ -257,10 +257,10 @@
     },
     {
       "key": "diagram-needs",
-      "symbol": "README \u2014 Diagram bridge: 01 Stakeholder needs",
+      "symbol": "README — Diagram bridge: 01 Stakeholder needs",
       "title": "Diagram bridge: 01 Stakeholder needs",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
         "code-artifact-5836852b-fb79-41ed-a538-75c641ee9a6e"
@@ -271,10 +271,10 @@
     },
     {
       "key": "diagram-requirements",
-      "symbol": "README \u2014 Diagram bridge: 02 System requirements",
+      "symbol": "README — Diagram bridge: 02 System requirements",
       "title": "Diagram bridge: 02 System requirements",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-d3bfcdaf-8aad-44ca-9fad-1adf8632fc5a",
         "code-artifact-3bff9460-3982-43c7-82a7-d27d645c656b",
@@ -287,10 +287,10 @@
     },
     {
       "key": "diagram-context",
-      "symbol": "README \u2014 Diagram bridge: 03 System context",
+      "symbol": "README — Diagram bridge: 03 System context",
       "title": "Diagram bridge: 03 System context",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-cb1f48b8-7006-46c6-85cf-6311028f41ea",
         "code-artifact-50637bb6-d675-4da1-902d-52c878361c0e",
@@ -302,10 +302,10 @@
     },
     {
       "key": "diagram-architecture",
-      "symbol": "README \u2014 Diagram bridge: 04 Component architecture",
+      "symbol": "README — Diagram bridge: 04 Component architecture",
       "title": "Diagram bridge: 04 Component architecture",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-621dd448-dd11-4bcb-a650-2759c8873d2d",
         "code-artifact-d3bfcdaf-8aad-44ca-9fad-1adf8632fc5a",
@@ -317,10 +317,10 @@
     },
     {
       "key": "diagram-code",
-      "symbol": "README \u2014 Diagram bridge: 05 Subsystems to code",
+      "symbol": "README — Diagram bridge: 05 Subsystems to code",
       "title": "Diagram bridge: 05 Subsystems to code",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-ada898f3-1dec-4ab9-9f74-5a63c38682a4",
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
@@ -332,10 +332,10 @@
     },
     {
       "key": "diagram-save",
-      "symbol": "README \u2014 Diagram bridge: 06 Save-link flow",
+      "symbol": "README — Diagram bridge: 06 Save-link flow",
       "title": "Diagram bridge: 06 Save-link flow",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dcecc3b6-267c-4c54-9a55-15dd23cd2f37",
         "code-artifact-576d5fd5-63da-4828-860d-2a2c94246f9f",
@@ -347,10 +347,10 @@
     },
     {
       "key": "diagram-data",
-      "symbol": "README \u2014 Diagram bridge: 07 Data model",
+      "symbol": "README — Diagram bridge: 07 Data model",
       "title": "Diagram bridge: 07 Data model",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-5836852b-fb79-41ed-a538-75c641ee9a6e",
         "code-artifact-9a1f8751-93d6-4191-9956-b157ba076df0",
@@ -362,10 +362,10 @@
     },
     {
       "key": "diagram-state",
-      "symbol": "README \u2014 Diagram bridge: 08 Main state machine",
+      "symbol": "README — Diagram bridge: 08 Main state machine",
       "title": "Diagram bridge: 08 Main state machine",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-dc754e4f-acdb-48c4-a9d2-0022a2bf5152",
         "code-artifact-17bc04c3-d7cd-4ec4-9109-c87ccbfd9bc6"
@@ -376,10 +376,10 @@
     },
     {
       "key": "diagram-security",
-      "symbol": "README \u2014 Diagram bridge: 09 Hidden-link security",
+      "symbol": "README — Diagram bridge: 09 Hidden-link security",
       "title": "Diagram bridge: 09 Hidden-link security",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-8446e60c-ab49-4893-b6df-69286282e4f0",
         "code-artifact-3bff9460-3982-43c7-82a7-d27d645c656b",
@@ -391,10 +391,10 @@
     },
     {
       "key": "diagram-calls",
-      "symbol": "README \u2014 Diagram bridge: 10 Code call paths",
+      "symbol": "README — Diagram bridge: 10 Code call paths",
       "title": "Diagram bridge: 10 Code call paths",
       "path": "README.md",
-      "sha256": "28aab411a2da14074d81821178a154346ed8ea27f50d57ba82a24f1b21616cdf",
+      "sha256": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83",
       "source_ids": [
         "code-artifact-576d5fd5-63da-4828-860d-2a2c94246f9f",
         "code-artifact-247793d7-84d4-42eb-82ae-ef009a3a637d",

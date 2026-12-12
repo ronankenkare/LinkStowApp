@@ -11,6 +11,7 @@
 		05B122E02E3F128A00F5E0DB /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = 05B122DF2E3F128A00F5E0DB /* SwiftSoup */; };
 		05D2BE5E2DB5E47D0007A6F1 /* SwiftSoup in Frameworks */ = {isa = PBXBuildFile; productRef = 05D2BE5D2DB5E47D0007A6F1 /* SwiftSoup */; };
 		05F496432EF4901B003B99AB /* LinkStow.xctestplan in Resources */ = {isa = PBXBuildFile; fileRef = 05F4963A2EF487DF003B99AB /* LinkStow.xctestplan */; };
+		A20E00000000000000000001 /* ViewInspector in Frameworks */ = {isa = PBXBuildFile; productRef = A20E00000000000000000002 /* ViewInspector */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -64,6 +65,11 @@
 			path = LinkStowTests;
 			sourceTree = "<group>";
 		};
+		05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = LinkStowUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -80,6 +86,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				05B122E02E3F128A00F5E0DB /* SwiftSoup in Frameworks */,
+				A20E00000000000000000001 /* ViewInspector in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -100,6 +107,7 @@
 				05F4963A2EF487DF003B99AB /* LinkStow.xctestplan */,
 				05D2BE292DB5CB2B0007A6F1 /* LinkStow */,
 				05D2BE392DB5CB2D0007A6F1 /* LinkStowTests */,
+				05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */,
 				05FE155E2DC017C0004B53DC /* Frameworks */,
 				05D2BE282DB5CB2B0007A6F1 /* Products */,
 			);
@@ -171,6 +179,7 @@
 			name = LinkStowTests;
 			packageProductDependencies = (
 				05B122DF2E3F128A00F5E0DB /* SwiftSoup */,
+				A20E00000000000000000002 /* ViewInspector */,
 			);
 			productName = LinkStowTests;
 			productReference = 05D2BE362DB5CB2D0007A6F1 /* LinkStowTests.xctest */;
@@ -188,6 +197,9 @@
 			);
 			dependencies = (
 				05D2BE422DB5CB2D0007A6F1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				05D2BE452DB5CB2D0007A6F1 /* LinkStowUITests */,
 			);
 			name = LinkStowUITests;
 			packageProductDependencies = (
@@ -231,6 +243,7 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				05D2BE5C2DB5E47D0007A6F1 /* XCRemoteSwiftPackageReference "SwiftSoup" */,
+				A20E00000000000000000003 /* XCRemoteSwiftPackageReference "ViewInspector" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 05D2BE282DB5CB2B0007A6F1 /* Products */;
@@ -656,6 +669,14 @@
 				minimumVersion = 2.8.7;
 			};
 		};
+		A20E00000000000000000003 /* XCRemoteSwiftPackageReference "ViewInspector" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nalexn/ViewInspector.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.10.5;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -673,6 +694,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = 05D2BE5C2DB5E47D0007A6F1 /* XCRemoteSwiftPackageReference "SwiftSoup" */;
 			productName = SwiftSoup;
+		};
+		A20E00000000000000000002 /* ViewInspector */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A20E00000000000000000003 /* XCRemoteSwiftPackageReference "ViewInspector" */;
+			productName = ViewInspector;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

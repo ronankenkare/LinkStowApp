@@ -332,12 +332,16 @@ private extension LinkEditorView {
         @Bindable var vm = viewModel
         return HStack(spacing: 8) {
             TextField("Title", text: $vm.linkTitle)
+                .accessibilityIdentifier("link-editor-title")
                 .font(.title3).bold()
             if viewModel.showLinkTitleClearButton {
                 Button(action: { viewModel.linkTitle = "" }) {
                     Image(systemName: "xmark.circle.fill")
                         .foregroundColor(.gray)
                 }
+                .buttonStyle(.plain)
+                .accessibilityLabel("Clear title")
+                .accessibilityIdentifier("link-editor-clear-title")
             }
         }
     }

@@ -8,7 +8,7 @@ The [configuration/resource guide](configuration-traces.md) extends this graph t
 
 Baseline: source commit `8dfeb63a03b5bc15a3dd8bb44f636a8b2aec56a5`, inspected on 2026-10-28. Stakeholder needs are inferred from the implemented app and require stakeholder review before adoption as an approved baseline. Requirements describe current behavior, including limitations; they do not imply planned features work.
 
-Coverage is complete for the 25 application/test Swift files, not every repository file. See the [file-coverage and unused-code audit](file-coverage.md) for disconnected configuration/resources, Finder metadata, and dormant source. Source-graph completeness does not establish runtime reachability.
+Coverage is complete for the 27 application/test Swift files, not every repository file. See the [file-coverage and unused-code audit](file-coverage.md) for disconnected configuration/resources, Finder metadata, and dormant source. Source-graph completeness does not establish runtime reachability.
 
 ## Reading order
 
@@ -47,11 +47,11 @@ Example: `NEED-005 ← REQ-012 ← LinkStow ← OpenQRSharing ← QRCodeGenerato
 
 | Requirement | Need | Allocated subsystems | Source evidence |
 | --- | --- | --- | --- |
-| REQ-001 — Verify entered or pasted URLs | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L5) |
-| REQ-002 — Retrieve best-effort metadata | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L5) |
+| REQ-001 — Verify entered or pasted URLs | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L11) |
+| REQ-002 — Retrieve best-effort metadata | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L11) |
 | REQ-003 — Allow manual capture after verification failure | NEED-001 | CaptureEditing | [MainView](../LinkStow/View/MainView.swift#L43), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkEditorView](../LinkStow/View/LinkEditorView.swift#L10) |
-| REQ-004 — Store the library locally | NEED-006 | LocalPersistence | [LinkStowApp](../LinkStow/App/LinkStowApp.swift#L5), [AppModelContainer](../LinkStow/App/ModelContainerProvider.swift#L3), [MainController](../LinkStow/Controllers/MainController.swift#L7) |
-| REQ-005 — Maintain reusable groups | NEED-002 | LibraryInteraction, LocalPersistence | [GroupEditorView](../LinkStow/View/GroupEditorView.swift#L22), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkModel](../LinkStow/Models/Link.swift#L13), [GroupModel](../LinkStow/Models/Group.swift#L6) |
+| REQ-004 — Store the library locally | NEED-006 | LocalPersistence | [LinkStowApp](../LinkStow/App/LinkStowApp.swift#L5), [AppModelContainer](../LinkStow/App/ModelContainerProvider.swift#L4), [MainController](../LinkStow/Controllers/MainController.swift#L7) |
+| REQ-005 — Maintain reusable groups | NEED-002 | LibraryInteraction, LocalPersistence | [GroupEditorView](../LinkStow/View/GroupEditorView.swift#L22), [MainController](../LinkStow/Controllers/MainController.swift#L7), [LinkModel](../LinkStow/Models/Link.swift#L13), [GroupModel](../LinkStow/Models/Group.swift#L7) |
 | REQ-006 — Select and sort library records | NEED-002 | LibraryInteraction | [MainView](../LinkStow/View/MainView.swift#L43) |
 | REQ-007 — Guard selected hidden-link UI transitions | NEED-003 | HiddenLinkGuards | [MainView](../LinkStow/View/MainView.swift#L43), [PreferencesView](../LinkStow/View/PreferencesView.swift#L3), [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5), [authenticateUser](../LinkStow/Services/Authentication.swift#L6) |
 | REQ-008 — Clear groups when saving a hidden link | NEED-003 | LocalPersistence, HiddenLinkGuards | [LinkModel](../LinkStow/Models/Link.swift#L13), [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5) |
@@ -66,31 +66,33 @@ Example: `NEED-005 ← REQ-012 ← LinkStow ← OpenQRSharing ← QRCodeGenerato
 
 ## Verification evidence and limits
 
-Eight existing XCTest files are registered in Plus+C with hashes and requirement traces. They were inspected, not executed for this documentation-only change. These are partial evidence references: model/controller tests do not establish UI behavior, OS authentication success, notification delivery or network reliability.
+Ten XCTest files are registered in Plus+C with hashes and requirement traces. Registration does not establish that a test ran or passed. These are partial evidence references: model/controller tests do not establish UI behavior, OS authentication success, notification delivery or network reliability.
 
 | Existing test source | Requirements with partial evidence |
 | --- | --- |
 | [MainControllerTests](../LinkStowTests/Controllers/MainControllerTests.swift#L6) | REQ-003, REQ-004, REQ-005, REQ-008, REQ-011 |
 | [LinkTests](../LinkStowTests/Models/LinkTests.swift#L6) | REQ-004, REQ-005, REQ-008, REQ-009, REQ-014 |
-| [GroupTests](../LinkStowTests/Models/GroupTests.swift#L6) | REQ-004, REQ-005, REQ-009 |
+| [GroupTests](../LinkStowTests/Models/GroupTests.swift#L7) | REQ-004, REQ-005, REQ-009 |
 | [LinkGroupRelationshipTests](../LinkStowTests/Models/LinkGroupRelationshipTests.swift#L5) | REQ-005 |
 | [SymbolTests](../LinkStowTests/Models/SymbolTests.swift#L6) | REQ-004, REQ-009 |
 | [UserDefaultsTests](../LinkStowTests/Models/UserDefaultsTests.swift#L4) | REQ-010 |
 | [QRCodeGeneratorTests](../LinkStowTests/Services/QRCodeGeneratorTests.swift#L6) | REQ-012 |
+| [LinkMetadataServiceTests](../LinkStowTests/Services/LinkMetadataServiceTests.swift#L6) | REQ-001, REQ-002 |
+| [LinkCaptureUITests](../LinkStowUITests/LinkCaptureUITests.swift#L4) | REQ-003, REQ-004, REQ-006, REQ-015, REQ-016 |
 | [LinkEditorViewModelTests](../LinkStowTests/ViewModels/LinkEditorViewModelTests.swift#L6) | REQ-007, REQ-008, REQ-014, REQ-015 |
 
-Metadata fetching, main-screen transitions, share-sheet presentation and successful OS authentication lack dedicated automated coverage in this repository. UserDefaultsTests covers the typed preference helper; it does not exercise the production AppStorage screens. Authentication tests exercise the unhide path and concurrent-request guard, not a successful LAContext prompt.
+Group-bubble unit tests use ViewInspector to check content, styling, layout, fallback symbols, and updates. The simulator UI also verifies that tapping the capsule padding filters real library rows. Preview and capture tests cover request counts, offline capture, invalid input, in-flight edits, cancellation, and deletion confirmation. Share-sheet presentation and successful OS authentication still lack dedicated automated coverage. UserDefaultsTests covers the typed preference helper; it does not exercise the production AppStorage screens. Authentication tests exercise the unhide path and concurrent-request guard, not a successful LAContext prompt.
 
 ## Known implementation gaps
 
 | ID | Current behavior | Source |
 | --- | --- | --- |
 | GAP-001 | Text filtering is gated on mainState == .filterLink, but no transition sets that state. Group and hidden selection and title sorting are implemented. | [MainView](../LinkStow/View/MainView.swift#L43) |
-| GAP-002 | The editor passes reminderTimeToggleOn as reminderAllDay, while initialization negates reminderAllDay. Stored reminder intent can therefore round-trip incorrectly. | [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5) |
+| GAP-002 | Fixed: the editor preserves all-day and timed reminder intent when saving. | [LinkEditorViewModel](../LinkStow/ViewModels/LinkEditorViewModel.swift#L5) |
 | GAP-003 | Reminder data and editor-control definitions exist, but reminderSection is commented out of the main editor form. Notification permission/scheduling/delivery do not exist. The notification-error state and init comment are dormant scaffolding. | [LinkEditorView](../LinkStow/View/LinkEditorView.swift#L41), [LinkStowApp](../LinkStow/App/LinkStowApp.swift#L5), [LinkModel](../LinkStow/Models/Link.swift#L13) |
 | GAP-004 | Hidden protection is UI gating with deviceOwnerAuthentication (biometrics or passcode), not an application-level encrypted vault. Hidden records are queried before authentication. Controller/model methods have no auth guard or lifecycle relock. Disabling the preference does not itself clear the selected hidden filter. | [authenticateUser](../LinkStow/Services/Authentication.swift#L6), [MainView](../LinkStow/View/MainView.swift#L43), [PreferencesView](../LinkStow/View/PreferencesView.swift#L3) |
-| GAP-005 | updateLink clears groups on hidden records, but direct writes and toggleHideLink bypass the invariant. Save errors are suppressed with try?; additions rely on autosave; container failure terminates startup. | [LinkModel](../LinkStow/Models/Link.swift#L13), [MainController](../LinkStow/Controllers/MainController.swift#L7), [AppModelContainer](../LinkStow/App/ModelContainerProvider.swift#L3) |
-| GAP-006 | Metadata operations have no request-generation or cancellation guard in the view. A late result can overwrite changed capture input. The found-link preview force-unwraps UIImage decoding even though icon fetching may accept small non-image blobs. | [MainView](../LinkStow/View/MainView.swift#L43), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L5) |
+| GAP-005 | updateLink clears groups on hidden records, but direct writes and toggleHideLink bypass the invariant. Save errors are suppressed with try?; additions rely on autosave; container failure terminates startup. | [LinkModel](../LinkStow/Models/Link.swift#L13), [MainController](../LinkStow/Controllers/MainController.swift#L7), [AppModelContainer](../LinkStow/App/ModelContainerProvider.swift#L4) |
+| GAP-006 | Fixed: only the current request can populate the preview, and icon decoding is optional. | [MainView](../LinkStow/View/MainView.swift#L43), [LinkMetadataService](../LinkStow/Services/LinkMetadataService.swift#L11) |
 
 ## Keeping the model current
 
