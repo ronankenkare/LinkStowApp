@@ -4,7 +4,7 @@
 
 # LinkStow
 
-A link management app for iOS. Save, organize, and retrieve URLs with rich metadata, visual customization, and authentication-gated hidden-link views.
+A link management app for iOS. Save, organize, and retrieve URLs with rich metadata, visual customization, and authentication-gated hidden-link views. Read the [LinkStow Privacy Policy](https://ronankenkare.com/apps/linkstow/privacy).
 
 ## Features
 

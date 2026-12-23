@@ -152,6 +152,8 @@ struct PreferencesView: View {
                 .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
+
+            Link("Privacy Policy", destination: URL(string: "https://ronankenkare.com/apps/linkstow/privacy")!)
         }
     }
 }

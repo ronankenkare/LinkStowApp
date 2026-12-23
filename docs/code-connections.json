@@ -482,7 +482,7 @@
         "symbol": "PreferencesView.hiddenGroupSection calls authenticateUser",
         "start_line": 116,
         "end_line": 116,
-        "sha256": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0",
+        "sha256": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75",
         "role": "call-site",
         "id": "code-artifact-2bc8e41b-5660-478d-b8fd-b03b1b1d14eb"
       },
