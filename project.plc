@@ -217,8 +217,8 @@
           "path": "LinkStow/View/PreferencesView.swift",
           "symbol": "PreferencesView",
           "startLine": 3,
-          "endLine": 157,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "endLine": 159,
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T17:46:36.198Z",
         "modifiedAt": "2026-10-28T17:46:36.198Z"
@@ -3203,7 +3203,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Reverse-engineered component is backed by this source artifact; changes to the registered evidence can flag drift.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T17:47:04.059Z",
         "modifiedAt": "2026-10-28T17:47:04.059Z",
@@ -4956,7 +4956,7 @@
           "symbol": "PreferencesView.hiddenGroupSection calls authenticateUser",
           "startLine": 116,
           "endLine": 116,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:09:08.906Z",
         "modifiedAt": "2026-10-28T18:09:08.906Z"
@@ -6308,7 +6308,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise call-site source range within this file. Whole-file SHA-256 records the inspected baseline.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:10:56.845Z",
         "modifiedAt": "2026-10-28T18:10:56.845Z",
@@ -8401,7 +8401,7 @@
           "symbol": "README — complete document",
           "startLine": 1,
           "endLine": 130,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:17.052Z",
         "modifiedAt": "2026-10-28T18:32:44.437Z"
@@ -8449,7 +8449,7 @@
           "symbol": "README — Overview",
           "startLine": 5,
           "endLine": 8,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:17.943Z",
         "modifiedAt": "2026-10-28T18:31:17.943Z"
@@ -8465,7 +8465,7 @@
           "symbol": "README — Feature: Smart link saving",
           "startLine": 11,
           "endLine": 11,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:18.374Z",
         "modifiedAt": "2026-10-28T18:31:18.374Z"
@@ -8481,7 +8481,7 @@
           "symbol": "README — Feature: Groups",
           "startLine": 12,
           "endLine": 12,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:18.762Z",
         "modifiedAt": "2026-10-28T18:31:18.762Z"
@@ -8497,7 +8497,7 @@
           "symbol": "README — Feature: Library filtering",
           "startLine": 13,
           "endLine": 13,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:19.015Z",
         "modifiedAt": "2026-10-28T18:31:19.015Z"
@@ -8513,7 +8513,7 @@
           "symbol": "README — Feature: Hidden links",
           "startLine": 14,
           "endLine": 14,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:19.530Z",
         "modifiedAt": "2026-10-28T18:31:19.530Z"
@@ -8529,7 +8529,7 @@
           "symbol": "README — Feature: Reminder fields",
           "startLine": 15,
           "endLine": 15,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:19.769Z",
         "modifiedAt": "2026-10-28T18:31:19.769Z"
@@ -8545,7 +8545,7 @@
           "symbol": "README — Feature: QR codes",
           "startLine": 16,
           "endLine": 16,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:20.136Z",
         "modifiedAt": "2026-10-28T18:31:20.136Z"
@@ -8561,7 +8561,7 @@
           "symbol": "README — Feature: Custom symbols",
           "startLine": 17,
           "endLine": 17,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:20.549Z",
         "modifiedAt": "2026-10-28T18:31:20.549Z"
@@ -8577,7 +8577,7 @@
           "symbol": "README — Feature: Appearance settings",
           "startLine": 18,
           "endLine": 18,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:20.914Z",
         "modifiedAt": "2026-10-28T18:31:20.914Z"
@@ -8593,7 +8593,7 @@
           "symbol": "README — Requirements / build settings",
           "startLine": 20,
           "endLine": 25,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:21.300Z",
         "modifiedAt": "2026-10-28T18:31:21.300Z"
@@ -8609,7 +8609,7 @@
           "symbol": "README — Getting started and local storage",
           "startLine": 26,
           "endLine": 34,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:21.607Z",
         "modifiedAt": "2026-10-28T18:31:21.607Z"
@@ -8625,7 +8625,7 @@
           "symbol": "README — Project structure",
           "startLine": 35,
           "endLine": 63,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:21.926Z",
         "modifiedAt": "2026-10-28T18:31:21.926Z"
@@ -8641,7 +8641,7 @@
           "symbol": "README — Architecture",
           "startLine": 64,
           "endLine": 80,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:22.306Z",
         "modifiedAt": "2026-10-28T18:31:22.306Z"
@@ -8657,7 +8657,7 @@
           "symbol": "README — Data models",
           "startLine": 81,
           "endLine": 97,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:22.659Z",
         "modifiedAt": "2026-10-28T18:31:22.659Z"
@@ -8673,7 +8673,7 @@
           "symbol": "README — Running tests and trace verification",
           "startLine": 98,
           "endLine": 114,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:23.062Z",
         "modifiedAt": "2026-10-28T18:31:23.062Z"
@@ -8689,7 +8689,7 @@
           "symbol": "README — Diagram bridge: 01 Stakeholder needs",
           "startLine": 121,
           "endLine": 121,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:23.433Z",
         "modifiedAt": "2026-10-28T18:31:23.433Z"
@@ -8705,7 +8705,7 @@
           "symbol": "README — Diagram bridge: 02 System requirements",
           "startLine": 122,
           "endLine": 122,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:23.811Z",
         "modifiedAt": "2026-10-28T18:31:23.811Z"
@@ -8721,7 +8721,7 @@
           "symbol": "README — Diagram bridge: 03 System context",
           "startLine": 123,
           "endLine": 123,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:24.181Z",
         "modifiedAt": "2026-10-28T18:31:24.181Z"
@@ -8737,7 +8737,7 @@
           "symbol": "README — Diagram bridge: 04 Component architecture",
           "startLine": 124,
           "endLine": 124,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:24.550Z",
         "modifiedAt": "2026-10-28T18:31:24.550Z"
@@ -8753,7 +8753,7 @@
           "symbol": "README — Diagram bridge: 05 Subsystems to code",
           "startLine": 125,
           "endLine": 125,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:24.910Z",
         "modifiedAt": "2026-10-28T18:31:24.910Z"
@@ -8769,7 +8769,7 @@
           "symbol": "README — Diagram bridge: 06 Save-link flow",
           "startLine": 126,
           "endLine": 126,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:25.157Z",
         "modifiedAt": "2026-10-28T18:31:25.157Z"
@@ -8785,7 +8785,7 @@
           "symbol": "README — Diagram bridge: 07 Data model",
           "startLine": 127,
           "endLine": 127,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:25.537Z",
         "modifiedAt": "2026-10-28T18:31:25.537Z"
@@ -8801,7 +8801,7 @@
           "symbol": "README — Diagram bridge: 08 Main state machine",
           "startLine": 128,
           "endLine": 128,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:25.894Z",
         "modifiedAt": "2026-10-28T18:31:25.894Z"
@@ -8817,7 +8817,7 @@
           "symbol": "README — Diagram bridge: 09 Hidden-link security",
           "startLine": 129,
           "endLine": 129,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.192Z",
         "modifiedAt": "2026-10-28T18:31:26.192Z"
@@ -8833,7 +8833,7 @@
           "symbol": "README — Diagram bridge: 10 Code call paths",
           "startLine": 130,
           "endLine": 130,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.533Z",
         "modifiedAt": "2026-10-28T18:31:26.533Z"
@@ -8864,7 +8864,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -8932,7 +8932,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9000,7 +9000,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9085,7 +9085,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9119,7 +9119,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9153,7 +9153,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Hidden links describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9204,7 +9204,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9289,7 +9289,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9340,7 +9340,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9408,7 +9408,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9425,7 +9425,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Feature: Appearance settings describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9459,7 +9459,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9493,7 +9493,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9544,7 +9544,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9765,7 +9765,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTS: Project structure describes the behavior/configuration in this source artifact. It does not claim successful test execution or add a runtime dependency.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -9850,7 +9850,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10003,7 +10003,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10071,7 +10071,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10241,7 +10241,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10292,7 +10292,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10377,7 +10377,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10445,7 +10445,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10513,7 +10513,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:26.922Z",
         "modifiedAt": "2026-10-28T18:31:26.922Z",
@@ -10581,7 +10581,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10649,7 +10649,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10717,7 +10717,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10768,7 +10768,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10836,7 +10836,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "A precise Markdown section/row within the README document. Whole-file SHA-256 records this documentation baseline.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10921,7 +10921,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 01 Stakeholder needs is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10938,7 +10938,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 02 System requirements is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10955,7 +10955,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 03 System context is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10972,7 +10972,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 04 Component architecture is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -10989,7 +10989,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 05 Subsystems to code is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11006,7 +11006,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 06 Save-link flow is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11023,7 +11023,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 07 Data model is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11040,7 +11040,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 08 Main state machine is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11057,7 +11057,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 09 Hidden-link security is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11074,7 +11074,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTED IN: 10 Code call paths is explained by this README row and its linked sections; follow the README source traces to implementation.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11091,7 +11091,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11108,7 +11108,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11125,7 +11125,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11142,7 +11142,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11159,7 +11159,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11176,7 +11176,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11193,7 +11193,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11210,7 +11210,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11227,7 +11227,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11244,7 +11244,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11261,7 +11261,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11278,7 +11278,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11295,7 +11295,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11312,7 +11312,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11329,7 +11329,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11346,7 +11346,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11363,7 +11363,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11380,7 +11380,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11397,7 +11397,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11414,7 +11414,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "README section explains the implemented capabilities represented by this diagram, including documented limitations.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:31:27.307Z",
         "modifiedAt": "2026-10-28T18:31:27.307Z",
@@ -11431,7 +11431,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "Target settings enforce the iOS deployment target, supported platforms and Swift language mode documented in this README section.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:32:44.728Z",
         "modifiedAt": "2026-10-28T18:32:44.728Z",
@@ -11448,7 +11448,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "This local tool implements the README trace-integrity verification command; this does not claim execution of application unit tests.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:32:44.728Z",
         "modifiedAt": "2026-10-28T18:32:44.728Z",
@@ -11931,7 +11931,7 @@
           "symbol": "Named asset reference: DefaultAppColor",
           "startLine": 38,
           "endLine": 38,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:36.223Z",
         "modifiedAt": "2026-10-28T18:50:36.223Z"
@@ -12139,7 +12139,7 @@
           "symbol": "Named asset reference: CaptionDemoColor",
           "startLine": 81,
           "endLine": 81,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:40.205Z",
         "modifiedAt": "2026-10-28T18:50:40.205Z"
@@ -12171,7 +12171,7 @@
           "symbol": "Named asset reference: TitleDemoColor",
           "startLine": 67,
           "endLine": 67,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:41.160Z",
         "modifiedAt": "2026-10-28T18:50:41.160Z"
@@ -12459,7 +12459,7 @@
           "symbol": "Named asset reference: linkStow_icon",
           "startLine": 33,
           "endLine": 33,
-          "contentHash": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "contentHash": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:46.025Z",
         "modifiedAt": "2026-10-28T18:50:46.025Z"
@@ -12491,7 +12491,7 @@
           "symbol": "README branding image",
           "startLine": 2,
           "endLine": 2,
-          "contentHash": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "contentHash": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:50:46.518Z",
         "modifiedAt": "2026-10-28T18:50:46.518Z"
@@ -13797,7 +13797,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14103,7 +14103,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14137,7 +14137,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:46.945Z",
         "modifiedAt": "2026-10-28T18:50:46.945Z",
@@ -14409,7 +14409,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "SOURCE PART: Source range containing the named resource lookup.",
-          "targetFingerprint": "494a008197f5c332c97bde48ce13804ea098a14e480a4fbbc02664801dde75d0"
+          "targetFingerprint": "09c5da79018b7d7b7938e4aac2550cb2a9ccfdc2256b550fae73cb6a6d672b75"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
@@ -14477,7 +14477,7 @@
         "properties": {
           "origin": "manual",
           "rationale": "DOCUMENTATION PART: Brand image reference within the README.",
-          "targetFingerprint": "45e713e17c13c22da991d46899fe3ba671b76bba2d29da7281407927cab87a83"
+          "targetFingerprint": "5a8e56add17040482fb2bcb449015b7da6f0190b0b8017d48e2d00025679eaaa"
         },
         "createdAt": "2026-10-28T18:50:47.395Z",
         "modifiedAt": "2026-10-28T18:50:47.395Z",
